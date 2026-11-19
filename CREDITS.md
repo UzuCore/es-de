@@ -30,13 +30,21 @@ Thorsten \
 Pest \
 **Spanish (Spain)** \
 Dani (stshunz) \
+**Finnish** \
+akettunen \
 **French** \
 Fredy27 (neuromancer974) \
 **Croatian** \
 SecularSteve \
+**Hungarian** \
+Veh \
+**Indonesian** \
+Verdanu \
 **Italian** \
 Viler \
-**Dutch**\
+**Malay** \
+JoKeR \
+**Dutch** \
 Stefan VDB\
 **Polish** \
 kycho \

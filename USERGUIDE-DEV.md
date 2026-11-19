@@ -117,7 +117,7 @@ famicom: Nintendo Family Computer
 
 If a custom es_systems.xml file is present in ~/ES-DE/custom_systems/ any entries from this file will have their names trailed by the text _(custom system)_. So if the _dos_ system in the example above would be present in the custom systems configuration file, the system would be shown as _dos (custom system)_ instead of simply _dos_. This is only applicable for the systems.txt and systeminfo.txt files, the trailing text is not applied or used anywhere else in the application.
 
-![alt text](images/es-de_ui_easy_setup.png "ES-DE Easy Setup")
+![alt text](https://cdn.es-de.org/docs/images/es-de_ui_easy_setup.png "ES-DE Easy Setup")
 _This is the dialog shown on desktop operating systems if no game files were found. It lets you import games, change the ROM directory if you don't want to use the default one, and you can also generate the game systems directory structure. Note that the directory is the physical path, and that your operating system may present this as a localized path if you are using a language other than English._
 
 ## Upgrading to a newer release
@@ -151,7 +151,7 @@ Regardless of package format and operating system it's a good idea to update the
 
 Likewise it's a good idea to update your themes using the theme downloader after upgrading ES-DE as support for any new systems is likely to have been added.
 
-![alt text](images/es-de_application_updater.png "ES-DE Application Updater")
+![alt text](https://cdn.es-de.org/docs/images/es-de_application_updater.png "ES-DE Application Updater")
 _This is what the application updater looks like when the update process has been completed for the Linux AppImage release._
 
 **Linux AppImage**
@@ -540,7 +540,7 @@ Any media directories that are empty after the cleanup will also be removed by t
 
 Note that only systems and collections that are currently enabled will be processed by the utility.
 
-![alt text](images/es-de_orphaned_data_cleanup.png "ES-DE Orphaned Data Cleanup")
+![alt text](https://cdn.es-de.org/docs/images/es-de_orphaned_data_cleanup.png "ES-DE Orphaned Data Cleanup")
 _The Orphaned data cleanup utility after successfully removing some gamelist.xml entries._
 
 ## Running on high resolution displays
@@ -597,7 +597,7 @@ When starting ES-DE with the default settings, you will see the System view firs
 
 Systems are sorted by their full names by default, as defined in the es_systems.xml file. It's however possible to change their sorting using the _Systems sorting_ option in the _UI settings_ menu, or to create a custom sorting configuration file as documented in the [INSTALL-DEV.md](INSTALL-DEV.md#es_systems_sortingxml) document.
 
-![alt text](images/es-de_system_view.png "ES-DE System View")
+![alt text](https://cdn.es-de.org/docs/images/es-de_system_view.png "ES-DE System View")
 _The **System view** is the default starting point for the application, it's here that you browse through your game systems._
 
 ## Gamelist view
@@ -610,10 +610,10 @@ If the theme supports it, there's a gamelist information field displayed in the 
 
 Another feature which requires theme support is _badges_, which is a set of icons displaying the status for various metadata fields. The currently supported badge types are _favorite, completed, kidgame, broken, collection, folder, manual, controller_ and _alternative emulator_. If any of the first four metadata fields have been set for a game, their corresponding badges will be displayed. If a game-specific controller has been selected via the metadata editor, the corresponding controller badge will be shown, and if an alternative emulator has been selected for the specific game, that badge will be displayed. Setting an alternative emulator system-wide will not display this badge as it's only intended to indicate game-specific overrides. As well, disabling the option _Enable alternative emulators per game_ will also hide the alternative emulator badges.
 
-![alt text](images/es-de_gamelist_view.png "ES-DE Gamelist View")
+![alt text](https://cdn.es-de.org/docs/images/es-de_gamelist_view.png "ES-DE Gamelist View")
 _The **Gamelist view** is where you browse the games for a specific system._
 
-![alt text](images/es-de_basic_view_style.png "ES-DE Basic View Style")
+![alt text](https://cdn.es-de.org/docs/images/es-de_basic_view_style.png "ES-DE Basic View Style")
 _Here's an example of a theme variant trigger applying a simplified layout if there is no scraped game media available for the system. After scraping at least one game the layout will automatically change to the full design._
 
 ## UI modes
@@ -634,7 +634,7 @@ The application can also be forced into any of the three modes via the command l
 
 There is a help system available throughout the application that provides an overview of possible actions and buttons that can be used. Note that some general actions are never shown, such as the ability to quick jump in gamelists, menus and text input fields using the shoulder and trigger buttons. It's possible to disable the help system via the _Display on-screen help_ option in the _UI settings_ menu.
 
-![alt text](images/es-de_folder_support.png "ES-DE Help System")
+![alt text](https://cdn.es-de.org/docs/images/es-de_folder_support.png "ES-DE Help System")
 _The help system is displayed at the bottom of the screen for this theme, although it could be positioned elsewhere for other themes._
 
 ## General navigation
@@ -727,7 +727,7 @@ If you would like to customize the Linear, Modern or Slate themes, simply make a
 Refer to the official themes list for a selection of high-quality themes (these are also available via the built-in theme downloader):\
 https://gitlab.com/es-de/themes/themes-list
 
-![alt text](images/es-de_ui_theme_support.png "ES-DE Theme Support")
+![alt text](https://cdn.es-de.org/docs/images/es-de_ui_theme_support.png "ES-DE Theme Support")
 _This is a screenshot of the Slate theme that is bundled with ES-DE for desktop operating systems (in addition to the default Linear theme)._
 
 ## Theme downloader
@@ -750,7 +750,7 @@ In worst case there could be a situation where a repository is corrupted and the
 
 Note that the exFAT filesystem can't be used as it makes the theme downloader fail. But using this filesystem is strongly discouraged anyway as it offers very poor disk I/O performance which makes ES-DE run really slowly.
 
-![alt text](images/es-de_theme_downloader.png "ES-DE Theme Downloader")
+![alt text](https://cdn.es-de.org/docs/images/es-de_theme_downloader.png "ES-DE Theme Downloader")
 _The theme downloader with a number of installed themes._
 
 ## Emulator setup
@@ -1203,13 +1203,13 @@ The importer is configured using an es_import_rules.xml file that can also be us
 
 On Android the game importer offers the ability to import icons, banners and logos for native apps and games, and on desktop operating systems the importer is simplified and allows you to simply import the games and applications.
 
-![alt text](images/es-de_game_importer_android.png "ES-DE Game Importer Android")
+![alt text](https://cdn.es-de.org/docs/images/es-de_game_importer_android.png "ES-DE Game Importer Android")
 _Game importer main screen on Android._
 
-![alt text](images/es-de_game_importer_selection_android.png "ES-DE Game Importer Android")
+![alt text](https://cdn.es-de.org/docs/images/es-de_game_importer_selection_android.png "ES-DE Game Importer Android")
 _Game importer selection screen on Android._
 
-![alt text](images/es-de_game_importer_desktop.png "ES-DE Game Importer Desktop")
+![alt text](https://cdn.es-de.org/docs/images/es-de_game_importer_desktop.png "ES-DE Game Importer Desktop")
 _Game importer main screen on desktop operating systems._
 
 To see detailed explanations for every setting refer to the _Game importer_ section of the _Main menu_ reference section elsewhere in this document.
@@ -3636,7 +3636,7 @@ The **Multi-language** support includes translated game genres and game descript
 
 There are two approaches to scraping, either for a single game from the metadata editor, or for multiple games and systems using the multi-scraper.
 
-![alt text](images/es-de_scraper_running.png "ES-DE Scraper Running")
+![alt text](https://cdn.es-de.org/docs/images/es-de_scraper_running.png "ES-DE Scraper Running")
 _Here's an example of the multi-scraper running in interactive mode, asking the user to make a selection from the multiple matching games returned by the scraper service._
 
 ### Single-game scraper
@@ -3764,10 +3764,10 @@ It's possible to change the game media directory location from within ES-DE, for
 
 This menu can be accessed from both the system view and gamelist view. It contains the scraper, application settings and various tools such as the input configurator and the miximage generator. Settings are saved when navigating back from any menu screen, assuming at least one setting was changed. Using the keyboard quit shortcut (Alt + F4 / Command + Q by default) will also save any pending changes.
 
-![alt text](images/es-de_main_menu.png "ES-DE Main Menu")
+![alt text](https://cdn.es-de.org/docs/images/es-de_main_menu.png "ES-DE Main Menu")
 _The main menu with its multiple submenus using the default dark menu color scheme._
 
-![alt text](images/es-de_main_menu_light.png "ES-DE Main Menu, Light")
+![alt text](https://cdn.es-de.org/docs/images/es-de_main_menu_light.png "ES-DE Main Menu, Light")
 _The main menu using the alternative light menu color scheme._
 
 Following is a breakdown of the main menu entries.
@@ -3776,7 +3776,7 @@ Following is a breakdown of the main menu entries.
 
 This menu contains the various options for the scraper, which is used to download metadata, images, videos and PDF manuals for your games.
 
-![alt text](images/es-de_scraper_settings.png "ES-DE Scraper Settings")
+![alt text](https://cdn.es-de.org/docs/images/es-de_scraper_settings.png "ES-DE Scraper Settings")
 _Some of the scraper settings._
 
 **Scrape from**
@@ -4411,7 +4411,7 @@ These are mostly technical settings.
 
 Using this interface it's possible to select alternative emulators to use per game system, which requires that these alternatives have been defined in the es_systems.xml file. Note that only systems that you have currently populated will be listed. To change to an alternative emulator, you simply select a system from the list and choose which alternative to use from the presented options. If you select an alternative emulator and later remove its corresponding entry from the es_systems.xml file, an error message will be shown on application startup telling you to review your invalid emulator selection. Games will still launch, but the default emulator will be used in this case. How to clear an invalid entry should be self-explanatory once you access the interface. It's also possible to set alternative emulators per game using the metadata editor. If this is done, it will take precedence and override the system-wide emulator selection for the specific game. The alternative emulator badges and the corresponding gamelist filter are controlled by these per-game alternative emulator values and not by the system-wide option.
 
-![alt text](images/es-de_alternative_emulators.png "ES-DE Scraper Settings")
+![alt text](https://cdn.es-de.org/docs/images/es-de_alternative_emulators.png "ES-DE Scraper Settings")
 _The system-wide alternative emulators interface. An entry in bold and with a gear symbol indicates that an alternative emulator has been selected._
 
 **Launch on other screen** _(Android only)_
@@ -4622,7 +4622,7 @@ This menu is opened from the gamelist view, and can't be accessed from the syste
 
 You open the menu using the _Back_ button, and by pressing _B_ or selecting the _Apply_ button any settings such as letter jumping using the quick selector or sorting changes are applied. If you instead press the _Back_ button again or select the _Cancel_ button, the menu is closed without applying any changes.
 
-![alt text](images/es-de_gamelist_options_menu.png "ES-DE Gamelist Options Menu")
+![alt text](https://cdn.es-de.org/docs/images/es-de_gamelist_options_menu.png "ES-DE Gamelist Options Menu")
 _The gamelist options menu as laid out when opening it from within a custom collection, which adds the menu entry to add or remove games from the collection._
 
 Here's a summary of the menu entries:
@@ -4655,7 +4655,7 @@ The secondary sorting is always in ascending name order.
 
 Choosing this entry opens a separate screen where it's possible to apply a filter to the gamelist. The filter is persistent throughout the program session, or until it's manually reset. The option to reset all filters is shown on the same screen.
 
-![alt text](images/es-de_gamelist_filters.png "ES-DE Gamelist Filters")
+![alt text](https://cdn.es-de.org/docs/images/es-de_gamelist_filters.png "ES-DE Gamelist Filters")
 _The gamelist filter screen, accessible from the gamelist options menu._
 
 The following filters can be applied:
@@ -4716,7 +4716,7 @@ If the current game is a folder which has a _folder link_ configured (meaning it
 
 In the metadata editor you can modify game metadata, scrape metadata and media, clear the entry which will delete all metadata and game media files, or delete the entire game which also removes its file on the filesystem. When manually modifying a value, it will change color from gray to blue, and if the scraper has changed a value, it will change to red. When leaving the metadata editor you will be asked whether you want to save any settings done manually or by the scraper.
 
-![alt text](images/es-de_metadata_editor.png "ES-DE Metadata Editor")
+![alt text](https://cdn.es-de.org/docs/images/es-de_metadata_editor.png "ES-DE Metadata Editor")
 _The metadata editor._
 
 ### Metadata entries
@@ -4876,7 +4876,7 @@ For the video and slideshow screensavers, an overlay can be enabled via the scre
 
 If the Video screensaver has been selected and there are no videos available, a fallback to the Dim screensaver will take place. The same is true for the Slideshow screensaver if no game images are available.
 
-![alt text](images/es-de_screensaver.png "ES-DE Screensaver")
+![alt text](https://cdn.es-de.org/docs/images/es-de_screensaver.png "ES-DE Screensaver")
 _An example of what the video screensaver looks like._
 
 ## Game collections
@@ -4919,10 +4919,10 @@ When you are done adding games, you can either open the main menu and go to _Gam
 
 You can later add additional games to the collection by navigating to it, bringing up the gamelist options menu and choosing _Add/remove games to this game collection_.
 
-![alt text](images/es-de_custom_collections.png "ES-DE Custom Collections")
+![alt text](https://cdn.es-de.org/docs/images/es-de_custom_collections.png "ES-DE Custom Collections")
 _Example of custom collections, here configured as genres._
 
-![alt text](images/es-de_custom_collections_editing.png "ES-DE Custom Collections")
+![alt text](https://cdn.es-de.org/docs/images/es-de_custom_collections_editing.png "ES-DE Custom Collections")
 _When editing a custom collection and the theme uses a textlist, then a tick symbol will be displayed for any game that is part of the collection._
 
 
