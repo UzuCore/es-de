@@ -8,7 +8,9 @@
 
 ### Detailed list of changes
 
+* Changed the application updater to retrieve its data from updates.es-de.org instead of from gitlab.com
 * (Android) Added Pixl8 standalone as an alternative emulator for the pico8 system
+* Added a size fallback for broken fonts that contain capital Latin letter glyphs but where the glyph slots are empty
 
 ### Bug fixes
 
