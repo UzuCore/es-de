@@ -1,9 +1,5 @@
 # ES-DE Frontend - Building and advanced configuration
 
-Table of contents:
-
-[[_TOC_]]
-
 ## Development environment
 
 ES-DE is developed and compiled using GCC and Clang/LLVM on Unix/Linux, Clang/LLVM on macOS and MSVC on Windows.

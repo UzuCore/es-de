@@ -78,7 +78,7 @@ Hsin Chiang
 
 # Licenses
 
-Please find the individual license files inside the [licenses](https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses) directory. There is also additional license information in the headers of most source files.
+Please find the individual license files inside the [licenses](https://git.es-de.org/application/es-de-frontend/src/branch/master/licenses) directory. There is also additional license information in the headers of most source files.
 
 # Libraries
 

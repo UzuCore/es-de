@@ -4,10 +4,6 @@ This document is only relevant for the current ES-DE development version, if you
 
 It's generally recommended to read the [Frequently Asked Questions (FAQ)](FAQ.md) document prior to diving into the information in this guide.
 
-Table of contents:
-
-[[_TOC_]]
-
 ## Quick start guide
 
 If you just want to get started as quickly as possible, simply follow these steps:

@@ -6,10 +6,6 @@ It's also generally recommended to read the [Frequently Asked Questions (FAQ) fo
 
 You can buy the Android APK via [Patreon](https://www.patreon.com/es_de), the [Samsung Galaxy Store](https://galaxystore.samsung.com/detail/org.es_de.frontend.galaxy) or [Huawei AppGallery](https://appgallery.huawei.com/#/app/C111315115)
 
-Table of contents:
-
-[[_TOC_]]
-
 ## First startup and onboarding
 
 When you first start ES-DE you will be greeted by a welcome screen, this is part of the _configurator_, the ES-DE onboarding interface. The configurator is easy to use and will guide you through the necessary setup steps.

@@ -2,10 +2,6 @@
 
 This document contains information specific to the Linux on AArch64 release, for more general ES-DE documentation refer to the [User guide](USERGUIDE.md) as well as the general [FAQ](FAQ.md).
 
-Table of contents:
-
-[[_TOC_]]
-
 ## Overview
 
 Although the official ARM64/AArch64 AppImage may run on single-board computers and whatnot, this is not the main objective for the port, but rather to run on AArch64 desktop-class operating systems. For example any device running SteamOS, or Linux on Ampere Altra workstations, Qualcomm Snapdragon X Elite laptops or Nvidia N1 and N1X hardware. Apple Macintosh computers running Asahi Linux is also an intended target platform. For this reason the AppImage is not built with OpenGL ES support but instead relies on desktop OpenGL drivers, or the Zink translation layer on top of Vulkan.

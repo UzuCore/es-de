@@ -4,10 +4,6 @@ ES-DE is available via HaikuDepot but if you still want to build it yourself the
 
 Note that support for Haiku is currently experimental as the operating system itself is experimental.
 
-Table of contents:
-
-[[_TOC_]]
-
 ## Known ES-DE problems
 
 * Key repeat doesn't work in text editing fields (but it works elsewhere in the application)
