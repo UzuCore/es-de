@@ -20,13 +20,13 @@ There are two types of translations in ES-DE, the first one is specific to Andro
 
 The Android-specific part is quite limited with only a few strings. You can find the latest English version of this file here:
 
-https://gitlab.com/es-de/emulationstation-de/-/blob/master/locale/android_strings.xml
+https://git.es-de.org/application/es-de-frontend/src/branch/master/locale/android_strings.xml
 
 There is not much more to it when it comes to these strings, just translate them and provide the XML file via Discord and they will be added to the Android release.
 
 However the overwhelming majority of the translations are done using gettex/libintl, and the way this works is via so-called _message catalog files_ where there's one such file per supported locale. When adding support for a new locale such a file will be added to the ES-DE repository. These files which have the .po file extension (for _Portable Object_) can be found here:
 
-https://gitlab.com/es-de/emulationstation-de/-/tree/master/locale/po
+https://git.es-de.org/application/es-de-frontend/src/branch/master/locale/po
 
 Note that all .po files are named after the locale. This is always in the form of _language code_ plus _country code_. For example _sv_SE.po_ where _sv_ is the language code for Swedish and _SE_ is the country code for Sweden. There are often country-specific variations. For example there's also an sv_FI locale for Swedish (Finland). If you want to add translations for a specific locale such as German (Austria) or English (United Kingdom) then this is therefore possible.
 
@@ -48,7 +48,7 @@ Poedit can also compile the .mo files needed by ES-DE to apply the actual transl
 
 When support has been added to ES-DE for a certain language a corresponding .po file will be added to the ES-DE repository at the following location:
 
-https://gitlab.com/es-de/emulationstation-de/-/tree/master/locale/po
+https://git.es-de.org/application/es-de-frontend/src/branch/master/locale/po
 
 You simply download this file and open it in Poedit to start working on your translations.
 
@@ -159,7 +159,7 @@ msgstr "TEMA BILDFÖRHÅLLANDE"
 
 As ES-DE is constantly worked on, translations also need continuous updates. When translation strings are updated or added they will be committed to the ES-DE repository, and such changes will also be discussed and communicated in the Discord server. As well sometimes major features may get added that require additional translation work. To check the status for your translations you can always download the latest .po file from here:
 
-https://gitlab.com/es-de/emulationstation-de/-/tree/master/locale/po
+https://git.es-de.org/application/es-de-frontend/src/branch/master/locale/po
 
 If opening the file in Poedit it will tell you the percentage of translated messages, and if any entries are marked as fuzzy.
 
@@ -189,7 +189,7 @@ In addition to what has been described above there is translation work needed fo
 So to have a fully translated experience it's important to work together with the theme developers so they can incorporate full localization support into their themes. There is also an official system metadata repository available for theme developers to easily include things like game system descriptions and various other information, and the goal is to have this translated to all languages as well.
 
 This repository can be found here:\
-https://gitlab.com/es-de/themes/system-metadata
+https://git.es-de.org/themes/system-metadata
 
 And here is a link to the language section of the theme engine documentation which contains some further relevant information:\
 [THEMES.md](THEMES.md#languages)

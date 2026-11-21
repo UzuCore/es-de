@@ -6,11 +6,11 @@ If creating themes for ES-DE, please add `-es-de` to the repository/directory na
 
 Before your start, make sure to download the _Theme engine examples_ theme that contains a number of example variants for things like vertical and horizontal carousels, wheel carousels, system view text lists, grids etc:
 
-https://gitlab.com/es-de/themes/theme-engine-examples-es-de
+https://git.es-de.org/themes/theme-engine-examples-es-de
 
 More themes to use as a starting point can be found on the official themes list:
 
-https://gitlab.com/es-de/themes/themes-list
+https://git.es-de.org/themes/themes-list
 
 There is also some documentation written by lilbud covering general tips and tricks as well as how to port themes from the legacy RetroPie theme engine to ES-DE:
 
@@ -165,13 +165,13 @@ Make sure to regularly check for updates in these repositories as corrections, i
 
 The metadata repository provides descriptions, release dates, per-system color palettes etc. and it can be found here:
 
-https://gitlab.com/es-de/themes/system-metadata
+https://git.es-de.org/themes/system-metadata
 
 By adding this to your theme, either via manually downloading and including it, or by adding it as a Git subtree, you'll be able to access its defined variables. Check the README.md file in the repository for details on how to actually use the variables.
 
 Here's how to add this repository as a subtree inside your theme's Git repository:
 ```
-git remote add system-metadata https://gitlab.com/es-de/themes/system-metadata.git
+git remote add system-metadata https://git.es-de.org/themes/system-metadata.git
 git subtree add --prefix=system-metadata --squash system-metadata master
 ```
 
@@ -186,11 +186,11 @@ The directory name can be changed to whatever you like using the --prefix flag.
 
 This repository provides controller graphics files for each system in an outline style and it can be found here:
 
-https://gitlab.com/es-de/themes/system-controllers-outline
+https://git.es-de.org/themes/system-controllers-outline
 
 Here's how to add this repository as a subtree inside your theme's Git repository:
 ```
-git remote add system-controllers-outline https://gitlab.com/es-de/themes/system-controllers-outline.git
+git remote add system-controllers-outline https://git.es-de.org/themes/system-controllers-outline.git
 git subtree add --prefix=system-controllers-outline --squash system-controllers-outline master
 ```
 
@@ -205,11 +205,11 @@ The directory name can be changed to whatever you like using the --prefix flag.
 
 This repository provides graphics files for each system in a "mini" style and it can be found here:
 
-https://gitlab.com/es-de/themes/system-graphics-mini
+https://git.es-de.org/themes/system-graphics-mini
 
 Here's how to add this repository as a subtree inside your theme's Git repository:
 ```
-git remote add system-graphics-mini https://gitlab.com/es-de/themes/system-graphics-mini.git
+git remote add system-graphics-mini https://git.es-de.org/themes/system-graphics-mini.git
 git subtree add --prefix=system-graphics-mini --squash system-graphics-mini master
 ```
 
@@ -224,11 +224,11 @@ The directory name can be changed to whatever you like using the --prefix flag.
 
 This repository provides logos for each system in color and white (the latter for use with color shifting) and it can be found here:
 
-https://gitlab.com/es-de/themes/system-logos
+https://git.es-de.org/themes/system-logos
 
 Here's how to add this repository as a subtree inside your theme's Git repository:
 ```
-git remote add system-logos https://gitlab.com/es-de/themes/system-logos.git
+git remote add system-logos https://git.es-de.org/themes/system-logos.git
 git subtree add --prefix=system-logos --squash system-logos master
 ```
 
@@ -243,10 +243,10 @@ The directory name can be changed to whatever you like using the --prefix flag.
 
 Note that the remotes are only setup for your local repository, so if you clone a theme you'll need to manually add the repository remotes to be able to pull from these subtrees. That means you'll need to run one or more of the following commands on a freshly cloned theme repository:
 ```
-git remote add system-metadata https://gitlab.com/es-de/themes/system-metadata.git
-git remote add system-controllers-outline https://gitlab.com/es-de/themes/system-controllers-outline.git
-git remote add system-graphics-mini https://gitlab.com/es-de/themes/system-graphics-mini.git
-git remote add system-logos https://gitlab.com/es-de/themes/system-logos.git
+git remote add system-metadata https://git.es-de.org/themes/system-metadata.git
+git remote add system-controllers-outline https://git.es-de.org/themes/system-controllers-outline.git
+git remote add system-graphics-mini https://git.es-de.org/themes/system-graphics-mini.git
+git remote add system-logos https://git.es-de.org/themes/system-logos.git
 ```
 After doing this you'll be able to pull repository updates as described above.
 

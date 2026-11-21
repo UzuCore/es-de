@@ -108,7 +108,7 @@ This makes your custom collections portable if you move your ROMs directory and 
 If you still insist on relocating some game system directories to another storage device then you need to make custom system configuration entries for them. See the _Game system customization_ section of the [User guide](USERGUIDE.md#game-system-customizations) for details on how this is accomplished. In short you need to create an es_systems.xml file in the ES-DE/custom_systems directory and replace the %ROMPATH% variable with an absolute path for the specific systems you want to relocate.
 
 You can find the bundled es_systems.xml file for Android here (which contains configuration for all supported systems):\
-https://gitlab.com/es-de/emulationstation-de/-/tree/stable-3.0/resources/systems/android
+https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/android
 
 Here's an example of a custom es_systems.xml file that relocates the samcoupe system:
 

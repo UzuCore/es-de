@@ -32,7 +32,7 @@ It comes preconfigured for use with a large selection of emulators, game engines
 You can find the complete list of supported game systems in the [User guide](USERGUIDE.md#supported-game-systems) and in the [Android](ANDROID.md#supported-game-systems), [Linux on AArch64](LINUX-AARCH64.md#supported-game-systems) and [Haiku](HAIKU.md#supported-game-systems) documentation.
 
 There are many high-quality themes that can be installed using the built-in theme downloader. You can also find the web version of the themes list here: \
-https://gitlab.com/es-de/themes/themes-list
+https://git.es-de.org/themes/themes-list
 
 ## Download
 

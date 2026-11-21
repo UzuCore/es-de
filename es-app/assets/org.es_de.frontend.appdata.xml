@@ -5,7 +5,7 @@
     <summary>Gaming frontend</summary>
     <description>
         <p>ES-DE is a frontend for browsing and launching games from your
-            multi-platform collection.</p>
+            multi-platform collection</p>
     </description>
     <launchable type="desktop-id">org.es_de.frontend.desktop</launchable>
     <categories>
@@ -19,105 +19,105 @@
     <metadata_license>CC0-1.0</metadata_license>
     <project_license>MIT</project_license>
     <url type="homepage">https://es-de.org</url>
-    <url type="bugtracker">https://gitlab.com/es-de/emulationstation-de/-/work_items</url>
-    <url type="help">https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md</url>
+    <url type="bugtracker">https://git.es-de.org/application/es-de-frontend/issues</url>
+    <url type="help">https://git.es-de.org/application/es-de-frontend/src/branch/master/USERGUIDE.md</url>
     <url type="donation">https://es-de.org/</url>
     <screenshots>
         <screenshot type="default">
             <caption>ES-DE System View</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_system_view.png</image>
+            <image type="source" width="1280" height="720">https://cdn.es-de.org/docs/images/es-de_system_view.png</image>
         </screenshot>
         <screenshot>
             <caption>ES-DE Gamelist View</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_gamelist_view.png</image>
+            <image type="source" width="1280" height="720">https://cdn.es-de.org/docs/images/es-de_gamelist_view.png</image>
         </screenshot>
         <screenshot>
             <caption>ES-DE Scraper</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_scraper_running.png</image>
+            <image type="source" width="1280" height="720">https://cdn.es-de.org/docs/images/es-de_scraper_running.png</image>
         </screenshot>
         <screenshot>
             <caption>ES-DE Theme Support</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_ui_theme_support.png</image>
+            <image type="source" width="1280" height="720">https://cdn.es-de.org/docs/images/es-de_ui_theme_support.png</image>
         </screenshot>
     </screenshots>
     <releases>
         <release version="3.5.0" date="2026-09-30">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.5.0</url>
         </release>
         <release version="3.4.1" date="2026-04-10">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.4.1</url>
         </release>
         <release version="3.4.0" date="2025-11-07">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.4.0</url>
         </release>
         <release version="3.3.0" date="2025-07-15">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.3.0</url>
         </release>
         <release version="3.2.0" date="2025-04-04">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.2.0</url>
         </release>
         <release version="3.1.1" date="2024-12-13">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.1.1</url>
         </release>
         <release version="3.1.0" date="2024-09-13">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.1.0</url>
         </release>
         <release version="3.0.3" date="2024-06-14">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.0.3</url>
         </release>
         <release version="3.0.2" date="2024-05-13">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.0.2</url>
         </release>
         <release version="3.0.1" date="2024-03-16">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.0.1</url>
         </release>
         <release version="3.0.0" date="2024-02-17">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v3.0.0</url>
         </release>
         <release version="2.2.1" date="2023-11-12">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v2.2.1</url>
         </release>
         <release version="2.2.0" date="2023-11-02">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v2.2.0</url>
         </release>
         <release version="2.1.1" date="2023-07-16">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v2.1.1</url>
         </release>
         <release version="2.1.0" date="2023-07-13">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v2.1.0</url>
         </release>
         <release version="2.0.1" date="2023-04-23">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v2.0.1</url>
         </release>
         <release version="2.0.0" date="2023-03-11">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v2.0.0</url>
         </release>
         <release version="1.2.6" date="2022-08-03">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.2.6</url>
         </release>
         <release version="1.2.5" date="2022-06-22">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.2.5</url>
         </release>
         <release version="1.2.4" date="2022-05-27">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.2.4</url>
         </release>
         <release version="1.2.3" date="2022-05-04">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.2.3</url>
         </release>
         <release version="1.2.2" date="2022-04-07">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.2.2</url>
         </release>
         <release version="1.2.1" date="2022-03-30">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.2.1</url>
         </release>
         <release version="1.2.0" date="2021-12-28">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.2.0</url>
         </release>
         <release version="1.1.0" date="2021-08-10">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.1.0</url>
         </release>
         <release version="1.0.1" date="2021-05-01">
-            <url>https://gitlab.com/es-de/emulationstation-de/-/releases</url>
+            <url>https://git.es-de.org/application/es-de-frontend/releases/tag/v1.0.1</url>
         </release>
     </releases>
 </component>
