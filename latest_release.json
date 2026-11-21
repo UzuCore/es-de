@@ -1,7 +1,7 @@
 {
     "comment": "Latest release of ES-DE Frontend",
     "website": "https://es-de.org/",
-    "repository": "https://gitlab.com/es-de/",
+    "repository": "https://git.es-de.org/application/es-de-frontend",
     "stable": {
         "version": "3.5.0",
         "release": "52",
