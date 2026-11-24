@@ -420,6 +420,12 @@ This launcher allows you to display game media on the second screen, and it's an
 
 https://github.com/BrianJr03/Jarngreipr
 
+**ES-DE Overlay** _(Android only)_
+
+A handy overlay app that can download and display guides and maps, browse manuals, and display scraped media and metadata after a game has been launched from ES-DE.
+
+https://clintonium-119.github.io/es-de-overlay
+
 **Gamelist Manager**
 
 This application that is available for Linux and Windows lets you view and edit your ES-DE gamelist files, and you can scrape your games using the built-in scraper that supports ArcadeDB, ScreenScraper and EmuMovies. It also supports gamelist bulk editing and has many additional features.
