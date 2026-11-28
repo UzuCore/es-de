@@ -93,7 +93,7 @@ make -j4
 ```
 
 At the time of writing there is a shader compiler bug in the GPU driver for the IMG BXE-4-32 MC1 that breaks the shader compilation, and this prevents ES-DE from starting. This is a simple fix, just modify the following code in `resources/shaders/glsl/core.glsl`:
-```
+```glsl
     // Discard any pixels outside the clipping region.
     if (0x0u != (shaderFlags & 0x8u)) {
         if (position.x < clipRegion.x)
@@ -108,7 +108,8 @@ At the time of writing there is a shader compiler bug in the GPU driver for the 
 ```
 To the following:
 
-```    // Discard any pixels outside the clipping region.
+```glsl
+    // Discard any pixels outside the clipping region.
     if (0x0u != (shaderFlags & 0x8u)) {
         if (position.x < clipRegion.x)
             discard;
