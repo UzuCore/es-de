@@ -761,7 +761,7 @@ It's strongly recommended to also install Jom, which is a drop-in replacement fo
 https://wiki.qt.io/Jom
 
 As well you may need to install the latest version of Microsoft Visual C++ Redistributable which can be downloaded here:\
-https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redis
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
 
 The way the MSVC environment works is that a specific developer shell is provided where the build environment is properly configured. You open this from the Start menu via `Visual Studio 2022` -> `Visual Studio tools` -> `VC` -> `x64 Native Tools Command Prompt for VS 2022 Current`.
 

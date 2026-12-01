@@ -317,7 +317,7 @@ A minor annoyance is that macOS creates metadata files starting with ._ in the f
 
 As the Steam Deck is essentially a Linux desktop computer with a custom user interface, there is really not much to consider when running ES-DE on this device, except that SteamOS uses an immutable filesystem which adds some restrictions not present in most other Linux distributions. There is a specific AppImage available for the Steam Deck though that is recommended to use, as some settings have been tuned for the best possible experience on this device.
 
-Another way to install ES-DE is via [RetroDECK](http://retrodeck.net) which is shipped as a Flatpak and can be easily installed via Discover. As RetroDECK bundles both ES-DE and all its emulators inside the Flatpak you don't need to update any emulators separately or set Flatpak permissions manually. The drawback compared to running ES-DE standalone is that less systems and emulators are supported. Most popular systems should work fine though and more emulators are getting added continuously so the situation will improve over time. Also note that if going for RetroDECK you will have a non-standard ES-DE installation so some parts of this user guide will no longer apply. For documentation specific to RetroDECK, refer to their [wiki](https://github.com/XargonWan/RetroDECK/wiki).
+Another way to install ES-DE is via [RetroDECK](http://retrodeck.net) which is shipped as a Flatpak and can be easily installed via Discover. As RetroDECK bundles both ES-DE and all its emulators inside the Flatpak you don't need to update any emulators separately or set Flatpak permissions manually. The drawback compared to running ES-DE standalone is that less systems and emulators are supported. Most popular systems should work fine though and more emulators are getting added continuously so the situation will improve over time. Also note that if going for RetroDECK you will have a non-standard ES-DE installation so some parts of this user guide will no longer apply. For documentation specific to RetroDECK, refer to their [wiki](https://retrodeck.readthedocs.io/en/latest).
 
 It's also possible to install ES-DE using [EmuDeck](https://www.emudeck.com) which will automatically download the latest Steam Deck-specific AppImage. Just be aware that if using EmuDeck you will have a non-standard ES-DE installation as their installer makes some customizations to paths and other settings. For this and other reasons it's therefore not recommended to use EmuDeck, it's generally better to make a manual installation of ES-DE and your emulators and set everything up exactly to your liking.
 
@@ -331,22 +331,22 @@ https://en.wikipedia.org/wiki/Symbolic_link
 
 ## Specific notes for Linux on ARM
 
-The Linux on AArch64 port of ES-DE is covered by the dedicated [LINUX-AARCH64-DEV.md](LINUX-AARCH64-DEV.md) document.
+The Linux on AArch64 port of ES-DE is covered by the dedicated [Linux on AArch64](LINUX-AARCH64-DEV.md) document.
 
 ## Specific notes for Android
 
-The Android port of ES-DE is quite different than the other versions, so it has its specifics covered by the dedicated [ANDROID-DEV.md](ANDROID-DEV.md) document.
+The Android port of ES-DE is quite different than the other versions, so it has its specifics covered by the dedicated [Android](ANDROID-DEV.md) documentation.
 
 ## Specific notes for Haiku
 
-The [Haiku](https://www.haiku-os.org) port of ES-DE is currently experimental as the OS itself is experimental and has some issues. Still most functionality is working and there is support for a quite large number of systems and emulators. If you're interested in Haiku it's for sure worth trying it out as ES-DE can be easily installed via HaikuDepot. See the dedicated [HAIKU.md](HAIKU.md) document for more details.
+The [Haiku](https://www.haiku-os.org) port of ES-DE is currently experimental as the OS itself is experimental and has some issues. Still most functionality is working and there is support for a quite large number of systems and emulators. If you're interested in Haiku it's for sure worth trying it out as ES-DE can be easily installed via HaikuDepot. See the dedicated [Haiku.md](HAIKU.md) documentation for more details.
 
 ## Specific notes for Raspberry Pi and other SBCs
 
 For the best experience with the Raspberry Pi it's advised to run Android on it. There are custom OS builds available here: \
 https://konstakang.com
 
-If instead going for regular Linux, then by default ES-DE requires a desktop environment to run, or more specifically a window manager and a sound server (like PulseAudio or PipeWire). It is however possible to use KMS/direct framebuffer access if the DEINIT_ON_LAUNCH flag is used when building ES-DE, as documented in the _Building on Unix_ section of the [INSTALL-DEV.md](INSTALL-DEV.md#building-on-unix) document.
+If instead going for regular Linux, then by default ES-DE requires a desktop environment to run, or more specifically a window manager and a sound server (like PulseAudio or PipeWire). It is however possible to use KMS/direct framebuffer access if the DEINIT_ON_LAUNCH flag is used when building ES-DE, as documented in the _Building on Linux and Unix_ section of the [Building and advanced configuration](INSTALL-DEV.md#building-on-linux-and-unix) document.
 
 The official AArch64 AppImage has been tested on Raspberry Pi OS and it seems to be working fine, although it does not include support for the OpenGL ES API so you will need to explicitly tell Mesa to use regular desktop OpenGL instead, like so:
 ```
@@ -368,17 +368,17 @@ The game systems configuration file `es_systems.xml` is located in the ES-DE res
 
 On Linux this means `/home/<username>/ES-DE/custom_systems/es_systems.xml`, on macOS `/Users/<username>/ES-DE/custom_systems/es_systems.xml`, on Windows `C:\Users\<username>\ES-DE\custom_systems\es_systems.xml` or `ES-DE\ES-DE\custom_systems\es_systems.xml` depending on whether the installer release or the portable release is used, and on Android it's `ES-DE/custom_systems/es_systems.xml`.
 
-If you're using the AppImage release of ES-DE then the bundled es_systems.xml file is embedded in the AppImage together with the rest of the resources. You can extract it if you need it as a reference when creating your customized entries, or you can find it in [resources/systems/linux](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linux) or [resources/systems/linuxarm](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linuxarm).
+If you're using the AppImage release of ES-DE then the bundled es_systems.xml file is embedded in the AppImage together with the rest of the resources. You can extract it if you need it as a reference when creating your customized entries, or you can find it in [resources/systems/linux](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linux) or [resources/systems/linuxarm](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linuxarm) in the ES-DE Git repository.
 
 Although it's possible to make a copy of the bundled configuration file, to modify it and then place it in this directory, that is not how the system customization is designed to be used. Instead the intention is that the file in `custom_systems` complements the bundled configuration, meaning only systems that are to be customized should be included.
 
 For example you may want to replace the emulator launch command, modify the full name or change the supported file extensions for a single system. In this case it wouldn't make sense to copy the complete bundled file and just apply these minor modifications, instead an es_systems.xml file only containing the configuration for that single system should be placed in the custom_systems directory.
 
-Instructions on how to customize the es_systems.xml file can be found in [INSTALL-DEV.md](INSTALL-DEV.md#es_systemsxml).
+Instructions on how to customize the es_systems.xml file can be found in [Building and advanced configuration](INSTALL-DEV.md#es_systemsxml).
 
-In addition to the above it's also possible to customize the find rules via the `es_find_rules.xml` file. The logic is essentially identical to what is described for es_systems.xml, and details regarding this file can be found in [INSTALL-DEV.md](INSTALL-DEV.md#es_find_rulesxml) as well.
+In addition to the above it's also possible to customize the find rules via the `es_find_rules.xml` file. The logic is essentially identical to what is described for es_systems.xml, and details regarding this file can be found in [Building and advanced configuration](INSTALL-DEV.md#es_find_rulesxml) as well.
 
-While the es_systems.xml and es_find_rules.xml files for Android in principle work identically to the desktop ports, there are still some important differences as far as the syntax is concerned. For this reason there's a specific section in the [INSTALL-DEV.md](INSTALL-DEV.md#es_find_rulesxml-and-es_systemsxml-on-android) document that covers the Android configuration.
+While the es_systems.xml and es_find_rules.xml files for Android in principle work identically to the desktop ports, there are still some important differences as far as the syntax is concerned. For this reason there's a specific section in the [Building and advanced configuration](INSTALL-DEV.md#es_find_rulesxml-and-es_systemsxml-on-android) document that covers the Android configuration.
 
 ## Migrating from EmulationStation
 
@@ -549,7 +549,7 @@ _The Orphaned data cleanup utility after successfully removing some gamelist.xml
 
 ES-DE fully supports high resolution displays such as 1440p, 4K, 6K, 8K, ultrawide monitors etc. But many emulators (e.g. RetroArch) will also run using the same resolution which may cause performance problems on slower machines or when using resource intensive shaders. Although some emulator cores will have options to set their internal resolution, they still need to be scaled up to the screen resolution.
 
-A solution to this is to use the custom event scripts functionality to set a temporary resolution upon launching a game that will be reverted when returning to ES-DE. Such a setup is detailed in [INSTALL-DEV.md](INSTALL-DEV.md#custom-event-scripts) for Linux, but should hopefully be possible to implement similarly on Windows. When going for this setup it's important that the setting _Run in background (while game is launched)_ is disabled or ES-DE may not be able to correctly switch to the emulator window when launching games.
+A solution to this is to use the custom event scripts functionality to set a temporary resolution upon launching a game that will be reverted when returning to ES-DE. Such a setup is detailed in [Building and advanced configuration](INSTALL-DEV.md#custom-event-scripts) for Linux, but should hopefully be possible to implement similarly on Windows. When going for this setup it's important that the setting _Run in background (while game is launched)_ is disabled or ES-DE may not be able to correctly switch to the emulator window when launching games.
 
 On macOS it's problematic to change screen resolutions on the fly or on a per-application basis as Apple has seemingly disabled most of this functionality in recent operating system releases. The only real option here is to lower the display resolution prior to launching ES-DE.
 
@@ -597,7 +597,7 @@ If you have issues with your input configuration, as a last resort you can reset
 
 When starting ES-DE with the default settings, you will see the System view first. From here you can navigate your game systems and enter their respective gamelists.
 
-Systems are sorted by their full names by default, as defined in the es_systems.xml file. It's however possible to change their sorting using the _Systems sorting_ option in the _UI settings_ menu, or to create a custom sorting configuration file as documented in the [INSTALL-DEV.md](INSTALL-DEV.md#es_systems_sortingxml) document.
+Systems are sorted by their full names by default, as defined in the es_systems.xml file. It's however possible to change their sorting using the _Systems sorting_ option in the _UI settings_ menu, or to create a custom sorting configuration file as documented in the [Building and advanced configuration](INSTALL-DEV.md#es_systems_sortingxml) document.
 
 ![alt text](https://cdn.es-de.org/docs/images/es-de_system_view.png "ES-DE System View")
 _The **System view** is the default starting point for the application, it's here that you browse through your game systems._
@@ -727,7 +727,7 @@ Note that if using the AppImage release on Linux, then there is no installation 
 If you would like to customize the Linear, Modern or Slate themes, simply make a copy of their directories to `ES-DE/themes/` and then those copies will take precedence over the ones in the application installation directory.
 
 Refer to the official themes list for a selection of high-quality themes (these are also available via the built-in theme downloader):\
-https://git.es-de.org/themes/themes-list
+https://docs.es-de.org/themes-list
 
 ![alt text](https://cdn.es-de.org/docs/images/es-de_ui_theme_support.png "ES-DE Theme Support")
 _This is a screenshot of the Slate theme that is bundled with ES-DE for desktop operating systems (in addition to the default Linear theme)._
@@ -742,7 +742,7 @@ Information about each theme is displayed in the user interface including the nu
 
 Themes are downloaded from their respective GitHub, GitLab or Forgejo sites using _Git_ (or more specifically using _libgit2_) so apart from the initial download, subsequent updates should be fast as only new or modified files will be fetched. Compression is also applied during transfer to speed up things further. Due to the complex nature of Git repositories it's not possible to abort downloads as that could lead to data corruption. If that would still happen, such as if you have a power failure or kill the ES-DE process while a download is running, the theme downloader should detect the corrupt repository on next startup and display an error message. It will in this case also rename the theme directory by adding the _CORRUPT_DISABLED extension to it and start a new fresh download.
 
-If you have manually downloaded any of the themes from the [official themes list](https://git.es-de.org/themes/themes-list) then these would need to be downloaded again as they will not contain the necessary information required by the theme downloader. A dialog will be presented to inform you about this and the theme directory will be renamed by adding the _DISABLED extension to its name. To conserve disk space it's a good idea to manually delete these _DISABLED directories outside of ES-DE. Alternatively you could just completely delete the theme from the user interface using the _Y_ button and start a fresh download.
+If you have manually downloaded any of the themes from the [official themes list](https://docs.es-de.org/themes-list) then these would need to be downloaded again as they will not contain the necessary information required by the theme downloader. A dialog will be presented to inform you about this and the theme directory will be renamed by adding the _DISABLED extension to its name. To conserve disk space it's a good idea to manually delete these _DISABLED directories outside of ES-DE. Alternatively you could just completely delete the theme from the user interface using the _Y_ button and start a fresh download.
 
 On Android specifically all theme directories that were previously renamed with the _DISABLED suffix are automatically deleted every time the theme downloader is started. This is the case as Android prevents direct access to the theme directory due to it being located on application-internal storage, meaning it's not possible to manually delete these directories.
 
@@ -1201,7 +1201,7 @@ The built-in game importer makes it possible to import games for some systems. T
 
 You can access the game importer either from the _Utilities_ menu on the main menu, or from the _"No ROMs"_ interface that is shown on application startup if ES-DE can't find any games.
 
-The importer is configured using an es_import_rules.xml file that can also be user-customized in the same way as the find rules. If you're interested in doing that you can find more information in the _es_import_rules.xml_ section of the [INSTALL-DEV.md](INSTALL-DEV.md#es_import_rulesxml) document.
+The importer is configured using an es_import_rules.xml file that can also be user-customized in the same way as the find rules. If you're interested in doing that you can find more information in the _es_import_rules.xml_ section of the [Building and advanced configuration](INSTALL-DEV.md#es_import_rulesxml) document.
 
 On Android the game importer offers the ability to import icons, banners and logos for native apps and games, and on desktop operating systems the importer is simplified and allows you to simply import the games and applications.
 
@@ -1259,7 +1259,7 @@ Below are the import rules that are part of the bundled configuration.
 
 Let's start with the simple scenario of a single ROM file per game, which is the case for the majority of platforms. For this example we're setting up ES-DE to play Nintendo Entertainment System games.
 
-The supported file extensions are listed in [android/es_systems.xml](resources/systems/android/es_systems.xml), [linux/es_systems.xml](resources/systems/linux/es_systems.xml), [linuxarm/es_systems.xml](resources/systems/linuxarm/es_systems.xml), [macos/es_systems.xml](resources/systems/macos/es_systems.xml) and [windows/es_systems.xml](resources/systems/windows/es_systems.xml) but if you generated the game system directories on first application startup or later via _Create/update system directories_ in the _Utilities_ menu, then there will be a file named systeminfo.txt in each game system directory that includes the list of supported file extensions.
+The supported file extensions are listed in [android/es_systems.xml](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/android/es_systems.xml), [linux/es_systems.xml](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linux/es_systems.xml), [linuxarm/es_systems.xml](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linuxarm/es_systems.xml), [macos/es_systems.xml](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/macos/es_systems.xml) and [windows/es_systems.xml](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/windows/es_systems.xml) but if you generated the game system directories on first application startup or later via _Create/update system directories_ in the _Utilities_ menu, then there will be a file named systeminfo.txt in each game system directory that includes the list of supported file extensions.
 
 Here is a simplified example from linux/es_systems.xml:
 
@@ -1810,7 +1810,7 @@ This emulator is a bit confusing in that both the core FS-UAE binary as well as 
 If installing FS-UAE from the AUR then the Launcher is not included, but if you instead install the FS-UAE Launcher specifically then FS-UAE will be installed as it's a dependency. For the Flatpak release the Launcher is included together with the emulator even though the Flatpak doesn't mention this fact.
 
 On macOS and Windows you need to manually download and install both FS-UAE and FS-UAE Launcher:\
-https://github.com/FrodeSolheim/fs-uae/releases\
+https://github.com/FrodeSolheim/fs-uae/releases \
 https://github.com/FrodeSolheim/fs-uae-launcher/releases
 
 If you however install the fs-uae-launcher Cask via Homebrew in macOS then it will also install the emulator.
@@ -2885,7 +2885,7 @@ To run the games you simply execute their .pak file, which can be placed in the 
 
 PICO-8 Fantasy Console is a game engine developed by [Lexaloffle Games](https://www.lexaloffle.com/pico-8.php) that you need to buy a license for to use. Doing so will provide you with download links to releases for Linux, macOS and Windows. Make sure to use the 64-bit release as the 32-bit release reportedly has some technical issues. For Linux on ARM64/AArch64 you need to download the Raspberry Pi build even if you're not using a Raspberry Pi computer. On macOS and Windows the installation is straightforward, but on Linux you need to place PICO-8 in a location recognized by ES-DE. See the [Using manually downloaded emulators on Linux](USERGUIDE-DEV.md#using-manually-downloaded-emulators-on-linux) section of this guide for more details.
 
-On Android it's recommended to use the [unofficial PICO-8 wrapper](https://github.com/Macs75/pico8-android) together with the official Raspberry Pi build of PICO-8. Alternatively you could use the Fake-08 RetroArch core, although this needs to be manually downloaded. How that is done is covered briefly in the [ANDROID.md](ANDROID.md#fake-08) document.
+On Android it's recommended to use the [unofficial PICO-8 wrapper](https://github.com/Macs75/pico8-android) together with the official Raspberry Pi build of PICO-8. Alternatively you could use the Fake-08 RetroArch core, although this needs to be manually downloaded. How that is done is covered briefly in the [Android](ANDROID-DEV.md#fake-08) documentation.
 
 After the emulator has been installed you are ready to add some games. There are two ways to play games using PICO-8, either to add them to ES-DE as for any other system, or using the built-in Splore tool to explore and run games all through the PICO-8 user interface.
 
@@ -4523,7 +4523,7 @@ Whether to exit the application when swiping back or pressing the back button.
 
 **Debug mode**
 
-Enabling this option will output detailed debug messages to es_log.txt and it also makes it possible to use the debug overlays and shortcuts which are documented in more depth in [INSTALL-DEV.md](INSTALL-DEV.md#debug-mode). Enabling this setting is equivalent to passing the --debug command line option. Make sure to only enable this setting when you really need it as it will slow down the application and cause the es_log.txt file to grow substantially. When passing the --debug command line option this setting will be grayed out in the menu.
+Enabling this option will output detailed debug messages to es_log.txt and it also makes it possible to use the debug overlays and shortcuts which are documented in more depth in [Building and advanced configuration](INSTALL-DEV.md#debug-mode). Enabling this setting is equivalent to passing the --debug command line option. Make sure to only enable this setting when you really need it as it will slow down the application and cause the es_log.txt file to grow substantially. When passing the --debug command line option this setting will be grayed out in the menu.
 
 **Display GPU statistics overlay**
 
@@ -4951,11 +4951,11 @@ If you're migrating from a previous version of EmulationStation that has absolut
 
 There are numerous locations throughout ES-DE where custom scripts will be executed if the option to do so has been enabled in the settings. By default it's deactivated so be sure to enable it to use this feature.
 
-The setup for event scripts is a bit technical, so refer to the [INSTALL-DEV.md](INSTALL-DEV.md#custom-event-scripts) document to see how it's configured.
+The setup for event scripts is a bit technical, so refer to the [Building and advanced configuration](INSTALL-DEV.md#custom-event-scripts) document to see how it's configured.
 
 ## Command line options
 
-See the [INSTALL-DEV.md](INSTALL-DEV.md#command-line-options) document for a list of the command line options per operating system.
+See the [Building and advanced configuration](INSTALL-DEV.md#command-line-options) document for a list of the command line options per operating system.
 
 ## Supported game systems
 
@@ -4992,7 +4992,7 @@ On Windows the following emulators provide a way to inform ES-DE where they have
 Default emulator/Alternative emulators columns: \
 **[L]**: Linux, **[M]**: macOS, **[W]**: Windows
 
-For a list of supported systems for Linux on AArch64, see the [LINUX-AARCH64-DEV.md](LINUX-AARCH64-DEV.md#supported-game-systems) document.
+For a list of supported systems for Linux on AArch64, see the [Linux on AArch64](LINUX-AARCH64-DEV.md#supported-game-systems) document.
 
 All emulators are RetroArch cores unless marked as **(Standalone)**, **(Wine)** or **(Proton)**
 

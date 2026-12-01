@@ -8,7 +8,7 @@ https://git.es-de.org/themes/theme-engine-examples-es-de
 
 More themes to use as a starting point can be found on the official themes list:
 
-https://git.es-de.org/themes/themes-list
+https://docs.es-de.org/themes-list
 
 There is also some documentation written by lilbud covering general tips and tricks as well as how to port themes from the legacy RetroPie theme engine to ES-DE:
 
@@ -16,10 +16,10 @@ https://github.com/lilbud/es-de-theme-stuff
 
 To test whether your theme includes support for all ES-DE systems, download one of the following archives which contain ROM directory trees fully populated with dummy files:
 
-[ROMs_ALL_Android.zip](tools/system-dirs-dummy-files/ROMs_ALL_Android.zip)\
-[ROMs_ALL_Linux.zip](tools/system-dirs-dummy-files/ROMs_ALL_Linux.zip)\
-[ROMs_ALL_macOS.zip](tools/system-dirs-dummy-files/ROMs_ALL_macOS.zip)\
-[ROMs_ALL_Windows.zip](tools/system-dirs-dummy-files/ROMs_ALL_Windows.zip)
+[ROMs_ALL_Android.zip](https://git.es-de.org/application/es-de-frontend/src/branch/master/tools/system-dirs-dummy-files/ROMs_ALL_Android.zip)\
+[ROMs_ALL_Linux.zip](https://git.es-de.org/application/es-de-frontend/src/branch/master/tools/system-dirs-dummy-files/ROMs_ALL_Linux.zip)\
+[ROMs_ALL_macOS.zip](https://git.es-de.org/application/es-de-frontend/src/branch/master/tools/system-dirs-dummy-files/ROMs_ALL_macOS.zip)\
+[ROMs_ALL_Windows.zip](https://git.es-de.org/application/es-de-frontend/src/branch/master/tools/system-dirs-dummy-files/ROMs_ALL_Windows.zip)
 
 If you unzip and temporarily replace your ROMs directory with one of these, every system will be enabled on startup. Just make sure to use 7-Zip if you are using Windows as there is a bug in the built-in compression utility which leads to extensionless files not getting unpacked.
 
