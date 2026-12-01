@@ -191,7 +191,6 @@ So to have a fully translated experience it's important to work together with th
 This repository can be found here:\
 https://git.es-de.org/themes/system-metadata
 
-And here is a link to the language section of the theme engine documentation which contains some further relevant information:\
-[THEMES.md](THEMES.md#languages)
+You can also find some additional relevant information in the language section of the [Theme engine reference](THEMES.md#languages) documentation.
 
 Discussions regarding theme translations are also covered in the ES-DE Discord server.

@@ -1,7 +1,5 @@
 # ES-DE Frontend - Frequently Asked Questions for Android
 
-In addition to this document it's a good idea to read the [Android documentation](ANDROID.md) and the [User guide](USERGUIDE.md).
-
 ## Is this the same application as the releases for Linux, macOS and Windows?
 
 Yes it's the exact same application, with only some minor differences. This means that it behaves exactly as you're used to from those other platforms, and it means that you can transfer files between your Android device and any other devices where you have ES-DE installed. This for example includes your game ROMs, gamelists, scraped media and custom collections.

@@ -4,27 +4,27 @@ ES-DE is developed using an agile methodology so which features to include per r
 
 A more detailed breakdown can be found on the [Kanban](https://git.es-de.org/application/es-de-frontend/projects/1) board, and for previous releases the [Changelog](CHANGELOG.md) contains all relevant details.
 
-**General functionality**
+## General functionality
 
 * RetroAchievements.org integration
 * Bulk metadata editor
 * Background music
 
-**User interface**
+## User interface
 
 * Simple file browsing component
 
-**Theme engine**
+## Theme engine
 
 * Composite element support for enabling advanced and finely controlled layouts
 * Element animation support (storyboards)
 * Scrollbar component for the system and gamelist views
 
-**Scraper**
+## Scraper
 
 * Support for additional scraper services
 
-**Infrastructure**
+## Infrastructure
 
 * New texture/cache manager with improved memory management and performance
 * Better and more accurate RAM and VRAM usage statistics

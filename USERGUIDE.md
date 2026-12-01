@@ -18,7 +18,7 @@ You can always close the application immediately using the keyboard, by default 
 For additional details, read on below.
 
 There are also installation videos available at the ES-DE YouTube channel:\
-https://www.youtube.com/channel/UCosLuC9yIMQPKFBJXgDpvVQ
+https://www.youtube.com/@ES-DE_Frontend
 
 ## Installation and first startup
 
@@ -285,7 +285,7 @@ In order for ES-DE to find these emulators you need to add their directories to 
 
 The second alternative is to use the portable/ZIP release of ES-DE. This can be unzipped anywhere, including to removable devices such as hard drives or USB memory sticks. Together with games and emulators this makes for a fully portable retrogaming solution. There is a README.txt file distributed with this release that describes the setup, but essentially you just place your games in the ROMs directory and your emulators in the Emulators directory, both of which are included in the portable release.
 
-If you want to create your own portable installation from scratch or customize the setup, [INSTALL.md](INSTALL.md#portable-installation-on-windows) provides additional details.
+If you want to create your own portable installation from scratch or customize the setup, the [Building and advanced configuration](INSTALL.md#portable-installation-on-windows) document provides additional details.
 
 A number of systems have alternative emulator entries named _Shortcut or script_ which allows the direct execution of .lnk shortcut files or .bat batch files. It's not possible by default to directly launch .ps1 PowerShell scripts. As running PowerShell scripts is not even enabled by default on Windows they are for sure not recommended. If you still want to use them the best approach is to execute them via either a .lnk shortcut file or a .bat wrapper script where you explicitly call powershell.exe with the -command flag. If you instead insist on running them directly from ES-DE, you'll need to add a custom system or find rule configuration where you execute powershell.exe instead of cmd.exe and you'll also need to add .ps1 as a file extension for each relevant system.
 
@@ -1628,14 +1628,11 @@ cp -r /var/lib/flatpak/app/com.supermodel3.Supermodel/x86_64/stable/active/files
 cp -r /var/lib/flatpak/app/com.supermodel3.Supermodel/x86_64/stable/active/files/bin/Config .
 ```
 
-An alternative approach which is recommended is to download the ES-DE specific [Supermodel_config_2023-10-29.zip](https://gitlab.com/es-de/emulationstation-de/-/package_files/99624455/download) configuration package. Follow the instructions in the included Readme.txt file, in summary you need to place the `Assets`, `Config` and `NVRAM` directories into `~/ROMs/model3/` and you should be good to go. This package provides per-game button mappings and NVRAM files.
+An alternative approach which is recommended is to download the ES-DE specific [Supermodel_config_2023-10-29.zip](https://cdn.es-de.org/misc/Supermodel_config_2023-10-29.zip) configuration package. Follow the instructions in the included Readme.txt file, in summary you need to place the `Assets`, `Config` and `NVRAM` directories into `~/ROMs/model3/` and you should be good to go. This package provides per-game button mappings and NVRAM files.
 
 This approach should hopefully work fine if you have installed Supermodel via the AUR as well, and it may work on macOS and Windows too although you probably need to customize the Supermodel.ini file a bit. However, on Windows the files should go into the emulator installation directory and not into the ~/ROMs/model3/ directory.
 
 To enable fullscreen mode on macOS and Windows, add `FullScreen=1` to Config/Supermodel.ini as this setting does not seem to be included by default.
-
-The following page provides a lot of additional useful information on how to configure Supermodel (the contents of the custom config package is based on this work):\
-https://forums.launchbox-app.com/files/file/3857-sega-model-3-supermodel-git-everything-pre-configured-inc-controls-for-pc-controller-mouse-light-guns-test-menus-configured-free-play-all-games-in-english-2-player-mouse-support-audio-adjusted-layout-imagesthe-whole-9-yards/?tab=comments
 
 It's also possible to add per-game command line parameters that will be passed to Supermodel on launch. To accomplish this, create a file named _\<game\>.commands_ in the same directory as the game file, for example `daytona2.commands` and add the options to this file. Here is an example of what the file contents could look like:
 ```

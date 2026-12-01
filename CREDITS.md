@@ -1,6 +1,6 @@
 # ES-DE Frontend - Credits
 
-# Programming
+## Programming
 
 **ES-DE**\
 Leon Styhre
@@ -11,11 +11,11 @@ RetroPie community
 **Original EmulationStation**\
 Alec Lofquist
 
-# Original UI Art & Design
+## Original UI Art & Design
 
 Nils Bonenberger
 
-# Translations
+## Translations
 
 **English (United Kingdom)** \
 Weestuarty \
@@ -76,11 +76,11 @@ wakeboxer \
 **Traditional Chinese** \
 Hsin Chiang
 
-# Licenses
+## Licenses
 
 Please find the individual license files inside the [licenses](https://git.es-de.org/application/es-de-frontend/src/branch/master/licenses) directory in our Git repository. There is also additional license information in the headers of most source files.
 
-# Libraries
+## Libraries
 
 BlueZ \
 https://github.com/bluez/bluez
@@ -172,7 +172,7 @@ https://gitlab.xiph.org/xiph/vorbis
 zstd \
 https://github.com/facebook/zstd
 
-# Code
+## Code
 
 Some code (like the virtual keyboard) was borrowed from Batocera EmulationStation \
 https://batocera.org
@@ -189,7 +189,7 @@ https://www.retroarch.com
 The blur GLSL shaders were based on code from the following repository  \
 https://github.com/Jam3/glsl-fast-gaussian-blur
 
-# Resources
+## Resources
 
 Akrobat font \
 https://www.fontfabric.com/fonts/akrobat
@@ -224,13 +224,13 @@ https://www.mamedev.org
 CA certificates (for TLS/SSL support on Windows) \
 https://wiki.mozilla.org/CA
 
-# Linear Theme
+## Linear Theme
 
 The Linear theme is based on [ESonline](https://github.com/Weestuarty/esonline-es-de) by Weestuarty.
 
 [Carousel icons](https://github.com/szymon-kulak/es-de-moderntheme-nsoicons) originally made by Szymon Kulak and modified by the ES-DE project.
 
-# Modern Theme
+## Modern Theme
 
 The Modern theme is based on [es-theme-switch](https://github.com/lilbud/es-theme-switch) by lilbud, and it was modified for ES-DE by Sophia Hadash.
 
@@ -240,7 +240,7 @@ Default [carousel icons](https://github.com/szymon-kulak/es-de-moderntheme-nsoic
 
 Some logotype graphics by Dan Patrick.
 
-# Slate Theme
+## Slate Theme
 
 The Slate theme is based on [recalbox-multi](https://gitlab.com/recalbox/recalbox-themes) by the Recalbox community, prior to their license change in 2018.
 
@@ -250,7 +250,7 @@ Some console and controller vector graphics by Bezza191.
 
 Some logotype graphics by Dan Patrick.
 
-# Sounds
+## Sounds
 
 Used by the default Slate theme as well as for fallback sounds (for themes that lack navigation sounds).
 
