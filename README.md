@@ -7,6 +7,9 @@ It's officially supported on Android, Linux, macOS, Windows and Haiku. There is 
 Website:\
 https://es-de.org
 
+Documentation:\
+https://docs.es-de.org
+
 Patreon:\
 https://www.patreon.com/es_de
 
@@ -39,30 +42,6 @@ https://git.es-de.org/themes/themes-list
 Visit https://es-de.org to download the latest ES-DE release.
 
 The Android port of ES-DE is a paid app, which you can get on [Patreon](https://www.patreon.com/es_de), the [Samsung Galaxy Store](https://galaxystore.samsung.com/detail/org.es_de.frontend.galaxy) and [Huawei AppGallery](https://appgallery.huawei.com/#/app/C111315115).
-
-## Additional information
-
-[FAQ.md](FAQ.md) -  Frequently Asked Questions
-
-[FAQ-ANDROID.md](FAQ-ANDROID.md) -  Frequently Asked Questions specifically for Android
-
-[USERGUIDE.md](USERGUIDE.md) / [USERGUIDE-DEV.md](USERGUIDE-DEV.md) - Comprehensive guide and reference for all application settings
-
-[ANDROID.md](ANDROID.md) / [ANDROID-DEV.md](ANDROID-DEV.md) - Documentation specifically for Android
-
-[LINUX-AARCH64.md](LINUX-AARCH64.md) / [LINUX-AARCH64-DEV.md](LINUX-AARCH64-DEV.md) - Documentation specifically for Linux on AArch64/ARM64
-
-[HAIKU.md](HAIKU.md) - Documentation specifically for Haiku
-
-[INSTALL.md](INSTALL.md) / [INSTALL-DEV.md](INSTALL-DEV.md) - Building from source code and advanced configuration topics
-
-[THEMES.md](THEMES.md) / [THEMES-DEV.md](THEMES-DEV.md) - Guide and reference for theme development
-
-[CHANGELOG.md](CHANGELOG.md) - Detailed list of changes for all past releases and the in-development version
-
-[ROADMAP.md](ROADMAP.md) - List of major features planned to be added in the future
-
-[CREDITS.md](CREDITS.md) - An attempt to credit the individuals and projects which made ES-DE possible
 
 ## Some feature highlights
 
