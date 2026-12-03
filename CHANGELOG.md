@@ -1091,7 +1091,7 @@ A number of minor improvements and bug fixes are also part of this release.
 * Replaced the default d-pad helpsystem images to make them more legible when using smaller screen sizes
 * Placeholder entries in es_systems.xml are now skipped by default when creating the system directories and systeminfo.txt files
 * Added a CreatePlaceholderSystemDirectories option that can be manually set in es_settings.xml to still create placeholder directories
-* Changed the ScreenScraper URL from https://www.screenscraper.fr/api2 to https://api.screenscraper.fr/api2
+* Changed the ScreenScraper URL from www.screenscraper.fr/api2 to api.screenscraper.fr/api2
 * Added support for more extreme vertical resolutions than previously allowed
 * Added support for the 19.5:9, 20:9 and 1:1 display aspect ratios
 * If any legacy theme configuration is encountered the error messages now simply state that the config is unsupported

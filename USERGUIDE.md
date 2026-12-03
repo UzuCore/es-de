@@ -329,7 +329,7 @@ https://en.wikipedia.org/wiki/Symbolic_link
 
 ## Specific notes for Linux on ARM
 
-The Linux on AArch64 port of ES-DE is covered by the dedicated [Linux on AArch64](LINUX-AARCH64.md) document.
+The Linux on AArch64 port of ES-DE is covered by the dedicated [Linux on AArch64](LINUX-AARCH64.md) documentation.
 
 ## Specific notes for Android
 
@@ -372,7 +372,7 @@ Although it's possible to make a copy of the bundled configuration file, to modi
 
 For example you may want to replace the emulator launch command, modify the full name or change the supported file extensions for a single system. In this case it wouldn't make sense to copy the complete bundled file and just apply these minor modifications, instead an es_systems.xml file only containing the configuration for that single system should be placed in the custom_systems directory.
 
-Instructions on how to customize the es_systems.xml file can be found in [Building and advanced configuration](INSTALL.md#es_systemsxml).
+Instructions on how to customize the es_systems.xml file can be found in the [Building and advanced configuration](INSTALL.md#es_systemsxml) document.
 
 In addition to the above it's also possible to customize the find rules via the `es_find_rules.xml` file. The logic is essentially identical to what is described for es_systems.xml, and details regarding this file can be found in [Building and advanced configuration](INSTALL.md#es_find_rulesxml) as well.
 
@@ -724,8 +724,7 @@ Note that if using the AppImage release on Linux, then there is no installation 
 
 If you would like to customize the Linear, Modern or Slate themes, simply make a copy of their directories to `ES-DE/themes/` and then those copies will take precedence over the ones in the application installation directory.
 
-Refer to the official themes list for a selection of high-quality themes (these are also available via the built-in theme downloader):\
-https://docs.es-de.org/themes-list
+Refer to the [official themes list](https://docs.es-de.org/themes-list) for a selection of high-quality themes (these are also available via the built-in theme downloader).
 
 ![alt text](https://cdn.es-de.org/docs/images/es-de_ui_theme_support.png "ES-DE Theme Support")
 _This is a screenshot of the Slate theme that is bundled with ES-DE for desktop operating systems (in addition to the default Linear theme)._
@@ -3334,9 +3333,9 @@ Here's an example setup where the ROMs directory is placed on internal storage:
 
 The EKA2L1 installation should be fairly straightforward, for Linux there is an official AppImage, for macOS there is a DMG installer and for Windows a zip archive release.
 
-After you have the emulator up and running you need to install ROMs for the devices you want to emulate. For the _ngage_ system you want to use the RH-29 ROM, and for the _symbian_ system ES-DE comes preconfigured with emulator entries for the RH-29 (Nokia N-Gage), RM-84 (Nokia N70) and RM-507 (Nokia N97) models. In addition to those there's a custom device entry that is explained in more depth later below. The details of ROM installation and how to setup the emulator is covered by this official YouTube video by the EKA2L1 team:
+After you have the emulator up and running you need to install ROMs for the devices you want to emulate. For the _ngage_ system you want to use the RH-29 ROM, and for the _symbian_ system ES-DE comes preconfigured with emulator entries for the RH-29 (Nokia N-Gage), RM-84 (Nokia N70) and RM-507 (Nokia N97) models. In addition to those there's a custom device entry that is explained in more depth later below.
 
-https://www.youtube.com/watch?v=rFUlsSGkRjc&list=PLkrpMo4_xadtJ_Kqvc5BSTSi39ollsAbR
+The following URL contains links to important information regarding ROMs and other topics:
 
 The following URL also contains links to important information regarding ROMs and other topics:
 
@@ -3481,7 +3480,7 @@ When running tape files there is quite some loading time involved, so it's recom
 
 **Oricutron**
 
-Although there is a macOS build available at the Oricutron [download page](http://www.petergordon.org.uk/oricutron/) this seems to not work properly, or it's unclear how it should be used. Likewise on Linux there seems to be no binaries available for download so you need to build the emulator yourself. As multiple files like images and roms are needed to run this emulator, it's easiest to download and extract the Windows version which contains all this data and then build from source code and simply copy over the `Oricutron` binary (example below using Ubuntu):
+On Linux there seems to be no binaries available for download so you need to build the emulator yourself. As multiple files like images and roms are needed to run this emulator, it's easiest to download and extract the Windows version which contains all this data and then build from source code and simply copy over the `Oricutron` binary (example below using Ubuntu):
 
 ```
 mkdir -p ~/Applications/oricutron
@@ -3672,7 +3671,7 @@ The default media directory is `~/ES-DE/downloaded_media/<system name>/<media ty
 
 This directory can however be changed using the _Game media directory_ setting in the _Other settings_ menu so make sure to check this setting before attempting to follow the instructions below. If the setting is blank, then the default directory is in use.
 
-See the [Supported game systems](USERGUIDE.md#supported-game-systems) table at the bottom of this guide for a list of all system names.
+See the [Supported game systems](USERGUIDE.md#supported-game-systems) table in this guide for a list of all system names.
 
 An example on Android:
 ```
@@ -4521,7 +4520,7 @@ Whether to exit the application when swiping back or pressing the back button.
 
 **Debug mode**
 
-Enabling this option will output detailed debug messages to es_log.txt and it also makes it possible to use the debug overlays and shortcuts which are documented in more depth in [Building and advanced configuration](INSTALL.md#debug-mode). Enabling this setting is equivalent to passing the --debug command line option. Make sure to only enable this setting when you really need it as it will slow down the application and cause the es_log.txt file to grow substantially. When passing the --debug command line option this setting will be grayed out in the menu.
+Enabling this option will output detailed debug messages to es_log.txt and it also makes it possible to use the debug overlays and shortcuts which are documented in more depth in the [Building and advanced configuration](INSTALL.md#debug-mode) document. Enabling this setting is equivalent to passing the --debug command line option. Make sure to only enable this setting when you really need it as it will slow down the application and cause the es_log.txt file to grow substantially. When passing the --debug command line option this setting will be grayed out in the menu.
 
 **Display GPU statistics overlay**
 
@@ -4738,7 +4737,7 @@ Usually provided by the scraper although it's possible to update this manually o
 
 **Rating**
 
-Rating in half-star increments. This can be set as such manually or it can be scraped, assuming the scraper service provides ratings (currently only ScreenScraper does). If an external scraper application such as [Skyscraper](https://github.com/muldjord/skyscraper) has been used that may set the ratings in fractional values such as three-quarter stars, then ES-DE will round them to the nearest half-star. When this happens, the rating stars will be colored green to notify that a rounding has taken place and a question will be asked whether to save the changes even if no other manual changes were performed.
+Rating in half-star increments. This can be set as such manually or it can be scraped, assuming the scraper service provides ratings (currently only ScreenScraper does). If an external scraper application such as [Skyscraper](https://github.com/Gemba/skyscraper) has been used that may set the ratings in fractional values such as three-quarter stars, then ES-DE will round them to the nearest half-star. When this happens, the rating stars will be colored green to notify that a rounding has taken place and a question will be asked whether to save the changes even if no other manual changes were performed.
 
 **Release date**
 

@@ -2,7 +2,7 @@
 
 ## Programming
 
-**ES-DE**\
+**ES-DE Frontend**\
 Leon Styhre
 
 **RetroPie EmulationStation**\
@@ -78,7 +78,7 @@ Hsin Chiang
 
 ## Licenses
 
-Please find the individual license files inside the [licenses](https://git.es-de.org/application/es-de-frontend/src/branch/master/licenses) directory in our Git repository. There is also additional license information in the headers of most source files.
+Please find the individual license files inside the [licenses](https://git.es-de.org/application/es-de-frontend/src/branch/master/licenses) directory in the ES-DE Git repository. There is also additional license information in the headers of most source files.
 
 ## Libraries
 
@@ -170,7 +170,7 @@ Vorbis \
 https://gitlab.xiph.org/xiph/vorbis
 
 zstd \
-https://github.com/facebook/zstd
+https://github.com/meta/zstd
 
 ## Code
 

@@ -4,8 +4,6 @@ This document contains information specific to the Android release, for more gen
 
 It's also generally recommended to read the [Frequently Asked Questions (FAQ) for Android](FAQ-ANDROID.md) document prior to diving into the information in this document.
 
-You can buy the Android APK via [Patreon](https://www.patreon.com/es_de), the [Samsung Galaxy Store](https://galaxystore.samsung.com/detail/org.es_de.frontend.galaxy) or [Huawei AppGallery](https://appgallery.huawei.com/#/app/C111315115)
-
 ## First startup and onboarding
 
 When you first start ES-DE you will be greeted by a welcome screen, this is part of the _configurator_, the ES-DE onboarding interface. The configurator is easy to use and will guide you through the necessary setup steps.
@@ -305,9 +303,8 @@ https://github.com/SSimco/Cemu/releases
 
 ### Citra
 
-The original Citra emulator project is no longer alive, but there is a fork that should work as a drop-in replacement. The Citra MMJ fork is also a viable alternative. Both of these emulators are available for download from their GitHub sites.
+The original Citra emulator project is no longer alive, but there is a fork that should work as a drop-in replacement. It can be downloaded from their GitHub site.
 
-https://github.com/PabloMK7/citra/releases \
 https://github.com/weihuoya/citra/releases
 
 ### ColEm
@@ -353,7 +350,7 @@ https://github.com/derik-dot-digital/D.Smile/releases
 
 ### DuckStation
 
-The Play store version of this emulator is getting frequent updates and is therefore recommended.
+This emulator is available from the Play store but the developer has explicitly removed frontend support so it's likely not going to be possible to launch any games from ES-DE unless you use an older version of the emulator.
 
 https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation
 
@@ -535,12 +532,6 @@ For some systems you will need to explictly set the _Start_ and _Select_ buttons
 
 There are a few more things that you may need to configure for some systems, but that's beyond the scope of this document and should be covered by the MAME emulator documentation.
 
-### Mandarine
-
-This emulator which is forked from Citra can be downloaded from their GitHub site.
-
-https://github.com/mandarine3ds/mandarine/releases
-
 ### MasterGear
 
 This emulator can be installed from the Play store as a paid app.
@@ -672,7 +663,7 @@ https://play.google.com/store/apps/details?id=io.recompiled.redream
 
 ScummVM can be installed from the Play store. There are also daily builds available on their GitHub site.
 
-https://play.google.com/store/apps/details?id=org.scummvm.scummvm\
+https://play.google.com/store/apps/details?id=org.scummvm.scummvm \
 https://buildbot.scummvm.org/#/dailybuilds
 
 ### SeedlessDS
@@ -686,12 +677,6 @@ https://github.com/SapphireRhodonite/SeedlessDS/releases
 This emulator can be downloaded from their GitHub site.
 
 https://github.com/skylersaleh/SkyEmu/releases
-
-### Skyline
-
-This emulator is not in active development any longer, but the latest release can be found on archive.org.
-
-https://archive.org/details/skyline-edge-all-versions
 
 ### Speccy
 

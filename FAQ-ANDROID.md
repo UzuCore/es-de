@@ -74,7 +74,7 @@ https://github.com/RobZombie9043/bgmusic-android-es-de
 
 ## What game systems/platforms and emulators are supported by ES-DE?
 
-See the _Supported game systems_ section at the bottom of the [Android documentation](ANDROID.md#supported-game-systems) where there's a table listing all supported systems/platforms and emulators.
+See the _Supported game systems_ section of the [Android documentation](ANDROID.md#supported-game-systems) where there's a table listing all supported systems/platforms and emulators.
 
 ## Can I split my game system directories across multiple storage devices?
 
