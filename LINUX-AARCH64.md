@@ -16,7 +16,7 @@ core_updater_buildbot_cores_url = "https://buildbot.libretro.com/nightly/linux/a
 
 Support for a lot of standalone emulators is also missing as compared to Linux on x86/x64, but as many of these have been ported to macOS ARM and Android they will hopefully be officially released on Linux AArch64 as well.
 
-For this port there is a separate set of find rules, import rules and system configuration in the [resources/systems/linuxarm](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linuxarm) directory in our Git repository.
+For this port there is a separate set of find rules, import rules and system configuration in the [resources/systems/linuxarm](https://git.es-de.org/application/es-de-frontend/src/branch/master/resources/systems/linuxarm) directory in the ES-DE Git repository.
 
 ## Running on devices that use OpenGL ES
 

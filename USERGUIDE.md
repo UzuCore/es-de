@@ -3337,8 +3337,6 @@ After you have the emulator up and running you need to install ROMs for the devi
 
 The following URL contains links to important information regarding ROMs and other topics:
 
-The following URL also contains links to important information regarding ROMs and other topics:
-
 https://eka2l1.miraheze.org/wiki/Important_Links
 
 In summary EKA2L1 works quite differently than other emulators, when you install a game it will be available to the devices that support this type of game, it means that after adding a game it will likely not be visible for all the devices you have installed. Likewise you need to tell EKA2L1 which device to use when launching a game, which is precisely why there are multiple emulator entries for the symbian system. But more about that below in the specific ngage and symbian sections.
