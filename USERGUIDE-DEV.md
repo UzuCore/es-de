@@ -440,6 +440,12 @@ This adds a game menu with a similar design to the ES-DE user interface which ma
 
 https://github.com/Teppichseite/HandheldExp
 
+**CoverRelay** _(Android only)_
+
+This app lets you import game media into ES-DE from other frontends such as iiSU, Cocoon etc.
+
+https://github.com/DrRetroMod/CoverRelay
+
 **Background Music for ES-DE on Android Using Tasker** _(Android only)_
 
 These instructions explain how to use Tasker on Android to add frontend music to ES-DE (built-in music support is on the roadmap for a future release).
