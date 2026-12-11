@@ -458,12 +458,6 @@ If you run RetroDECK then these instructions will let you use frontend music ins
 
 https://retrodeck.readthedocs.io/en/latest/wiki_experiments/retrodeck-music-player/retrodeck-music-player
 
-**ES-DE Portable Updater** _(Windows only)_
-
-This utility helps with upgrading, downgrading and repairing the ES-DE portable release, while preserving all games, emulators and settings.
-
-https://github.com/saikouforgames-glitch/ES-DE-Portable-Updater
-
 **BG_MPlayer for ES-DE** _(Windows only)_
 
 This adds frontend music to ES-DE on Windows (built-in music support is on the roadmap for a future release).
@@ -475,6 +469,18 @@ https://github.com/Naprosnia/ES-DE-Background-Music-for-Windows
 A desktop application that plays background music while you browse your game library in ES-DE, available for Linux and Windows.
 
 https://github.com/cesar-rgon/es-de-music-launcher
+
+**RetroBridge**
+
+A Dockerized web UI application that lets you curate and deploy your RomM game collection to your ES-DE devices.
+
+https://github.com/gerpy/retrobridge
+
+**ES-DE Portable Updater** _(Windows only)_
+
+This utility helps with upgrading, downgrading and repairing the ES-DE portable release, while preserving all games, emulators and settings.
+
+https://github.com/saikouforgames-glitch/ES-DE-Portable-Updater
 
 **ES-DE Translator** _(Windows only)_
 
