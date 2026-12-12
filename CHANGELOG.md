@@ -1,6 +1,6 @@
 # ES-DE Frontend - Changelog
 
-## Version 4.0.0 / 4.0.0-xx (in development)
+## Version 3.5.1 / 3.5.1-xx (in development)
 
 **Release date:** TBD
 
