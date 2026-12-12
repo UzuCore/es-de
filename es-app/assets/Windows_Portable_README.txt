@@ -2,7 +2,7 @@ ES-DE Frontend - Portable installation on Windows
 -------------------------------------------------
 
 ES-DE release:
-4.0.0-alpha
+3.5.1-alpha
 
 The latest version can be downloaded from https://es-de.org
 
