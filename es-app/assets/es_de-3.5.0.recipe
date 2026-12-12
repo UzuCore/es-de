@@ -3,7 +3,7 @@ DESCRIPTION="ES-DE (EmulationStation Desktop Edition) is a frontend for browsing
 multi-platform collection. It comes preconfigured for use with a large selection \
 of emulators and game engines."
 HOMEPAGE="https://es-de.org"
-COPYRIGHT="2024-2026 Northwestern Software AB"
+COPYRIGHT="2024-2027 Northwestern Software AB"
 LICENSE="MIT"
 REVISION="1"
 srcGitRev="50e4b600ae533d772bae3ff880d11a09b05dbe84"
