@@ -61,11 +61,11 @@ SecularSteve \
 **Swedish** \
 Leon Styhre \
 Daniel Nylander \
-**Arabic** \
-fotonom234 \
 **Vietnamese** \
 Trần Tâm \
 dungtrinh25 \
+**Arabic** \
+fotonom234 \
 **Japanese** \
 冰棍 \
 **Korean** \

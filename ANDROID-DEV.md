@@ -78,6 +78,8 @@ Some of these emulators require BIOS files, so they still need to be configured 
 
 While it's possible to split the game system directories across multiple storage devices this is not recommended. First it's tedious to setup, but more importantly it breaks portability for the installation. For instance you can't easily migrate between the different operating systems that ES-DE support and your custom collections will not be portable at all, as they will instead contain absolute paths to your games.
 
+If you still want to pursue this, there is however a utility named _ES-DE Multi-Splitter_ that helps with simplifying the setup process. You can find a link to this tool in the _Third party tools and applications_ section of the [User guide](USERGUIDE-DEV.md#third-party-tools-and-applications).
+
 The way ES-DE works is that you have a defined ROMs directory which corresponds to the %ROMPATH% variable that is used throughout the es_systems.xml file and the custom collections files. For example this is the system configuration for the samcoupe system:
 ```xml
 <system>

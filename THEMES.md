@@ -778,6 +778,7 @@ The following languages are supported:
 | en_GB         | English (United Kingdom) | English (United Kingdom) |
 | bs_BA         | Bosnian                  | Bosanski                 |
 | ca_ES         | Catalan                  | Català                   |
+| cs_CZ         | Czech                    | Čeština                  |
 | de_DE         | German                   | Deutsch                  |
 | es_ES         | Spanish (Spain)          | Español (España)         |
 | fr_FR         | French                   | Français                 |
@@ -791,6 +792,8 @@ The following languages are supported:
 | ru_RU         | Russian                  | Русский                  |
 | sr_RS         | Serbian                  | Srpski                   |
 | sv_SE         | Swedish                  | Svenska                  |
+| vi_VN         | Vietnamese               | Tiếng Việt               |
+| ar_SA         | Arabic                   | العربية                  |
 | ja_JP         | Japanese                 | 日本語                   |
 | ko_KR         | Korean                   | 한국어                   |
 | zh_CN         | Simplified Chinese       | 简体中文                 |

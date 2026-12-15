@@ -780,11 +780,16 @@ The following languages are supported:
 | en_GB         | English (United Kingdom) | English (United Kingdom) |
 | bs_BA         | Bosnian                  | Bosanski                 |
 | ca_ES         | Catalan                  | Català                   |
+| cs_CZ         | Czech                    | Čeština                  |
 | de_DE         | German                   | Deutsch                  |
 | es_ES         | Spanish (Spain)          | Español (España)         |
+| fi_FI         | Finnish                  | Suomi                    |
 | fr_FR         | French                   | Français                 |
 | hr_HR         | Croatian                 | Hrvatski                 |
+| hu_HU         | Hungarian                | Magyar                   |
+| id_ID         | Indonesian               | Bahasa Indonesia         |
 | it_IT         | Italian                  | Italiano                 |
+| ms_MY         | Malay                    | Bahasa Melayu            |
 | nl_NL         | Dutch                    | Nederlands               |
 | pl_PL         | Polish                   | Polski                   |
 | pt_BR         | Portuguese (Brazil)      | Português (Brasil)       |
@@ -793,6 +798,8 @@ The following languages are supported:
 | ru_RU         | Russian                  | Русский                  |
 | sr_RS         | Serbian                  | Srpski                   |
 | sv_SE         | Swedish                  | Svenska                  |
+| vi_VN         | Vietnamese               | Tiếng Việt               |
+| ar_SA         | Arabic                   | العربية                  |
 | ja_JP         | Japanese                 | 日本語                   |
 | ko_KR         | Korean                   | 한국어                   |
 | zh_CN         | Simplified Chinese       | 简体中文                 |

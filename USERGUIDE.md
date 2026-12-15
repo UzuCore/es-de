@@ -438,6 +438,12 @@ This adds a game menu with a similar design to the ES-DE user interface which ma
 
 https://github.com/Teppichseite/HandheldExp
 
+**ES-DE Multi-Splitter** _(Android only)_
+
+A handy utility that simplifies the setup process of splitting game systems between internal storage and an SD card.
+
+https://github.com/GotsaOfficial/ES-DE-Multi-Splitter
+
 **CoverRelay** _(Android only)_
 
 This app lets you import game media into ES-DE from other frontends such as iiSU, Cocoon etc.
