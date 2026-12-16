@@ -31,7 +31,7 @@ The following options are included:
 - 4:3
 - 21:9
 
-26 languages:
+27 languages:
 
 - English (United States)
 - English (United Kingdom)
@@ -45,6 +45,7 @@ The following options are included:
 - Français
 - Hrvatski
 - Italiano
+- Magyar
 - Nederlands
 - Polski
 - Português (Brasil)

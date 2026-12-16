@@ -152,6 +152,20 @@
             <langYourCollections>Le tue Collezioni</langYourCollections>
         </variables>
     </language>
+    <language name="hu_HU">
+        <variables>
+            <langLabelRating>Értékelés</langLabelRating>
+            <langLabelReleasedate>Kiadás dátuma</langLabelReleasedate>
+            <langLabelPlayers>Játékosok száma</langLabelPlayers>
+            <langLabelGenre>Műfaj</langLabelGenre>
+            <langLabelDeveloper>Fejlesztő</langLabelDeveloper>
+            <langLabelPublisher>Kiadó</langLabelPublisher>
+            <langLabelLastPlayed>Legutóbb játszva</langLabelLastPlayed>
+            <langLabelPlayTime>Játékidő</langLabelPlayTime>
+            <langCustomCollections>Egyedi gyűjtemények</langCustomCollections>
+            <langYourCollections>Gyűjteményeid</langYourCollections>
+        </variables>
+    </language>
     <language name="nl_NL">
         <variables>
             <langLabelRating>Waardering</langLabelRating>

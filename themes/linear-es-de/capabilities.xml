@@ -17,6 +17,7 @@
     <language>fr_FR</language>
     <language>hr_HR</language>
     <language>it_IT</language>
+    <language>hu_HU</language>
     <language>nl_NL</language>
     <language>pl_PL</language>
     <language>pt_BR</language>
@@ -53,6 +54,7 @@
         <label language="fr_FR">Foncé</label>
         <label language="hr_HR">Tamna</label>
         <label language="it_IT">Scuro</label>
+        <label language="hu_HU">Sötét</label>
         <label language="nl_NL">Donker</label>
         <label language="pl_PL">Ciemna</label>
         <label language="pt_BR">Escuro</label>
@@ -82,6 +84,7 @@
         <label language="fr_FR">Clair</label>
         <label language="hr_HR">Svjetla</label>
         <label language="it_IT">Chiaro</label>
+        <label language="hu_HU">Világos</label>
         <label language="nl_NL">Licht</label>
         <label language="pl_PL">Jasna</label>
         <label language="pt_BR">Claro</label>
@@ -127,6 +130,7 @@
         <label language="fr_FR">Liste</label>
         <label language="hr_HR">Tekstlista</label>
         <label language="it_IT">Lista testi</label>
+        <label language="hu_HU">Szöveglista</label>
         <label language="nl_NL">Tekstlijst</label>
         <label language="pl_PL">Lista tekstowa</label>
         <label language="pt_BR">Lista de texto</label>
@@ -157,6 +161,7 @@
         <label language="fr_FR">Liste sans vidéos</label>
         <label language="hr_HR">Tekstlista bez videa</label>
         <label language="it_IT">Lista testi, no video</label>
+        <label language="hu_HU">Szöveglista videók nélkül</label>
         <label language="nl_NL">Tekstlijst zonder video's</label>
         <label language="pl_PL">Lista tekstowa bez wideo</label>
         <label language="pt_BR">Lista de texto sem vídeos</label>
@@ -187,6 +192,7 @@
         <label language="fr_FR">Simple liste</label>
         <label language="hr_HR">Jednostavna tekstlista</label>
         <label language="it_IT">Lista testi semplice</label>
+        <label language="hu_HU">Egyszerű szöveglista</label>
         <label language="nl_NL">Simpele tekstlijst</label>
         <label language="pl_PL">Prosta lista tekstowa</label>
         <label language="pt_BR">Lista de texto simples</label>
@@ -217,6 +223,7 @@
         <label language="fr_FR">Simple liste sans vidéos</label>
         <label language="hr_HR">Jednostavna tekstlista bez videa</label>
         <label language="it_IT">Lista testi semplice, no video</label>
+        <label language="hu_HU">Egyszerű szöveglista videók nélkül</label>
         <label language="nl_NL">Simpele tekstlijst zonder video's</label>
         <label language="pl_PL">Prosta lista tekstowa bez wideo</label>
         <label language="pt_BR">Lista de texto simples sem vídeos</label>
@@ -247,6 +254,7 @@
         <label language="fr_FR">Carrousel</label>
         <label language="hr_HR">Vrtuljak</label>
         <label language="it_IT">Carosello</label>
+        <label language="hu_HU">Karusszel</label>
         <label language="nl_NL">Carousel</label>
         <label language="pl_PL">Karuzela</label>
         <label language="pt_BR">Carrossel</label>
@@ -277,6 +285,7 @@
         <label language="fr_FR">Simple carrousel</label>
         <label language="hr_HR">Jednostavan vrtuljak</label>
         <label language="it_IT">Carosello semplice</label>
+        <label language="hu_HU">Egyszerű karusszel</label>
         <label language="nl_NL">Simpel carousel</label>
         <label language="pl_PL">Prosta karuzela</label>
         <label language="pt_BR">Carrossel simples</label>
@@ -307,6 +316,7 @@
         <label language="fr_FR">Instantané et glissement</label>
         <label language="hr_HR">Instantno i klizivo</label>
         <label language="it_IT">Istantanea e scorri</label>
+        <label language="hu_HU">Azonnali és becsúszás</label>
         <label language="nl_NL">Direct en glijd</label>
         <label language="pl_PL">Momentalne przesunięcie</label>
         <label language="pt_BR">Instantâneo e deslizar</label>
@@ -343,6 +353,7 @@
         <label language="fr_FR">Instantané</label>
         <label language="hr_HR">Instantno</label>
         <label language="it_IT">Istantanea</label>
+        <label language="hu_HU">Azonnali</label>
         <label language="nl_NL">Direct</label>
         <label language="pl_PL">Natychmiastowe</label>
         <label language="pt_BR">Instantâneo</label>
@@ -379,6 +390,7 @@
         <label language="fr_FR">Fondu</label>
         <label language="hr_HR">Blijed</label>
         <label language="it_IT">Dissolvi</label>
+        <label language="hu_HU">Elhalványulás</label>
         <label language="nl_NL">Fade</label>
         <label language="pl_PL">Zanikanie</label>
         <label language="pt_BR">Esmaecer</label>
