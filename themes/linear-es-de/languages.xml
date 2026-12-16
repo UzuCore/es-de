@@ -12,6 +12,20 @@
         <langCustomCollections>Custom Collections</langCustomCollections>
         <langYourCollections>Your Collections</langYourCollections>
     </variables>
+    <language name="id_ID">
+        <variables>
+            <langLabelRating>Peringkat</langLabelRating>
+            <langLabelReleasedate>Tanggal Rilis</langLabelReleasedate>
+            <langLabelPlayers>Pemain</langLabelPlayers>
+            <langLabelGenre>Genre</langLabelGenre>
+            <langLabelDeveloper>Pengembang</langLabelDeveloper>
+            <langLabelPublisher>Penerbit</langLabelPublisher>
+            <langLabelLastPlayed>Permainan Terakhir</langLabelLastPlayed>
+            <langLabelPlayTime>Waktu Bermain</langLabelPlayTime>
+            <langCustomCollections>Koleksi Kustom</langCustomCollections>
+            <langYourCollections>Koleksiku</langYourCollections>
+        </variables>
+    </language>
     <language name="bs_BA">
         <variables>
             <langLabelRating>Ocjena</langLabelRating>
