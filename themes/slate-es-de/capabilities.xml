@@ -17,6 +17,7 @@
     <language>fr_FR</language>
     <language>hr_HR</language>
     <language>it_IT</language>
+    <language>hu_HU</language>
     <language>nl_NL</language>
     <language>pl_PL</language>
     <language>pt_BR</language>
@@ -53,6 +54,7 @@
         <label language="fr_FR">Foncé</label>
         <label language="hr_HR">Tamna</label>
         <label language="it_IT">Scuro</label>
+        <label language="hu_HU">Sötét</label>
         <label language="nl_NL">Donker</label>
         <label language="pl_PL">Ciemna</label>
         <label language="pt_BR">Escuro</label>
@@ -82,6 +84,7 @@
         <label language="fr_FR">Clair</label>
         <label language="hr_HR">Svjetla</label>
         <label language="it_IT">Chiaro</label>
+        <label language="hu_HU">Világos</label>
         <label language="nl_NL">Licht</label>
         <label language="pl_PL">Jasna</label>
         <label language="pt_BR">Claro</label>
@@ -111,6 +114,7 @@
         <label language="fr_FR">Glissement</label>
         <label language="hr_HR">Klizivo</label>
         <label language="it_IT">Scorri</label>
+        <label language="hu_HU">Becsúszás</label>
         <label language="nl_NL">Glijden</label>
         <label language="pl_PL">Przesunięcie</label>
         <label language="pt_BR">Deslizar</label>
@@ -145,6 +149,7 @@
         <label language="fr_FR">Instantané</label>
         <label language="hr_HR">Instantno</label>
         <label language="it_IT">Istantanea</label>
+        <label language="hu_HU">Azonnali</label>
         <label language="nl_NL">Direct</label>
         <label language="pl_PL">Natychmiastowe</label>
         <label language="pt_BR">Instantâneo</label>
@@ -181,6 +186,7 @@
         <label language="fr_FR">Fondu</label>
         <label language="hr_HR">Blijed</label>
         <label language="it_IT">Dissolvi</label>
+        <label language="hu_HU">Elhalványulás</label>
         <label language="nl_NL">Fade</label>
         <label language="pl_PL">Zanikanie</label>
         <label language="pt_BR">Esmaecer</label>
@@ -223,6 +229,7 @@
         <label language="fr_FR">Liste avec vidéos</label>
         <label language="hr_HR">Tekstlista s videima</label>
         <label language="it_IT">Lista testi con video</label>
+        <label language="hu_HU">Szöveglista videókkal</label>
         <label language="nl_NL">Tekstlijst met video's</label>
         <label language="pl_PL">Lista tekstowa z wideo</label>
         <label language="pt_BR">Lista de texto com vídeos</label>
@@ -258,6 +265,7 @@
         <label language="fr_FR">Liste sans vidéos</label>
         <label language="hr_HR">Tekstlista bez videa</label>
         <label language="it_IT">Lista testi, no video</label>
+        <label language="hu_HU">Szöveglista videók nélkül</label>
         <label language="nl_NL">Tekstlijst zonder video's</label>
         <label language="pl_PL">Lista tekstowa bez wideo</label>
         <label language="pt_BR">Lista de texto sem vídeos</label>

@@ -119,6 +119,17 @@
             <langLabelPlayTime>Tempo Di Gioco</langLabelPlayTime>
         </variables>
     </language>
+    <language name="hu_HU">
+        <variables>
+            <langLabelReleasedate>Kiadás dátuma</langLabelReleasedate>
+            <langLabelDeveloper>Fejlesztő</langLabelDeveloper>
+            <langLabelPublisher>Kiadó</langLabelPublisher>
+            <langLabelGenre>Műfaj</langLabelGenre>
+            <langLabelPlayers>Játékosok száma</langLabelPlayers>
+            <langLabelLastPlayed>Legutóbb játszva</langLabelLastPlayed>
+            <langLabelPlayTime>Játékidő</langLabelPlayTime>
+        </variables>
+    </language>
     <language name="nl_NL">
         <variables>
             <langLabelReleasedate>Datum van Uitgave</langLabelReleasedate>
