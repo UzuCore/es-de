@@ -7,6 +7,7 @@
 
     <language>en_US</language>
     <language>en_GB</language>
+    <language>id_ID</language>
     <language>bs_BA</language>
     <language>ca_ES</language>
     <language>cs_CZ</language>
@@ -41,6 +42,7 @@
     <colorScheme name="dark">
         <label language="en_US">Dark</label>
         <label language="en_GB">Dark</label>
+        <label language="id_ID">Gelap</label>
         <label language="bs_BA">Tamna</label>
         <label language="ca_ES">Fosc</label>
         <label language="cs_CZ">Tmavé</label>
@@ -68,6 +70,7 @@
     <colorScheme name="light">
         <label language="en_US">Light</label>
         <label language="en_GB">Light</label>
+        <label language="id_ID">Terang</label>
         <label language="bs_BA">Svjetla</label>
         <label language="ca_ES">Clar</label>
         <label language="cs_CZ">Světlé</label>
@@ -95,6 +98,7 @@
     <transitions name="instant">
         <label language="en_US">Instant</label>
         <label language="en_GB">Instant</label>
+        <label language="id_ID">Instan</label>
         <label language="bs_BA">Instantno</label>
         <label language="ca_ES">Instantani</label>
         <label language="cs_CZ">Okamžité</label>
@@ -129,6 +133,7 @@
     <transitions name="instantAndSlide">
         <label language="en_US">Instant and slide</label>
         <label language="en_GB">Instant and slide</label>
+        <label language="id_ID">Instan dan slide</label>
         <label language="bs_BA">Instantno i klizivo</label>
         <label language="ca_ES">Instantani i lliscar</label>
         <label language="cs_CZ">Okamžité a snímkové</label>
@@ -163,6 +168,7 @@
     <transitions name="instantAndFade">
         <label language="en_US">Instant and fade</label>
         <label language="en_GB">Instant and fade</label>
+        <label language="id_ID">Instan dan memudar</label>
         <label language="bs_BA">Instantno i blijedo</label>
         <label language="ca_ES">Instantani i desaparèixer</label>
         <label language="cs_CZ">Okamžité a prolínání</label>
@@ -203,6 +209,7 @@
     <variant name="withVideos">
         <label language="en_US">Textlist with videos</label>
         <label language="en_GB">Textlist with videos</label>
+        <label language="id_ID">Tekslist dengan video</label>
         <label language="bs_BA">Tekstlista s videima</label>
         <label language="ca_ES">Llistat amb vídeos</label>
         <label language="cs_CZ">Seznam s videi</label>
@@ -236,6 +243,7 @@
     <variant name="withoutVideos">
         <label language="en_US">Textlist without videos</label>
         <label language="en_GB">Textlist without videos</label>
+        <label language="id_ID">Tekslist tanpa video</label>
         <label language="bs_BA">Tekstlista bez videa</label>
         <label language="ca_ES">Llistat sense vídeos</label>
         <label language="cs_CZ">Seznam bez videí</label>
@@ -269,6 +277,7 @@
     <variant name="withVideosLegacy">
         <label language="en_US">Textlist with videos (legacy)</label>
         <label language="en_GB">Textlist with videos (legacy)</label>
+        <label language="id_ID">Tekslist dengan video (legacy)</label>
         <label language="bs_BA">Tekstlista s videima (staro)</label>
         <label language="ca_ES">Llistat amb vídeos (llegat)</label>
         <label language="cs_CZ">Seznam s videi (legacy)</label>
@@ -302,6 +311,7 @@
     <variant name="withoutVideosLegacy">
         <label language="en_US">Textlist without videos (legacy)</label>
         <label language="en_GB">Textlist without videos (legacy)</label>
+        <label language="id_ID">Tekslist tanpa video (legacy)</label>
         <label language="bs_BA">Tekstlista bez videa (staro)</label>
         <label language="ca_ES">Llistat sense vídeos (llegat)</label>
         <label language="cs_CZ">Seznam bez videí (legacy)</label>

@@ -10,6 +10,18 @@
         <langLabelPublisher>Publisher</langLabelPublisher>
         <langUnknown>Unknown</langUnknown>
     </variables>
+    <language name="id_ID">
+        <variables>
+            <langLabelRating>Peringkat</langLabelRating>
+            <langLabelReleasedate>Rilis</langLabelReleasedate>
+            <langLabelPlayers>Pemain</langLabelPlayers>
+            <langLabelGenre>Genre</langLabelGenre>
+            <langLabelPlayTime>Waktu Bermain</langLabelPlayTime>
+            <langLabelDeveloper>Pengembang</langLabelDeveloper>
+            <langLabelPublisher>Penerbit</langLabelPublisher>
+            <langUnknown>Tidak Diketahui</langUnknown>
+        </variables>
+    </language>
     <language name="bs_BA">
         <variables>
             <langLabelRating>Ocjena</langLabelRating>

@@ -26,10 +26,11 @@ The following options are included:
 - 4:3
 - 21:9
 
-24 languages:
+25 languages:
 
 - English (United States)
 - English (United Kingdom)
+- Bahasa Indonesia
 - Bosanski
 - Català
 - Čeština
