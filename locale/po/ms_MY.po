@@ -1,0 +1,3200 @@
+# ES-DE Frontend translation strings.
+# Copyright (c) 2024-2027 Northwestern Software AB
+# This file is distributed under the same license as the ES-DE Frontend package.
+# Northwestern Software <info@es-de.org>, 2024-2027.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ES-DE Frontend\n"
+"Report-Msgid-Bugs-To: info@es-de.org\n"
+"POT-Creation-Date: 2026-12-16 15:49+0100\n"
+"PO-Revision-Date: 2026-10-28 23:08+0800\n"
+"Last-Translator: Northwestern Software <info@es-de.org>\n"
+"Language-Team: bahasa Melayu <info@es-de.org>\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid "Network error (status:"
+msgstr "Masalah rangkaian (status:"
+
+msgid "New prerelease available:"
+msgstr "Versi pra-pelancaran baharu kini tersedia:"
+
+msgid "New release available:"
+msgstr "Keluaran baharu kini tersedia:"
+
+msgid "For more information visit"
+msgstr "Untuk maklumat lanjut, sila layari"
+
+msgid "all games"
+msgstr "semua permainan"
+
+msgid "last played"
+msgstr "kali terakhir dimainkan"
+
+msgid "favorites"
+msgstr "kegemaran"
+
+msgid "collections"
+msgstr "koleksi"
+
+#, c-format
+msgid "DISABLED '%s' IN '%s'"
+msgstr "DiLUMPUHKAN '%s' DALAM '%s'"
+
+#, c-format
+msgid "EDITING '%s' COLLECTION, ADD/REMOVE GAMES WITH %s"
+msgstr "MENYUNTING KOLEKSI '%s', TAMBAH/BUANG PERMAINAN DENGAN %s"
+
+#, c-format
+msgid "FINISHED EDITING '%s' COLLECTION"
+msgstr "SELESAI MENYUNTING KOLEKSI '%s'"
+
+msgid "Favorites"
+msgstr "Kegemaran"
+
+#, c-format
+msgid "ADDED '%s' TO '%s'"
+msgstr "MENAMBAH '%s' KEPADA '%s'"
+
+#, c-format
+msgid "REMOVED '%s' FROM '%s'"
+msgstr "MEMADAM '%s' DARIPADA '%s'"
+
+msgid "This collection is empty"
+msgstr "Koleksi ini kosong"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 1 game: '%s [%s]'"
+msgstr "Koleksi ini mengandungi 1 permainan: '%s [%s]'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 2 games: '%s [%s]' and '%s [%s]'"
+msgstr "Koleksi ini mengandungi 2 permainan: '%s [%s]' dan '%s [%s]'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 3 games: '%s [%s]', '%s [%s]' and '%s [%s]'"
+msgstr ""
+"Koleksi ini mengandungi 3 permainan: '%s [%s]', '%s [%s]' dan '%s [%s]'"
+
+#, c-format
+msgctxt "theme"
+msgid ""
+"This collection contains %i games: '%s [%s]', '%s [%s]' and '%s [%s]', among "
+"others"
+msgid_plural ""
+"This collection contains %i games: '%s [%s]', '%s [%s]' and '%s [%s]', among "
+"others"
+msgstr[0] ""
+"Koleksi ini mengandungi %i permainan: '%s [%s]', '%s [%s]' dan '%s [%s]', "
+"antara lain"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 1 game: '%s'"
+msgstr "Koleksi ini mengandungi 1 permainan: '%s'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 2 games: '%s' and '%s'"
+msgstr "Koleksi ini mengandungi dua permainan: '%s' dan '%s'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 3 games: '%s', '%s' and '%s'"
+msgstr "Koleksi ini mengandungi tiga permainan: '%s', '%s' dan '%s'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains %i games: '%s', '%s' and '%s', among others"
+msgid_plural ""
+"This collection contains %i games: '%s', '%s' and '%s', among others"
+msgstr[0] ""
+"Koleksi ini mengandungi %i permainan: '%s', '%s' dan '%s', antara lain"
+
+#, c-format
+msgctxt "theme"
+msgid "'%s' is filtered so there may be more games available"
+msgstr ""
+"'%s' sedang ditapis jadi mungkin terdapat lebih banyak permainan yang "
+"tersedia"
+
+#, c-format
+msgid "DELETED COLLECTION '%s'"
+msgstr "KOLEKSI '%s' TELAH DIPADAM"
+
+msgctxt "theme"
+msgid "unknown"
+msgstr "tidak diketahui"
+
+#, c-format
+msgctxt "theme"
+msgid "%i minute"
+msgid_plural "%i minutes"
+msgstr[0] "%i minit"
+
+#, c-format
+msgctxt "theme"
+msgid "%i hour"
+msgid_plural "%i hours"
+msgstr[0] "%i jam"
+
+#, c-format
+msgid "ERROR: MISSING PRE-COMMAND FIND RULES CONFIGURATION FOR '%s'"
+msgstr "KESILAPAN: KONFIGURASI ATURAN CARIAN PRA-ARAHAN HILANG UNTUK '%s'"
+
+msgid "ERROR: COULDN'T FIND PRE-COMMAND, HAS IT BEEN PROPERLY INSTALLED?"
+msgstr ""
+"KESILAPAN: PRA-ARAHAN TIDAK DAPAT DITEMUI, ADAKAH IA TELAH DIPASANG DENGAN "
+"BETUL?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND PRE-COMMAND '%s', HAS IT BEEN PROPERLY INSTALLED?"
+msgstr ""
+"KESILAPAN: TIDAK DAPAT MENEMUI PRA-ARAHAN '%s', ADAKAH IA TELAH DIPASANG "
+"DENGAN BETUL?"
+
+#, c-format
+msgid "ERROR: MISSING EMULATOR FIND RULES CONFIGURATION FOR '%s'"
+msgstr "KESILAPAN: KONFIGURASI ATURAN PENCARIAN EMULATOR HILANG UNTUK '%s'"
+
+msgid "ERROR: COULDN'T FIND APP, HAS IT BEEN PROPERLY INSTALLED?"
+msgstr ""
+"KESILAPAN: APLIKASI TIDAK DIJUMPA, ADAKAH IA TELAH DIPASANG DENGAN BETUL?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND APP '%s', HAS IT BEEN PROPERLY INSTALLED?"
+msgstr ""
+"KESILAPAN: TIDAK DAPAT MENEMUI APLIKASI '%s', ADAKAH IA TELAH DIPASANG "
+"DENGAN BETUL?"
+
+msgid "ERROR: COULDN'T FIND EMULATOR, HAS IT BEEN PROPERLY INSTALLED?"
+msgstr ""
+"KESILAPAN: EMULATOR TIDAK JUMPA, ADAKAH IA TELAH DIPASANG DENGAN BETUL?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND EMULATOR '%s', HAS IT BEEN PROPERLY INSTALLED?"
+msgstr ""
+"KESILAPAN: EMULATOR '%s' TIDAK DAPAT DIJUMPAI, ADAKAH IA TELAH DIPASANG "
+"DENGAN BETUL?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND EMULATOR CORE FILE '%s'"
+msgstr "KESILAPAN: TIDAK DAPAT MENEMUI FAIL TERAS EMULATOR '%s'"
+
+msgid "ERROR: INVALID ENTRY IN SYSTEMS CONFIGURATION FILE"
+msgstr "KESILAPAN: ENTRI TIDAK SAH DALAM FAIL KONFIGURASI SISTEM"
+
+#, c-format
+msgid "ERROR: MISSING CORE CONFIGURATION FOR '%s'"
+msgstr "KESILAPAN: KONFIGURASI TELAH HILANG UNTUK '%s'"
+
+#, c-format
+msgid "ERROR: INVALID %s VARIABLE ENTRY"
+msgstr "KESILAPAN: ENTRI PEMBOLEH UBAH %s TIDAK SAH"
+
+#, c-format
+msgid ""
+"ERROR: DIRECTORY DEFINED BY %s COULD NOT BE CREATED, PERMISSION PROBLEMS?"
+msgstr ""
+"KESILAPAN: Direktori yang ditentukan oleh %s tidak dapat dicipta; masalah "
+"kebenaran?"
+
+msgid "ERROR: APP OR ALIAS FILE DOESN'T EXIST OR IS UNREADABLE"
+msgstr ""
+"KESILAPAN: FAIL APLIKASI ATAU ALIAS TIDAK WUJUD ATAU TIDAK BOLEH DIBACA"
+
+msgid "ERROR: DESKTOP FILE IS INVALID OR UNREADABLE"
+msgstr "KESILAPAN: FAIL DESKTOP TIDAK SAH ATAU TIDAK BOLEH DIBACA"
+
+msgid "ERROR: DESKTOP FILE DOESN'T EXIST OR IS UNREADABLE"
+msgstr "KESILAPAN: FAIL DESKTOP TIDAK WUJUD ATAU TIDAK BOLEH DIBACA"
+
+#, c-format
+msgid "ERROR LAUNCHING GAME '%s' (ERROR CODE %i)"
+msgstr "KESILAPAN MELANCARKAN PERMAINAN '%s' (Kod KESILAPAN %i)"
+
+msgid "RATING"
+msgstr "PENARAFAN"
+
+msgid "DEVELOPER"
+msgstr "PEMAJU"
+
+msgid "PUBLISHER"
+msgstr "PENERBIT"
+
+msgid "GENRE"
+msgstr "GENRE"
+
+msgid "PLAYERS"
+msgstr "PEMAIN"
+
+msgid "FAVORITE"
+msgstr "KEGEMARAN"
+
+msgid "COMPLETED"
+msgstr "SELESAI"
+
+msgid "KIDGAME"
+msgstr "PERMAINAN BUDAK"
+
+msgid "HIDDEN"
+msgstr "TERSEMBUNYI"
+
+msgid "BROKEN"
+msgstr "Rosak"
+
+msgid "CONTROLLER"
+msgstr "PENGAWAL"
+
+msgid "ALTERNATIVE EMULATOR"
+msgstr "EMULATOR ALTERNATIF"
+
+msgid "FALSE"
+msgstr "PALSU"
+
+msgid "TRUE"
+msgstr "BENAR"
+
+msgid "UNKNOWN"
+msgstr "TIDAK DIKETAHUI"
+
+msgid "NONE SELECTED"
+msgstr "TIADA YANG DIPILIH"
+
+msgid "name, ascending"
+msgstr "nama, menaik"
+
+msgid "name, descending"
+msgstr "nama, menurun"
+
+msgid "rating, ascending"
+msgstr "penilaian, menaik"
+
+msgid "rating, descending"
+msgstr "penilaian, menurun"
+
+msgid "release date, ascending"
+msgstr "tarikh keluaran, menaik"
+
+msgid "release date, descending"
+msgstr "tarikh keluaran, menurun"
+
+msgid "developer, ascending"
+msgstr "pemaju, menaik"
+
+msgid "developer, descending"
+msgstr "pemaju, menurun"
+
+msgid "publisher, ascending"
+msgstr "penerbit, menaik"
+
+msgid "publisher, descending"
+msgstr "penerbit, menurun"
+
+msgid "genre, ascending"
+msgstr "genre, menaik"
+
+msgid "genre, descending"
+msgstr "genre, menurun"
+
+msgid "players, ascending"
+msgstr "pemain, menaik"
+
+msgid "players, descending"
+msgstr "pemain, menurun"
+
+msgid "last played, ascending"
+msgstr "kali terakhir dimainkan, menaik"
+
+msgid "last played, descending"
+msgstr "kali terakhir dimainkan, menurun"
+
+msgid "times played, ascending"
+msgstr "bilangan kali dimainkan, menaik"
+
+msgid "times played, descending"
+msgstr "bilangan kali dimainkan, menurun"
+
+msgid "play time, ascending"
+msgstr "masa bermain, menaik"
+
+msgid "play time, descending"
+msgstr "masa bermain, menurun"
+
+msgid "system, ascending"
+msgstr "sistem, menaik"
+
+msgid "system, descending"
+msgstr "sistem, menurun"
+
+msgid "ALTERNATIVE EMULATORS"
+msgstr "EMULATOR ALTERNATIF"
+
+msgid "BACK"
+msgstr "KEMBALI"
+
+msgid "back"
+msgstr "kembali"
+
+msgid "INVALID ENTRY"
+msgstr "KEMASUKAN TIDAK SAH"
+
+msgid "CLEARED ENTRY"
+msgstr "LALUAN DIBERNARKAN"
+
+msgid "NO ALTERNATIVE EMULATORS DEFINED"
+msgstr "TIADA EMULATOR ALTERNATIF YANG DITETAPKAN"
+
+msgid "CLEAR INVALID ENTRY"
+msgstr "KOSONGKAN KEMASUKAN TIDAK SAH"
+
+msgid "DEFAULT"
+msgstr "LALAI"
+
+msgid "select"
+msgstr "pilih"
+
+msgid "APPLICATION UPDATER"
+msgstr "PENGEMAS KINI APLIKASI"
+
+msgid "INSTALLATION STEPS:"
+msgstr "LANGKAH LANGKAH PEMASANGAN:"
+
+msgid "DOWNLOAD NEW RELEASE"
+msgstr "MUAT TURUN SIARAN BAHARU"
+
+msgid "DOWNLOAD NEW RELEASE TO THIS DIRECTORY:"
+msgstr "MUAT TURUN KELUARAN BAHARU KE DIREKTORI INI:"
+
+msgid "INSTALL PACKAGE"
+msgstr "PASANG PAKEJ"
+
+msgid "QUIT AND MANUALLY RESTART ES-DE"
+msgstr "KELUAR DAN MULAKAN SEMULA ES-DE SECARA MANUAL"
+
+msgid "QUIT AND MANUALLY UPGRADE ES-DE"
+msgstr "KELUAR DAN NAIK TARAF ES-DE SECARA MANUAL"
+
+msgid "STATUS MESSAGE:"
+msgstr "MESEJ STATUS:"
+
+msgid "DOWNLOAD"
+msgstr "MUAT TURUN"
+
+msgid "download new release"
+msgstr "muat turun keluaran baharu"
+
+msgid "Download directory does not exist"
+msgstr "Direktori muat turun tidak wujud"
+
+msgid "CHANGE DIRECTORY"
+msgstr "TUKAR DIREKTORI"
+
+msgid "change download directory"
+msgstr "tukar direktori muat turun"
+
+msgid "ENTER DOWNLOAD DIRECTORY"
+msgstr "MASUK KE DIREKTORI MUAT TURUN"
+
+msgid "CANCEL"
+msgstr "BATAL"
+
+msgid "cancel"
+msgstr "batal"
+
+msgid "DOWNLOAD ABORTED"
+msgstr "MUAT TURUN DIBATALKAN"
+
+msgid "NO PACKAGE SAVED TO DISK"
+msgstr "TIADA PAKEJ DISIMPAN KE DISK"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "PACKAGE WAS DOWNLOADED AND CAN BE MANUALLY INSTALLED"
+msgstr "PAKEJ TELAH DIMUAT TURUN DAN BOLEH DIPASANG SECARA MANUAL"
+
+msgid "DOWNLOADING 100%"
+msgstr "SEDANG MEMUAT TURUN 100%"
+
+msgid "Downloaded file does not match expected MD5 checksum"
+msgstr ""
+"Fail yang dimuat turun tidak sepadan dengan hasil semak MD5 yang dijangkakan"
+
+msgid "Error: Couldn't delete temporary package file, permission problems?"
+msgstr ""
+"Kesilapan: Tidak dapat memadamkan fail pakej sementara; masalah kebenaran?"
+
+msgid "Error: Couldn't write package file, permission problems?"
+msgstr "Kesilapan: Tidak dapat menulis fail pakej; masalah kebenaran?"
+
+msgid "Error: Couldn't set permissions on AppImage file"
+msgstr "Kesilapan: Tidak dapat menetapkan keizinan pada fail AppImage"
+
+#, c-format
+msgid "Downloaded %s"
+msgstr "%s telah dimuat turun"
+
+msgid "Error: Couldn't open AppImage update file for reading"
+msgstr "Kesilapan: Tidak dapat membuka fail kemas kini AppImage untuk dibaca"
+
+msgid "Error: Downloaded file does not match expected MD5 checksum"
+msgstr ""
+"Kesilapan: Fail yang dimuat turun tidak sepadan dengan hasil semak MD5 yang "
+"dijangkakan"
+
+msgid "Error: Couldn't rename running AppImage file, permission problems?"
+msgstr ""
+"Kesilapan: Tidak dapat menamakan semula fail AppImage yang sedang berjalan; "
+"masalah kebenaran?"
+
+msgid "Error: Couldn't replace running AppImage file, permission problems?"
+msgstr ""
+"Kesilapan: Tidak dapat menggantikan fail AppImage yang sedang berjalan; "
+"masalah kebenaran?"
+
+#, c-format
+msgid "Successfully installed as %s"
+msgstr "Berjaya dipasang sebagai %s"
+
+msgid "DOWNLOADING"
+msgstr "SEDANG MEMUAT TURUN"
+
+msgid "INSTALL"
+msgstr "PASANG"
+
+msgid "install package"
+msgstr "pasang pakej"
+
+msgid "Find the detailed changelog at"
+msgstr "Dapatkan log perubahan terperinci"
+
+msgid "QUIT"
+msgstr "KELUAR"
+
+msgid "quit application"
+msgstr "keluar daripada aplikasi"
+
+#, c-format
+msgid "FINISH EDITING '%s' COLLECTION"
+msgstr "SELESAIKAN PENYUNTINGAN KOLEKSI '%s'"
+
+msgid "SELECT COLLECTIONS"
+msgstr "PILIHAN KOLEKSI"
+
+msgid "AUTOMATIC GAME COLLECTIONS"
+msgstr "KOLEKSI PERMAINAN AUTOMATIK"
+
+msgid "CUSTOM GAME COLLECTIONS"
+msgstr "KOLEKSI PERMAINAN TERSUAI"
+
+msgid "CREATE NEW CUSTOM COLLECTION FROM THEME"
+msgstr "CIPAT KOLEKSI TERSUAI BAHARU DARIPADA TEMA"
+
+msgid "SELECT THEME FOLDER"
+msgstr "PILIH FOLDER TEMA"
+
+msgid "CREATE NEW CUSTOM COLLECTION"
+msgstr "CIPTA KOLEKSI TERSUAI BAHARU"
+
+msgid "NEW COLLECTION NAME"
+msgstr "NAMA KOLEKSI BAHARU"
+
+msgid "CREATE"
+msgstr "CIPTA"
+
+msgid "CREATE COLLECTION?"
+msgstr "CIPTA KOLEKSI?"
+
+msgid "DELETE CUSTOM COLLECTION"
+msgstr "PADAM KOLEKSI TERSUAI"
+
+msgid "COLLECTION TO DELETE"
+msgstr "KOLEKSI UNTUK DIPADAM"
+
+#, c-format
+msgid ""
+"THIS WILL PERMANENTLY DELETE THE COLLECTION\n"
+"'%s'\n"
+"ARE YOU SURE?"
+msgstr ""
+"INI AKAN MEMADAMKAN KOLEKSI TERSEBUT SECARA KEKAL'%s'\n"
+"ADAKAH ANDA PASTI?"
+
+msgid "YES"
+msgstr "YA"
+
+msgid "NO"
+msgstr "TIDAK"
+
+msgid "GROUP CUSTOM COLLECTIONS"
+msgstr "KOLEKSI TERSUAI KUMPULAN"
+
+msgid "IF UNTHEMED"
+msgstr "JIKA TIADA TEMA"
+
+msgid "ALWAYS"
+msgstr "SENTIASA"
+
+msgid "NEVER"
+msgstr "TIDAK SAMA SEKALI"
+
+msgid "SORT FAVORITES ON TOP FOR CUSTOM COLLECTIONS"
+msgstr "ISIH KEGEMARAN DI BAHAGIAN ATAS UNTUK KOLEKSI TERSUAI"
+
+msgid "DISPLAY STAR MARKINGS FOR CUSTOM COLLECTIONS"
+msgstr "PAPARKAN TANDA BINTANG UNTUK KOLEKSI TERSUAI"
+
+msgid "IMPORT TO SYSTEM"
+msgstr "IMPORT KE DALAM SISTEM"
+
+msgid "NO CONFIGURATION"
+msgstr "TIADA KONFIGURASI"
+
+msgid "REMOVE ENTRIES"
+msgstr "BUANG ENTRI"
+
+msgid "ALL UNSELECTED"
+msgstr "SEMUA TIDAK DIPILIH"
+
+msgid "STRIP SPECIAL CHARACTERS"
+msgstr "BUANG AKSARA KHAS"
+
+msgid "MEDIA TARGET TYPE"
+msgstr "JENIS SASARAN MEDIA"
+
+msgid "SCREENSHOTS"
+msgstr "TANGKAPAN SKRIN"
+
+msgid "TITLE SCREENS"
+msgstr "SKRIN TAJUK"
+
+msgid "COVERS"
+msgstr "PENUTUP"
+
+msgid "BACK COVERS"
+msgstr "PENUTUP BELAKANG"
+
+msgid "MARQUEES (WHEELS)"
+msgstr "KHEMAH BESAR (BERODA)"
+
+msgid "3D BOXES"
+msgstr "KOTAK 3D"
+
+msgid "PHYSICAL MEDIA"
+msgstr "MEDIA FIZIKAL"
+
+msgid "FAN ART"
+msgstr "SENI PEMINAT"
+
+msgid "MIXIMAGES"
+msgstr "MIXIMAGES"
+
+msgid "IMPORT MEDIA"
+msgstr "IMPORT MEDIA"
+
+msgid "IMPORT BANNERS OR LOGOS IF AVAILABLE"
+msgstr "IMPORT SEPANDUK ATAU LOGO JIKA ADA"
+
+msgid "OVERWRITE MEDIA FILES"
+msgstr "TULIS GANTI FAIL MEDIA"
+
+msgid "ONLY INCLUDE APPS CATEGORIZED AS GAMES"
+msgstr "HANYA SERTAKAN APLIKASI YANG DIKATEGORIKAN SEBAGAI PERMAINAN"
+
+msgid "START"
+msgstr "MULA"
+
+msgid "start importer"
+msgstr "mulakan pengimport"
+
+msgid "WORKING..."
+msgstr "SEDANG DIPROSES..."
+
+msgid "COULDN'T FIND ANYTHING TO IMPORT"
+msgstr "TIDAK DAPAT MENEMUI APA-APA UNTUK DIIMPORT"
+
+msgid "import"
+msgstr "import"
+
+#, c-format
+msgid ""
+"YOU HAVE CHOSEN TO REMOVE ALL UNSELECTED ENTRIES, THIS WILL DELETE ALL GAME "
+"FILES WITH THE \"%s\" FILE EXTENSION FROM THE \"%s\" SYSTEM DIRECTORY AND "
+"THEN IMPORT THE ENTRIES YOU SELECT ON THE NEXT SCREEN\n"
+"ARE YOU SURE?"
+msgstr ""
+"ANDA TELAH MEMILIH UNTUK MENGHAPUS SEMUA ENTRI YANG TIDAK DIPILIH, INI AKAN "
+"MENGHAPUS SEMUA FAIL PERMAINAN DENGAN PAMERAN FAIL \"%s\" DARI DIREKTORI "
+"SISTEM \"%s\" DAN SETERUSNYA MEMBAWA MASUK ENTRI YANG ANDA PILIH DI SKRIN "
+"SETERUSNYA\n"
+"ANDA PASTI?"
+
+msgid "MAKE YOUR SELECTION"
+msgstr "BUAT PILIHAN ANDA"
+
+msgid "IMPORT"
+msgstr "IMPORT"
+
+msgid "SELECT ALL"
+msgstr "PILIH SEMUA"
+
+msgid "select all"
+msgstr "pilih semua"
+
+msgid "SELECT NONE"
+msgstr "PILIH TIADA"
+
+msgid "select none"
+msgstr "pilih tiada"
+
+#, c-format
+msgid "IMPORTED %i ENTRY"
+msgid_plural "IMPORTED %i ENTRIES"
+msgstr[0] "IMPORT %i ENTRY"
+
+msgid "FILTER GAMELIST"
+msgstr "TAPIS SENARAI PERMAINAN"
+
+msgid "RESET ALL FILTERS"
+msgstr "TETAP SEMULA SEMUA PENAPIS"
+
+msgid "GAME NAME"
+msgstr "NAMA PERMAINAN"
+
+msgid "APPLY CHANGES?"
+msgstr "TERAPKAN PERUBAHAN?"
+
+msgid "NOTHING TO FILTER"
+msgstr "TIADA APA-APA UNTUK DITAPIS"
+
+msgid "GAMELIST OPTIONS"
+msgstr "PILIHAN SENARAI PERMAINAN"
+
+msgid "JUMP TO..."
+msgstr "LOMPAT KE..."
+
+msgid "SORT GAMES BY"
+msgstr "SUSUN PERMAINAN MENGIKUT"
+
+msgid "THIS SYSTEM HAS NO GAMES"
+msgstr "SISTEM INI TIDAK MEMPUNYAI PERMAINAN"
+
+msgid "ADD/REMOVE GAMES TO THIS COLLECTION"
+msgstr "TAMBAH/BUANG PERMAINAN DARIPADA KOLEKSI INI"
+
+msgid "EDIT THIS FOLDER'S METADATA"
+msgstr "SUNTING METADATA FOLDER INI"
+
+msgid "EDIT THIS GAME'S METADATA"
+msgstr "SUNTING METADATA PERMAINAN INI"
+
+msgid "ENTER FOLDER (OVERRIDE FOLDER LINK)"
+msgstr "MASUK KE FOLDER (GANTI PAUTAN FOLDER)"
+
+msgid "CLOSE"
+msgstr "TUTUP"
+
+msgid "close"
+msgstr "tutup"
+
+msgid "APPLY"
+msgstr "MOHON"
+
+msgid "apply"
+msgstr "mohon"
+
+msgid "close (apply)"
+msgstr "tutup (gunakan)"
+
+msgid "close (cancel)"
+msgstr "tutup (batal)"
+
+msgid "LAUNCHING GAME"
+msgstr "MELANCARKAN PERMAINAN"
+
+msgid "HELP PROMPTS"
+msgstr "GESAAN BANTUAN"
+
+msgid "TOP"
+msgstr "ATAS"
+
+msgid "BOTTOM"
+msgstr "BAWAH"
+
+msgid "DISABLED"
+msgstr "DILUMPUHKAN"
+
+msgid "DISPLAY MEDIA TYPES"
+msgstr "JENIS MEDIA PAPARAN"
+
+msgid "KEEP VIDEOS RUNNING WHEN VIEWING IMAGES"
+msgstr "PASTIKAN VIDEO TERUS DIMAINKAN SEMASA MELIHAT IMEJ"
+
+msgid "STRETCH VIDEOS TO SCREEN RESOLUTION"
+msgstr "PASTIKAN VIDEO MENGIKUT RESOLUSI SKRIN"
+
+msgid "RENDER SCANLINES FOR VIDEOS"
+msgstr "RENDER GARIS IMBASAN UNTUK VIDEO"
+
+msgid "RENDER BLUR FOR VIDEOS"
+msgstr "RENDER KABUR UNTUK VIDEO"
+
+msgid "RENDER SCANLINES FOR SCREENSHOTS AND TITLES"
+msgstr "JANA GARIS IMBASAN UNTUK TANGKAPAN SKRIN DAN TAJUK"
+
+msgid "MAIN MENU"
+msgstr "MAIN MENU"
+
+msgid "SCRAPER"
+msgstr "PENGIKIS"
+
+msgid "UI SETTINGS"
+msgstr "TETAPAN ANTARA MUKA PENGGUNA"
+
+msgid "SOUND SETTINGS"
+msgstr "TETAPAN BUNYI"
+
+msgid "INPUT DEVICE SETTINGS"
+msgstr "TETAPAN PERANTI INPUT"
+
+msgid "GAME COLLECTION SETTINGS"
+msgstr "TETAPAN KOLEKSI PERMAINAN"
+
+msgid "OTHER SETTINGS"
+msgstr "TETAPAN LAIN"
+
+msgid "UTILITIES"
+msgstr "UTILITI"
+
+msgid "QUIT ES-DE"
+msgstr "KELUAR ES-DE"
+
+msgid "THEME"
+msgstr "TEMA"
+
+msgid "THEME DOWNLOADER"
+msgstr "PEMUAT TURUN TEMA"
+
+msgid "THEME VARIANT"
+msgstr "VARIAN TEMA"
+
+msgid "NONE DEFINED"
+msgstr "TIADA YANG DITETAPKAN"
+
+msgid "THEME COLOR SCHEME"
+msgstr "SKIM WARNA TEMA"
+
+msgid "THEME FONT SIZE"
+msgstr "SAIZ FON TEMA"
+
+msgid "THEME ASPECT RATIO"
+msgstr "NISBAH ASPEK TEMA"
+
+msgid "THEME TRANSITIONS"
+msgstr "PERALIHAN TEMA"
+
+msgid "AUTOMATIC"
+msgstr "AUTOMATIK"
+
+msgid "THEME PROFILE"
+msgstr "PROFIL TEMA"
+
+msgid "INSTANT (BUILT-IN)"
+msgstr "SEGERA (TERBINA DALAM)"
+
+msgid "SLIDE (BUILT-IN)"
+msgstr "GELONGSOR (TERBINA DALAM)"
+
+msgid "FADE (BUILT-IN)"
+msgstr "PUDAR (TERBINA DALAM)"
+
+msgid "THEME LANGUAGE"
+msgstr "BAHASA TEMA"
+
+msgid "APPLICATION LANGUAGE"
+msgstr "BAHASA APLIKASI"
+
+msgid "QUICK SYSTEM SELECT"
+msgstr "PILIHAN SISTEM PANTAS"
+
+msgid "LEFT/RIGHT OR SHOULDERS"
+msgstr "KIRI/KANAN ATAU BAHU"
+
+msgid "LEFT/RIGHT OR TRIGGERS"
+msgstr "KIRI/KANAN ATAU PICU"
+
+msgid "SHOULDERS"
+msgstr "BAHU"
+
+msgid "TRIGGERS"
+msgstr "PICU"
+
+msgid "LEFT/RIGHT"
+msgstr "KIRI/KANAN"
+
+msgid "SYSTEM ON STARTUP"
+msgstr "SISTEM SEMASA PERMULAAN"
+
+msgid "STARTUP VIEW"
+msgstr "PANDANGAN SYARIKAT PEMULA"
+
+msgid "SYSTEM"
+msgstr "SISTEM"
+
+msgid "GAMELIST"
+msgstr "SENARAI PERMAINAN"
+
+msgid "SYSTEMS SORTING"
+msgstr "PENGASINGAN SISTEM"
+
+msgid "FULL NAMES OR CUSTOM"
+msgstr "NAMA PENUH ATAU TERSUAI"
+
+msgid "RELEASE YEAR"
+msgstr "TAHUN KELUARAN"
+
+msgid "MANUFACTURER, RELEASE YEAR"
+msgstr "PENGELUAR, TAHUN PELANCARAN"
+
+msgid "HW TYPE, RELEASE YEAR"
+msgstr "JENIS HW, TAHUN KELUARAN"
+
+msgid "MANUFACTURER, HW TYPE, REL. YEAR"
+msgstr "PENGILANG, JENIS HW, TAHUN PELANCARAN"
+
+msgctxt "short"
+msgid "GAMES DEFAULT SORT ORDER"
+msgstr "SUSUNAN ISI ASAL PERMAINAN"
+
+msgid "GAMES DEFAULT SORT ORDER"
+msgstr "SUSUNAN ISI ASAL PERMAINAN"
+
+msgid "MENU COLOR SCHEME"
+msgstr "SKIM WARNA MENU"
+
+msgid "DARK"
+msgstr "GELAP"
+
+msgid "DARK AND RED"
+msgstr "GELAP DAN MERAH"
+
+msgid "LIGHT"
+msgstr "CAHAYA"
+
+msgid "MENU OPENING ANIMATION"
+msgstr "ANIMASI PEMBUKAAN MENU"
+
+msgid "SCALE-UP"
+msgstr "PENINGKATAN SKALA"
+
+msgid "NONE"
+msgstr "TIADA"
+
+msgid "LAUNCH SCREEN DURATION"
+msgstr "TEMPOH SKRIN PELANCARAN"
+
+msgid "NORMAL"
+msgstr "BIASA"
+
+msgid "BRIEF"
+msgstr "RINGKASAN"
+
+msgid "LONG"
+msgstr "PANJANG"
+
+msgid "POPUP"
+msgstr "TIMBUL"
+
+msgid "UI MODE"
+msgstr "MOD ANTARA MUKA"
+
+msgid "FULL"
+msgstr "PENUH"
+
+msgid "KIOSK"
+msgstr "KIOSK"
+
+msgid "KID"
+msgstr "KANAK KANAK"
+
+#, c-format
+msgid ""
+"THIS CHANGES THE UI TO THE RESTRICTED MODE\n"
+"'KIOSK'\n"
+"THIS WILL HIDE MOST MENU OPTIONS\n"
+"TO UNLOCK AND RETURN TO THE FULL UI, ENTER THIS CODE:\n"
+"%s\n"
+"\n"
+"DO YOU WANT TO PROCEED?"
+msgstr ""
+"INI MENUKAR ANTARA MUKA PENGGUNA (UI) KEPADA MOD TERHAD\n"
+"'KIOSK'\n"
+"TINDAKAN INI AKAN MENYEMBUNYIKAN SEBAHAGIAN BESAR PILIHAN MENU\n"
+"UNTUK NYAHKUNCI DAN KEMBALI KE ANTARA MUKA PENGGUNA PENUH, MASUKKAN KOD "
+"INI:\n"
+"%s\n"
+"\n"
+"ADAKAH ANDA INGIN MENERUSKAN?"
+
+#, c-format
+msgid ""
+"THIS CHANGES THE UI TO THE RESTRICTED MODE\n"
+"'KID'\n"
+"THIS ONLY ENABLES GAMES THAT HAVE BEEN FLAGGED\n"
+"AS SUITABLE FOR CHILDREN\n"
+"TO UNLOCK AND RETURN TO THE FULL UI, ENTER THIS CODE:\n"
+"%s\n"
+"\n"
+"DO YOU WANT TO PROCEED?"
+msgstr ""
+"INI MENUKAR ANTARA MUKA PENGGUNA (UI) KEPADA MOD TERHAD\n"
+"'KANAK-KANAK'\n"
+"INI HANYA MEMBOLEHKAN PERMAINAN YANG TELAH DITANDA\n"
+"SEBAGAI SESUAI UNTUK KANAK-KANAK\n"
+"UNTUK NYAHKUNCI DAN KEMBALI KEPADA ANTARA MUKA PENGGUNA PENUH, MASUKKAN KOD "
+"INI:\n"
+"%s\n"
+"\n"
+"ADAKAH ANDA INGIN MENERUSKAN?"
+
+msgid "RANDOM ENTRY BUTTON"
+msgstr "BUTANG ENTRI RAWAK"
+
+msgid "GAMES ONLY"
+msgstr "PERMAINAN SAHAJA"
+
+msgid "GAMES AND SYSTEMS"
+msgstr "PERMAINAN DAN SISTEM"
+
+msgid "SYSTEM STATUS SETTINGS"
+msgstr "TETAPAN STATUS SISTEM"
+
+msgid "MEDIA VIEWER SETTINGS"
+msgstr "TETAPAN PEMAPAR MEDIA"
+
+msgid "SCREENSAVER SETTINGS"
+msgstr "TETAPAN PENYIMPAN SKRIN"
+
+msgid "ENABLE THEME VARIANT TRIGGERS"
+msgstr "AKTIFKAN PENCETUS VARIAN TEMA"
+
+msgid "DISPLAY CLOCK"
+msgstr "JAM PAPARAN"
+
+msgid "BLUR BACKGROUND WHEN MENU IS OPEN"
+msgstr "KABURKAN LATAR BELAKANG APABILA MENU DIBUKA"
+
+msgid "SORT FOLDERS ON TOP OF GAMELISTS"
+msgstr "SUSUN FOLDER DI ATAS SENARAI PERMAINAN"
+
+msgid "SORT FAVORITE GAMES ABOVE NON-FAVORITES"
+msgstr "SUSUN PERMAINAN KEGEMARAN DI ATAS PERMAINAN BUKAN KEGEMARAN"
+
+msgid "ADD STAR MARKINGS TO FAVORITE GAMES"
+msgstr "TAMBAHKAN TANDA BINTANG PADA PERMAINAN KEGEMARAN"
+
+msgid "ENABLE TEXTLIST QUICK SCROLLING OVERLAY"
+msgstr "DAPATKAN TINDAKAN PENSKROLAN PANTAS SENARAI TEKS"
+
+msgid "ENABLE VIRTUAL KEYBOARD"
+msgstr "AKTIFKAN PAPAN KEKUNCI MAYA"
+
+msgid "ENABLE TOGGLE FAVORITES BUTTON"
+msgstr "AKTIFKAN BUTANG TOGOL KEGEMARAN"
+
+msgid "ENABLE GAMELIST FILTERS"
+msgstr "AKTIFKAN PENAPIS SENARAI PERMAINAN"
+
+msgid "DISPLAY ON-SCREEN HELP"
+msgstr "PAPARKAN BANTUAN PADA SKRIN"
+
+msgid "AUDIO DRIVER"
+msgstr "PEMANDU AUDIO"
+
+msgid "AUDIO DRIVER (REQUIRES RESTART)"
+msgstr "PEMANDU AUDIO (MEMERLUKAN MULAI SEMULA)"
+
+msgid "SYSTEM VOLUME"
+msgstr "KELANTANGAN SISTEM"
+
+msgid "NAVIGATION SOUNDS VOLUME"
+msgstr "KELANTANGAN BUNYI NAVIGASI"
+
+msgid "VIDEO PLAYER VOLUME"
+msgstr "KELANTANGAN PEMAIN VIDEO"
+
+msgid "PLAY AUDIO FOR GAMELIST AND SYSTEM VIEW VIDEOS"
+msgstr "MAINKAN AUDIO UNTUK VIDEO PAPARAN SENARAI PERMAINAN DAN SISTEM"
+
+msgid "PLAY AUDIO FOR MEDIA VIEWER VIDEOS"
+msgstr "MAIN AUDIO UNTUK VIDEO DALAM PEMAPAR MEDIA"
+
+msgid "PLAY AUDIO FOR SCREENSAVER VIDEOS"
+msgstr "MAINKAN AUDIO UNTUK VIDEO PENYIMPAN SKRIN"
+
+msgid "ENABLE NAVIGATION SOUNDS"
+msgstr "AKTIFKAN BUNYI NAVIGASI"
+
+msgid "CONTROLLER TYPE"
+msgstr "JENIS PENGAWAL"
+
+msgid "TOUCH OVERLAY SIZE"
+msgstr "SAIZ LAPISAN SENTUH"
+
+msgid "MEDIUM"
+msgstr "SEDERHANA"
+
+msgid "LARGE"
+msgstr "BESAR"
+
+msgid "SMALL"
+msgstr "KECIL"
+
+msgid "EXTRA SMALL"
+msgstr "SANGAT KECIL"
+
+msgid "TOUCH OVERLAY OPACITY"
+msgstr "KELUTSINAN LAPISAN SENTUH"
+
+msgid "LOW"
+msgstr "RENDAH"
+
+msgid "VERY LOW"
+msgstr "SANGAT RENDAH"
+
+msgid "TOUCH OVERLAY FADE-OUT TIME"
+msgstr "MASA PUDAR LAPISAN SENTUH"
+
+msgid "ENABLE TOUCH OVERLAY"
+msgstr "AKTIFKAN LAPISAN SENTUH"
+
+msgid ""
+"DON'T DISABLE THE TOUCH OVERLAY UNLESS YOU ARE USING A CONTROLLER OR YOU "
+"WILL LOCK YOURSELF OUT OF THE APP. IF THIS HAPPENS YOU WILL NEED TO "
+"TEMPORARILY PLUG IN A CONTROLLER OR A KEYBOARD TO ENABLE THIS SETTING AGAIN, "
+"OR YOU COULD CLEAR THE ES-DE STORAGE IN THE ANDROID APP SETTINGS TO FORCE "
+"THE CONFIGURATOR TO RUN ON NEXT STARTUP"
+msgstr ""
+"JANGAN MATIKAN TUTUPAN SENTUHAN KECUALI ANDA MENGGUNAKAN PENGATUR CARA, "
+"SEBALIKNYA ANDA AKAN TERKUNCI DI LUAR APLIKASI. JIKA INI BERLAKU, ANDA PERLU "
+"MASUKKAN PENJALAR ATAU PAPAN MASAUKAN SEJENAK UNTUK MENGACTIVATE SEMULA "
+"PENETAPAN INI, ATAU ANDA BOLEH MEMAPARKAN SEMULA PENYIMPANAN ES-DE DALAM "
+"SETINGAN APLIKASI ANDROID UNTUK MEMAKSA PENYEDIA KONFIGURASI BERJALAN SEMASA "
+"MULA SEMULA"
+
+msgid "ONLY ACCEPT INPUT FROM FIRST CONTROLLER"
+msgstr "AKTIFKAN LAPISAN SENTUH"
+
+msgid "SWAP THE A/B AND X/Y BUTTONS"
+msgstr "TUKAR BUTANG A/B DAN X/Y"
+
+msgid "IGNORE KEYBOARD INPUT"
+msgstr "ABAIKAN INPUT PAPAN KEKUNCI"
+
+msgid "INPUT DEVICE NOTIFICATIONS"
+msgstr "PEMBERITAHUAN PERANTI INPUT"
+
+msgid "CONFIGURE KEYBOARD AND CONTROLLERS"
+msgstr "KONFIGUR PAPAN KEKUNCI DAN ALAT KAWALAN"
+
+msgid ""
+"THE KEYBOARD AND CONTROLLERS ARE AUTOMATICALLY CONFIGURED, BUT USING THIS "
+"TOOL YOU CAN OVERRIDE THE DEFAULT BUTTON MAPPINGS (THIS WILL NOT AFFECT THE "
+"HELP PROMPTS)"
+msgstr ""
+"PAPAN KEKUNCI DAN PENGAWAL DIKONFIGURASIKAN SECARA AUTOMATIK, TETAPI DENGAN "
+"MENGGUNAKAN ALAT INI, ANDA BOLEH MENGUBAH SUAI PEMETAAN BUTANG LALAI "
+"(TINDAKAN INI TIDAK AKAN MENJEJASKAN MESEJ PANDUAN)"
+
+msgid "PROCEED"
+msgstr "TERUSKAN"
+
+msgid "LAUNCH ON OTHER SCREEN"
+msgstr "LANCARKAN PADA SKRIN LAIN"
+
+msgid "GAME MEDIA DIRECTORY"
+msgstr "DIREKTORI MEDIA PERMAINAN"
+
+msgid "ENTER GAME MEDIA DIRECTORY"
+msgstr "MASUK KE DIREKTORI MEDIA PERMAINAN"
+
+msgid "Default directory:"
+msgstr "Direktori lalai:"
+
+msgid "SAVE"
+msgstr "SIMPAN"
+
+msgid "SAVE CHANGES?"
+msgstr "SIMPAN PERUBAHAN?"
+
+msgid "load default directory"
+msgstr "muat direktori lalai"
+
+msgid "MAX PLAY TIME TRACKING"
+msgstr "PENGESANAN MASA BERMAIN MAKSIMUM"
+
+msgid "VRAM LIMIT"
+msgstr "HAD VRAM"
+
+msgid "ANTI-ALIASING (MSAA)"
+msgstr "ANTI-ALIASING (MSAA)"
+
+msgid "2X"
+msgstr "2 KALI"
+
+msgid "4X"
+msgstr "4 KALI"
+
+msgid "ANTI-ALIASING (MSAA) (REQUIRES RESTART)"
+msgstr "ANTI-ALIASING (MSAA) (MEMERLUKAN MULA SEMULA)"
+
+msgid "DISPLAY/MONITOR INDEX"
+msgstr "INDEKS PAPARAN/MONITOR"
+
+msgid "DISPLAY/MONITOR INDEX (REQUIRES RESTART)"
+msgstr "INDEKS PAPARAN/MONITOR (MEMERLUKAN MULAI SEMULA)"
+
+msgid "ROTATE SCREEN"
+msgstr "PUTAR SKRIN"
+
+msgid "90 DEGREES"
+msgstr "90 DARJAH"
+
+msgid "180 DEGREES"
+msgstr "180 DARJAH"
+
+msgid "270 DEGREES"
+msgstr "270 DARJAH"
+
+msgid "ROTATE SCREEN (REQUIRES RESTART)"
+msgstr "PUTAR SKRIN (MEMERLUKAN MULA SEMULA)"
+
+msgid "KEYBOARD QUIT SHORTCUT"
+msgstr "PINTAS KECUALI PAPAN KEKUNCI"
+
+msgctxt "short"
+msgid "WHEN TO SAVE GAME METADATA"
+msgstr "BILA PERLU MENYIMPAN METADATA PERMAINAN"
+
+msgid "ON EXIT"
+msgstr "SEMASA KELUAR"
+
+msgid "WHEN TO SAVE GAME METADATA"
+msgstr "BILA PERLU MENYIMPAN METADATA PERMAINAN"
+
+msgid "APPLICATION UPDATES"
+msgstr "KEMASKINI APLIKASI"
+
+msgid "DAILY"
+msgstr "HARIAN"
+
+msgid "WEEKLY"
+msgstr "MINGGUAN"
+
+msgid "MONTHLY"
+msgstr "BULANAN"
+
+msgid "CHECK FOR APPLICATION UPDATES"
+msgstr "SEMAK KEMAS KINI APLIKASI"
+
+msgid "INCLUDE PRERELEASES IN UPDATE CHECKS"
+msgstr "SERTAKAN PRAKELUARAN DALAM SEMAKAN KEMASKINI"
+
+msgid "HIDE TASKBAR (REQUIRES RESTART)"
+msgstr "SEMBUNYIKAN BAR TUGAS (MEMERLUKAN MULA SEMULA)"
+
+msgid "RUN IN BACKGROUND (WHILE GAME IS LAUNCHED)"
+msgstr "JALANKAN DI LATAR BELAKANG (SEMASA PERMAINAN DILANCARKAN)"
+
+msgid "VIDEO HARDWARE DECODING (EXPERIMENTAL)"
+msgstr "NYAHKOD PERKAKASAN VIDEO (EKSPERIMEN)"
+
+msgid "UPSCALE VIDEO FRAME RATE TO 60 FPS"
+msgstr "TINGKATKAN KADAR BINGKAI VIDEO KEPADA 60 FPS"
+
+msgid "QUERY INSTALLED RETROARCH CORES (EXPERIMENTAL)"
+msgstr "SEMAK TERAS RETROARCH YANG DIPASANG (EKSPERIMEN)"
+
+msgid "USE RETROARCH IN SAF MODE (NOT RECOMMENDED)"
+msgstr "GUNAKAN RETROARCH DALAM MOD SAF (TIDAK DISYORKAN)"
+
+msgid "ENABLE ALTERNATIVE EMULATORS PER GAME"
+msgstr "AKTIFKAN EMULATOR ALTERNATIF BAGI SETIAP PERMAINAN"
+
+msgid "SHOW HIDDEN FILES AND FOLDERS"
+msgstr "PAPARKAN FAIL DAN FOLDER TERSEMBUNYI"
+
+msgid "SHOW HIDDEN GAMES"
+msgstr "PAPARKAN PERMAINAN TERSEMBUNYI"
+
+msgid "ENABLE CUSTOM EVENT SCRIPTS"
+msgstr "AKTIFKAN SKRIP PERISTIWA TERSUAI"
+
+msgid "BROWSING CUSTOM EVENTS"
+msgstr "MELAYARI PERISTIWA TERSUAI"
+
+msgid "RUN BROWSING EVENTS AS NON-BLOCKING"
+msgstr "JALANKAN PERISTIWA PELAYARAN SEBAGAI PROSES TIDAK MENGHALANG"
+
+msgid "ONLY SHOW GAMES FROM GAMELIST.XML FILES"
+msgstr "HANYA PAPARKAN PERMAINAN DARIPADA FAIL GAMELIST.XML"
+
+msgid "STRIP EXTRA MAME NAME INFO (REQUIRES RESTART)"
+msgstr "BUANG MAKLUMAT NAMA MAME TAMBAHAN (MEMERLUKAN MULA SEMULA)"
+
+msgid "DISABLE DESKTOP COMPOSITION (REQUIRES RESTART)"
+msgstr "LUMPUHKAN KOMPOSISI DESKTOP (MEMERLUKAN MULA SEMULA)"
+
+msgid "BACK BUTTON/BACK SWIPE EXITS APP"
+msgstr "BUTANG BELAKANG/LEHER BELAKANG KELUAR APLIKASI"
+
+msgid "DEBUG MODE"
+msgstr "MOD NYAHPEPIJAT"
+
+msgid "DISPLAY GPU STATISTICS OVERLAY"
+msgstr "PAPARKAN LAPISAN STATISTIK GPU"
+
+msgid "ENABLE MENU IN KID MODE"
+msgstr "AKTIFKAN MENU DALAM MOD KANAK-KANAK"
+
+msgid "SHOW QUIT MENU (REBOOT AND POWER OFF ENTRIES)"
+msgstr "PAPARKAN MENU KELUAR (PILIHAN MULAKAN SEMULA DAN MATIKAN KUASA)"
+
+msgid "GAME IMPORTER"
+msgstr "PENGIMPORT PERMAINAN"
+
+msgid "ORPHANED DATA CLEANUP"
+msgstr "PEMBERSIHAN DATA TERPISAH"
+
+msgid "CREATE/UPDATE SYSTEM DIRECTORIES"
+msgstr "CIPTA/KEMASKINI DIREKTORI SISTEM"
+
+msgid ""
+"THIS WILL CREATE ALL GAME SYSTEM DIRECTORIES INSIDE YOUR ROM FOLDER AND IT "
+"WILL ALSO UPDATE ALL SYSTEMINFO.TXT FILES. THIS IS A SAFE OPERATION THAT "
+"WILL NOT DELETE OR MODIFY YOUR GAME FILES. TO DECREASE APPLICATION STARTUP "
+"TIMES IT'S RECOMMENDED TO DELETE THE SYSTEM DIRECTORIES YOU DON'T NEED AFTER "
+"RUNNING THIS UTILITY"
+msgstr ""
+"INILAH AKAN MENCIPTA SEMUA DIREKTORI SISTEM PERMAINAN DALAM FOLDER ROM ANDA "
+"DAN JUGA AKAN MENGABARUI SEMUA FAIL SYSTEMINFO.TXT. INILAH OPERASI YANG "
+"SELAMAT YANG TIDAK AKAN MEMADANKAH ATAU MEMODIFIKASI FAIL PERMAINAN ANDA. "
+"UNTUK MENURUNKAN MASA MULAI APLIKASI, DISARANKAN UNTUK MEMADANKAH DIREKTORI "
+"SISTEM YANG TIDAK ANDA PERLUKAN SELEPAS MENJALANKAN UTILITI INI"
+
+msgid "THE SYSTEM DIRECTORIES WERE SUCCESSFULLY CREATED"
+msgstr "DIREKTORI SISTEM TELAH BERJAYA DICIPTA"
+
+msgid ""
+"ERROR CREATING SYSTEM DIRECTORIES, PERMISSION PROBLEMS OR DISK FULL? SEE THE "
+"LOG FILE FOR MORE DETAILS"
+msgstr ""
+"RALAT SEMASA MENCIPTA DIREKTORI SISTEM; MASALAH KEBENARAN ATAU CAKERA PENUH? "
+"LIHAT FAIL LOG UNTUK BUTIRAN LANJUT"
+
+msgid "RESCAN ROM DIRECTORY"
+msgstr "IMBAS SEMULA DIREKTORI ROM"
+
+msgid ""
+"THIS WILL RESCAN YOUR ROM DIRECTORY FOR CHANGES SUCH AS ADDED OR REMOVED "
+"GAMES AND SYSTEMS"
+msgstr ""
+"INI AKAN MENGIMBAS SEMULA DIREKTORI ROM ANDA UNTUK MENGESAN PERUBAHAN, "
+"SEPERTI PENAMBAHAN ATAU PENYINGKIRANPERMAINAN DAN SISTEM"
+
+msgid "REALLY QUIT?"
+msgstr "BENAR-BENAR MAHU KELUAR?"
+
+msgid "REALLY REBOOT?"
+msgstr "BENAR-BENAR MAHU MULAKAN SEMULA?"
+
+msgid "REBOOT SYSTEM"
+msgstr "MULAKAN SEMULA SISTEM"
+
+msgid "REALLY POWER OFF?"
+msgstr "BENAR-BENAR MAHU MATIKAN?"
+
+msgid "POWER OFF SYSTEM"
+msgstr "SISTEM MATI KUASA"
+
+msgid "REALLY SUSPEND?"
+msgstr "BENAR-BENAR MAHU MENANGGUH?"
+
+msgid "SUSPEND SYSTEM"
+msgstr "GANTUNG SISTEM"
+
+msgctxt "short"
+msgid "SYSTEM STATUS SETTINGS"
+msgstr "TETAPAN STATUS SISTEM"
+
+msgctxt "short"
+msgid "MEDIA VIEWER SETTINGS"
+msgstr "TETAPAN PEMAPAR MEDIA"
+
+msgctxt "short"
+msgid "SCREENSAVER SETTINGS"
+msgstr "TETAPAN PENYIMPAN SKRIN"
+
+msgid "ENABLE LAUNCH ON OTHER SCREEN"
+msgstr "AKTIFKAN PELANCARAN PADA SKRIN LAIN"
+
+msgid "choose"
+msgstr "pilih"
+
+msgid "close menu"
+msgstr "tutup menu"
+
+msgid "System default (Other)"
+msgstr "Lalai sistem (Lain-lain)"
+
+msgid "System default (Primary)"
+msgstr "Lalai sistem (Utama)"
+
+msgid "Always on other"
+msgstr "Sentiasa pada yang lain"
+
+msgid "Always on primary"
+msgstr "Sentiasa pada yang utama"
+
+msgid "EDIT METADATA"
+msgstr "EDIT METADATA"
+
+msgid "CLEAR ENTRY"
+msgstr "LALUAN KOSONG"
+
+msgid "SELECT EMULATOR"
+msgstr "PILIH EMULATOR"
+
+msgid "SYSTEM-WIDE"
+msgstr "MERENTAS SISTEM"
+
+msgid "unknown"
+msgstr "tidak diketahui"
+
+msgid "SCRAPE"
+msgstr "KIKIS"
+
+msgid "scrape"
+msgstr "kikis"
+
+msgid "save metadata"
+msgstr "simpan metadata"
+
+msgid "cancel changes"
+msgstr "batalkan perubahan"
+
+msgid ""
+"THIS WILL DELETE ANY MEDIA FILES AND THE GAMELIST.XML ENTRY FOR THIS FOLDER, "
+"BUT NEITHER THE DIRECTORY ITSELF OR ANY CONTENT INSIDE IT WILL BE REMOVED\n"
+"ARE YOU SURE?"
+msgstr ""
+"TINDAKAN INI AKAN MEMADAMKAN SEBARANG FAIL MEDIA SERTA ENTRI GAMELIST.XML "
+"BAGI FOLDER INI, TETAPI DIREKTORI ITU SENDIRI MAHUPUN KANDUNGAN DI DALAMNYA "
+"TIDAK AKAN DIBUANG.\\NADAKAH ANDA PASTI?"
+
+msgid "CLEAR"
+msgstr "JELAS"
+
+msgid "clear folder"
+msgstr "folder kosong"
+
+msgid ""
+"THIS WILL DELETE ANY MEDIA FILES AND THE GAMELIST.XML ENTRY FOR THIS GAME, "
+"BUT THE GAME FILE ITSELF WILL NOT BE REMOVED\n"
+"ARE YOU SURE?"
+msgstr ""
+"TINDAKAN INI AKAN MEMADAMKAN SEBARANG FAIL MEDIA DAN ENTRI GAMELIST.XML "
+"UNTUK PERMAINAN INI, TETAPI FAIL PERMAINAN ITU SENDIRI TIDAK AKAN DIBUANG."
+"\\NADAKAH ANDA PASTI?"
+
+msgid "clear file"
+msgstr "kosongkan fail"
+
+msgid ""
+"THIS WILL DELETE THE GAME FILE, ANY MEDIA FILES AND THE GAMELIST.XML ENTRY\n"
+"ARE YOU SURE?"
+msgstr ""
+"INI AKAN MEMADAM FAIL PERMAINAN, SEBARANG FAIL MEDIA DAN ENTRI DALAM "
+"GAMELIST.XML\n"
+"ADAKAH ANDA PASTI?"
+
+msgid "DELETE"
+msgstr "PADAM"
+
+msgid "delete game"
+msgstr "padam permainan"
+
+msgid "MIXIMAGE OFFLINE GENERATOR"
+msgstr "PENJANA LUAR TALIAN MIXIMAGE"
+
+msgid "NOT STARTED"
+msgstr "BELUM BERMULA"
+
+#, c-format
+msgid "%i OF %i GAME PROCESSED"
+msgid_plural "%i OF %i GAMES PROCESSED"
+msgstr[0] "%i DARI %i PROSES PERMAINAN"
+
+msgid "Generated:"
+msgstr "Dijana:"
+
+msgid "Overwritten:"
+msgstr "Ditindih:"
+
+msgid "Skipped:"
+msgstr "Dilangkau:"
+
+msgid "Skipped (existing):"
+msgstr "Dilangkau (sedia ada):"
+
+msgid "Failed:"
+msgstr "Gagal:"
+
+msgid "Processing:"
+msgstr "Sedang diproses:"
+
+msgid "Last error message:"
+msgstr "Mesej ralat terakhir:"
+
+msgid "start processing"
+msgstr "mulakan pemprosesan"
+
+msgid "PAUSE"
+msgstr "JEDA"
+
+msgid "pause processing"
+msgstr "jeda pemprosesan"
+
+msgid "close (abort processing)"
+msgstr "tutup (batalkan pemprosesan)"
+
+msgid "RUNNING..."
+msgstr "SEDANG BERJALAN..."
+
+msgid "PAUSED"
+msgstr "DIHENTIKAN SEMENTARA"
+
+msgid "RUNNING"
+msgstr "BERLARI"
+
+msgid "DONE"
+msgstr "SELESAI"
+
+msgid "done (close)"
+msgstr "selesai (tutup)"
+
+msgid ""
+"THIS WILL REMOVE ALL MEDIA FILES WHERE NO MATCHING GAME FILES CAN BE FOUND. "
+"THESE FILES WILL BE MOVED TO A CLEANUP FOLDER INSIDE YOUR GAME MEDIA "
+"DIRECTORY. YOU CAN MANUALLY DELETE THIS FOLDER WHEN YOU ARE SURE IT'S NO "
+"LONGER NEEDED."
+msgstr ""
+"INI AKAN MEMBUANG SEMUA FAIL MEDIA YANG TIDAK MEMPUNYAI FAIL PERMAINAN "
+"SEPADAN.FAIL-FAIL INI AKAN DIPINDAHKAN KE FOLDER PEMBERSIHAN DI DALAM "
+"DIREKTORI MEDIA PERMAINAN ANDA.ANDA BOLEH MEMADAM FOLDER INI SECARA MANUAL "
+"APABILA ANDA PASTI IA TIDAK LAGI DIPERLUKAN."
+
+msgid ""
+"THIS WILL REMOVE ALL ENTRIES FROM YOUR GAMELIST XML FILES WHERE NO MATCHING "
+"GAME FILES CAN BE FOUND. BACKUPS OF THE ORIGINAL FILES WILL BE SAVED TO A "
+"CLEANUP FOLDER INSIDE YOUR GAMELISTS DIRECTORY. YOU CAN MANUALLY DELETE THIS "
+"FOLDER WHEN YOU ARE SURE IT'S NO LONGER NEEDED."
+msgstr ""
+"INI AKAN MEMBUANG SEMUA ENTRI DARIPADA FAIL XML SENARAI PERMAINAN ANDA YANG "
+"MANA TIADA FAIL PERMAINAN SEPADAN DITEMUI. SALINAN SANDARAN FAIL ASAL AKAN "
+"DISIMPAN KE DALAM FOLDER PEMBERSIHAN DI DALAM DIREKTORI SENARAI PERMAINAN "
+"ANDA. ANDA BOLEH MEMADAM FOLDER INI SECARA MANUAL APABILA ANDA PASTI IA "
+"TIDAK LAGI DIPERLUKAN."
+
+msgid ""
+"THIS WILL REMOVE ALL ENTRIES FROM YOUR CUSTOM COLLECTIONS CONFIGURATION "
+"FILES WHERE NO MATCHING GAME FILES CAN BE FOUND. BACKUPS OF THE ORIGINAL "
+"FILES WILL BE SAVED TO A CLEANUP FOLDER INSIDE YOUR COLLECTIONS DIRECTORY. "
+"ONLY CURRENTLY ENABLED COLLECTIONS WILL BE PROCESSED."
+msgstr ""
+"TINDAKAN INI AKAN MEMBUANG SEMUA ENTRI DARIPADA KONFIGURASI KOLEKSI TERSUAI "
+"ANDA YANG MERUJUK KEPADA FAIL PERMAINAN YANG TIDAK DAPAT DITEMUI. SALINAN "
+"SANDARAN BAGI FAIL ASAL AKAN DISIMPAN KE DALAM FOLDER PEMBERSIHAN (CLEANUP "
+"FOLDER) DI DALAM DIREKTORI KOLEKSI ANDA. HANYA KOLEKSI YANG SEDANG "
+"DIAKTIFKAN SAHAJA AKAN DIPROSES."
+
+msgid "DESCRIPTION:"
+msgstr "KETERANGAN:"
+
+msgid "TOTAL ENTRIES REMOVED:"
+msgstr "JUMLAH ENTRI YANG DIBUANG:"
+
+msgid "LAST PROCESSED SYSTEM:"
+msgstr "SISTEM YANG DIPROSES TERAKHIR:"
+
+msgid "LAST ERROR MESSAGE:"
+msgstr "PESANAN RALAT TERAKHIR:"
+
+msgid "MEDIA"
+msgstr "MEDIA"
+
+msgid "RUNNING MEDIA CLEANUP"
+msgstr "MENJALANKAN PEMBERSIHAN MEDIA"
+
+msgid "STOP"
+msgstr "BERHENTI"
+
+msgid "stop processing"
+msgstr "hentikan pemprosesan"
+
+msgid "GAMELISTS"
+msgstr "SENARAI PERMAINAN"
+
+msgid "RUNNING GAMELISTS CLEANUP"
+msgstr "MENJALANKAN PEMBERSIHAN SENARAI PERMAINAN"
+
+msgid "COLLECTIONS"
+msgstr "KOLEKSI"
+
+msgid "COLLECTIONS CLEANUP FAILED"
+msgstr "PEMBERSIHAN KOLEKSI GAGAL"
+
+msgid "There are no enabled custom collections"
+msgstr "Tiada koleksi tersuai yang diaktifkan"
+
+msgid "RUNNING COLLECTIONS CLEANUP"
+msgstr "MENJALANKAN PEMBERSIHAN KOLEKSI"
+
+msgid "PROCESSING"
+msgstr "SEDANG DIPROSES"
+
+#, c-format
+msgid "A flatten.txt file was found, skipping \"%s\""
+msgstr "Fail flatten.txt ditemui, melangkau \"%s\""
+
+msgid "Couldn't create target directory, permission problems?"
+msgstr "Tidak dapat mencipta direktori sasaran; masalah kebenaran?"
+
+msgid "Couldn't move media file, permission problems?"
+msgstr "Tidak dapat memindahkan fail media, masalah kebenaran?"
+
+#, c-format
+msgid "Couldn't parse gamelist.xml file for \"%s\""
+msgstr "Tidak dapat menghuraikan fail gamelist.xml untuk \"%s\""
+
+#, c-format
+msgid "Couldn't find a gamelist tag in file for \"%s\""
+msgstr "Tidak dapat menemui tag gamelist dalam fail untuk \"%s\""
+
+msgid "Couldn't delete temporary gamelist file, permission problems?"
+msgstr ""
+"Tidak dapat memadam fail senarai permainan sementara, masalah kebenaran?"
+
+msgid "Couldn't write to temporary gamelist file, permission problems?"
+msgstr ""
+"Tidak dapat menulis ke fail senarai permainan sementara; adakah terdapat "
+"masalah kebenaran?"
+
+msgid "Couldn't create backup directory, permission problems?"
+msgstr "Tidak dapat mencipta direktori sandaran, masalah kebenaran?"
+
+msgid "Couldn't move old gamelist file, permission problems?"
+msgstr ""
+"Tidak dapat memindahkan fail senarai permainan lama, masalah kebenaran?"
+
+msgid "Couldn't move temporary gamelist file, permission problems?"
+msgstr ""
+"Tidak dapat memindahkan fail senarai permainan sementara; masalah kebenaran?"
+
+msgid "Couldn't find custom collection configuration file"
+msgstr "Tidak dapat menemui fail konfigurasi koleksi tersuai"
+
+msgid "Couldn't open custom collection configuration file"
+msgstr "Tidak dapat membuka fail konfigurasi koleksi tersuai"
+
+msgid "Couldn't delete temporary collection file, permission problems?"
+msgstr "Tidak dapat memadam fail koleksi sementara, masalah kebenaran?"
+
+msgid "Couldn't write to temporary collection configuration file"
+msgstr "Tidak dapat menulis ke fail konfigurasi koleksi sementara"
+
+msgid "Couldn't move old collection file, permission problems?"
+msgstr "Tidak dapat memindahkan fail koleksi lama, masalah kebenaran?"
+
+msgid "Couldn't move temporary collection file, permission problems?"
+msgstr "Tidak dapat memindahkan fail koleksi sementara, masalah kebenaran?"
+
+msgid "ABORTED MEDIA CLEANUP"
+msgstr "PEMBERSIHAN MEDIA DIBATALKAN"
+
+msgid "COMPLETED MEDIA CLEANUP"
+msgstr "PEMBERSIHAN MEDIA SELESAI"
+
+msgid "ABORTED GAMELIST CLEANUP"
+msgstr "PEMBERSIHAN SENARAI PERMAINAN DIBATALKAN"
+
+msgid "COMPLETED GAMELIST CLEANUP"
+msgstr "PEMBERSIHAN SENARAI PERMAINAN SELESAI"
+
+msgid "ABORTED COLLECTIONS CLEANUP"
+msgstr "PEMBERSIHAN PENGUMPULAN YANG DIBATALKAN"
+
+msgid "COMPLETED COLLECTIONS CLEANUP"
+msgstr "PEMBERSIHAN KOLEKSI YANG TELAH SELESAI"
+
+msgid "MEDIA CLEANUP FAILED"
+msgstr "PEMBERSIHAN MEDIA GAGAL"
+
+msgid "GAMELISTS CLEANUP FAILED"
+msgstr "PEMBERSIHAN SENARAI PERMAINAN GAGAL"
+
+msgid "THE APPLICATION WILL RELOAD WHEN CLOSING THIS UTILITY."
+msgstr "APLIKASI AKAN MEMUAT SEMULA APABILA UTILITI INI DITUTUP."
+
+msgid "SCRAPE FROM"
+msgstr "KUTIP DARIPADA"
+
+msgid "SCRAPE THESE GAMES"
+msgstr "Kumpul data permainan-permainan ini"
+
+msgid "ALL GAMES"
+msgstr "SEMUA PERMAINAN"
+
+msgid "FAVORITE GAMES"
+msgstr "PERMAINAN KEGEMARAN"
+
+msgid "NO METADATA"
+msgstr "TIADA METADATA"
+
+msgid "NO GAME IMAGE"
+msgstr "TIADA IMEJ PERMAINAN"
+
+msgid "NO GAME VIDEO"
+msgstr "TIADA VIDEO PERMAINAN"
+
+msgid "FOLDERS ONLY"
+msgstr "FOLDER SAHAJA"
+
+msgid "SCRAPE THESE SYSTEMS"
+msgstr "KUIS SISTEM-SISTEM INI"
+
+msgid "ACCOUNT SETTINGS"
+msgstr "TETAPAN AKAUN"
+
+msgid "CONTENT SETTINGS"
+msgstr "TETAPAN KANDUNGAN"
+
+msgid "MIXIMAGE SETTINGS"
+msgstr "TETAPAN MIXIMAGE"
+
+msgid "start scraper"
+msgstr "mulakan pengikis"
+
+msgid "SCREENSCRAPER USERNAME"
+msgstr "NAMA PENGGUNA SCREENSCRAPER"
+
+msgid "SCREENSCRAPER PASSWORD"
+msgstr "KATA LALUAN SCREENSCRAPER"
+
+msgid "USE THIS ACCOUNT FOR SCREENSCRAPER"
+msgstr "GUNAKAN AKAUN INI UNTUK SCREENSCRAPER"
+
+msgid "GAME NAMES"
+msgstr "NAMA PERMAINAN"
+
+msgid "RATINGS"
+msgstr "PENARAFAN"
+
+msgid "OTHER METADATA"
+msgstr "METADATA LAIN"
+
+msgid "VIDEOS"
+msgstr "VIDEO"
+
+msgid "SCREENSHOT IMAGES"
+msgstr "IMEJ TANGKAPAN SKRIN"
+
+msgid "TITLE SCREEN IMAGES"
+msgstr "IMEJ SKRIN TAJUK"
+
+msgid "BOX COVER IMAGES"
+msgstr "IMEJ PENUTUP KOTAK"
+
+msgid "BOX BACK COVER IMAGES"
+msgstr "IMEJ PENUTUP BELAKANG KOTAK"
+
+msgid "MARQUEE (WHEEL) IMAGES"
+msgstr "IMEJ MARQUEE (RODA)"
+
+msgid "3D BOX IMAGES"
+msgstr "IMEJ KOTAK 3D"
+
+msgid "PHYSICAL MEDIA IMAGES"
+msgstr "IMEJ MEDIA FIZIKAL"
+
+msgid "FAN ART IMAGES"
+msgstr "IMEJ SENI PEMINAT"
+
+msgid "GAME MANUALS"
+msgstr "MANUAL PERMAINAN"
+
+msgid "MIXIMAGE RESOLUTION"
+msgstr "RESOLUSI MIXIMAGE"
+
+msgid "MIXIMAGE FILE FORMAT"
+msgstr "FORMAT FAIL CAMPURAN IMAGE"
+
+msgctxt "short"
+msgid "HORIZONTAL SCREENSHOT FIT"
+msgstr "PADAN SKRIN MENDARA"
+
+msgid "CONTAIN"
+msgstr "MENGANDUNGI"
+
+msgid "CROP"
+msgstr "TANAMAN"
+
+msgid "STRETCH"
+msgstr "REGANG"
+
+msgid "HORIZONTAL SCREENSHOT FIT"
+msgstr "PADAN SKRIN MENDARA"
+
+msgctxt "short"
+msgid "VERTICAL SCREENSHOT FIT"
+msgstr "PADAN SKRIN VERTIKAL"
+
+msgid "VERTICAL SCREENSHOT FIT"
+msgstr "PADAN SKRIN VERTIKAL"
+
+msgctxt "short"
+msgid "SCREENSHOT ASPECT RATIO THRESHOLD"
+msgstr "AMBANG NISBAH ASPEK TANGKAPAN SKRIN"
+
+msgid "HIGH"
+msgstr "TINGGI"
+
+msgid "SCREENSHOT ASPECT RATIO THRESHOLD"
+msgstr "AMBANG NISBAH ASPEK TANGKAPAN SKRIN"
+
+msgid "BLANK AREAS FILL COLOR"
+msgstr "WARNA ISIAN KAWASAN KOSONG"
+
+msgid "BLACK"
+msgstr "HITAM"
+
+msgid "FRAME"
+msgstr "RANGKA"
+
+msgctxt "short"
+msgid "SCREENSHOT SCALING METHOD"
+msgstr "KAEDAH PENSKALAAN TANGKAPAN SKRIN"
+
+msgid "SHARP"
+msgstr "TAJAM"
+
+msgid "SMOOTH"
+msgstr "LICIN"
+
+msgid "SCREENSHOT SCALING METHOD"
+msgstr "KAEDAH PENSKALAAN TANGKAPAN SKRIN"
+
+msgid "BOX SIZE"
+msgstr "SAIZ KOTAK"
+
+msgid "PHYSICAL MEDIA SIZE"
+msgstr "SAIZ MEDIA FIZIKAL"
+
+msgid "GENERATE MIXIMAGES WHEN SCRAPING"
+msgstr "JANA CAMPURAN SEMASA MENGGOSOK"
+
+msgid "OVERWRITE MIXIMAGES (SCRAPER/OFFLINE GENERATOR)"
+msgstr "TULIS GANTI MIXIMAGES (PENGAMBIL DATA/PENJANA LUAR TALIAN)"
+
+msgid "REMOVE LETTERBOXES FROM SCREENSHOTS"
+msgstr "KELUARKAN KOTAK HURUF DARIPADA GAMBAR SKRIN"
+
+msgid "REMOVE PILLARBOXES FROM SCREENSHOTS"
+msgstr "BUANG RUANG HITAM PADA SISI TANGKAPAN SKRIN"
+
+msgid "ROTATE HORIZONTALLY ORIENTED BOXES"
+msgstr "PUTARKAN KOTAK-KOTAK YANG BERORIENTASI SECARA MENDATAR"
+
+msgid "INCLUDE MARQUEE IMAGE"
+msgstr "SERTAKAN IMEJ UTAMA"
+
+msgid "INCLUDE BOX IMAGE"
+msgstr "SERTAKAN IMEJ KOTAK"
+
+msgid "USE COVER IMAGE IF 3D BOX IS MISSING"
+msgstr "GUNAKAN IMEJ KULIT JIKA KOTAK 3D TIADA"
+
+msgid "INCLUDE PHYSICAL MEDIA IMAGE"
+msgstr "SERTAKAN IMEJ MEDIA FIZIKAL"
+
+msgid "OFFLINE GENERATOR"
+msgstr "PENJANA LUAR TALIAN"
+
+msgid ""
+"THE OFFLINE GENERATOR USES THE SAME SYSTEM SELECTIONS AS THE SCRAPER, SO "
+"PLEASE SELECT AT LEAST ONE SYSTEM TO GENERATE IMAGES FOR"
+msgstr ""
+"PENJANA LUAR TALIAN MENGGUNAKAN PILIHAN SISTEM YANG SAMA SEPERTI PENGIKIS "
+"(SCRAPER), JADI SILA PILIH SEKURANG-KURANGNYA SATU SISTEM UNTUK MENJANA IMEJ"
+
+msgid "REGION"
+msgstr "WILAYAH"
+
+msgid "EUROPE"
+msgstr "EROPAH"
+
+msgid "JAPAN"
+msgstr "JEPUN"
+
+msgid "USA"
+msgstr "AMERIKA SYARIKAT"
+
+msgid "NORTH AMERICA"
+msgstr "AMERIKA UTARA"
+
+msgid "ASIA"
+msgstr "ASIA"
+
+msgid "WORLD"
+msgstr "DUNIA"
+
+msgid "AUSTRALIA"
+msgstr "AUSTRALIA"
+
+msgid "BRAZIL"
+msgstr "BRAZIL"
+
+msgid "CANADA"
+msgstr "KANADA"
+
+msgid "CHINA"
+msgstr "CHINA"
+
+msgid "GERMANY"
+msgstr "JERMAN"
+
+msgid "FRANCE"
+msgstr "PERANCIS"
+
+msgid "ITALY"
+msgstr "ITALIA"
+
+msgid "KOREA"
+msgstr "KOREA"
+
+msgid "NETHERLANDS"
+msgstr "BELANDA"
+
+msgid "RUSSIA"
+msgstr "RUSSIA"
+
+msgid "SWEDEN"
+msgstr "SWEDE"
+
+msgid "SPAIN"
+msgstr "SEPANYOL"
+
+msgid "TAIWAN"
+msgstr "TAIWAN"
+
+msgid "UNITED KINGDOM"
+msgstr "UNITED KINGDOM"
+
+msgid "PREFERRED LANGUAGE"
+msgstr "BAHASA PILIHAN"
+
+msgid "AUTOMATIC RETRIES ON ERROR"
+msgstr "CUBAAN SEMULA AUTOMATIK APABILA BERLAKU RALAT"
+
+msgid "RETRY ATTEMPT TIMER"
+msgstr "PEMASA PERCUBAAN SEMULA"
+
+msgid "HASH SEARCHES MAX FILE SIZE"
+msgstr "SAIZ FAIL MAKSIMUM UNTUK CARIAN HASH"
+
+msgid "OVERWRITE FILES AND DATA"
+msgstr "TULIS GANTI FAIL DAN DATA"
+
+msgid "SEARCH USING FILE HASHES (NON-INTERACTIVE MODE)"
+msgstr "CARIAN MENGGUNAKAN HASH FAIL (MOD BUKAN INTERAKTIF)"
+
+msgid "SEARCH USING METADATA NAMES"
+msgstr "CARI MENGGUNAKAN NAMA METADATA"
+
+msgid "SCRAPE ACTUAL FOLDERS"
+msgstr "KUTIP DATA DARIPADA FOLDER SEBENAR"
+
+msgid "INTERACTIVE MODE"
+msgstr "MOD INTERAKTIF"
+
+msgid "AUTO-ACCEPT SINGLE GAME MATCHES"
+msgstr "TERIMA AUTOMATIK PERLAWANAN PERMAINAN TUNGGAL"
+
+msgid "RESPECT PER-FILE SCRAPER EXCLUSIONS"
+msgstr "PATUHI PENGECUALIAN PENGAMBIL DATA (SCRAPER) BAGI SETIAP FAIL"
+
+msgid "EXCLUDE FOLDERS RECURSIVELY"
+msgstr "KECUALIKAN FOLDER SECARA REKURSIF"
+
+msgid "CONVERT UNDERSCORES TO SPACES WHEN SEARCHING"
+msgstr "TUKARKAN GARIS BAWAH KEPADA RUANG KOSONG SEMASA MENCARI"
+
+msgid "REMOVE DOTS FROM SEARCHES WHEN AUTO-SCRAPING"
+msgstr ""
+"BUANG TITIK DARIPADA CARIAN SEMASA MELAKUKAN PENGAMBILAN DATA SECARA "
+"AUTOMATIK"
+
+msgid "ENABLE FALLBACK TO ADDITIONAL REGIONS"
+msgstr "AKTIFKAN PENGGUNAAN WILAYAH TAMBAHAN SEBAGAI ALTERNATIF"
+
+msgid ""
+"THE SELECTED SYSTEM DOES NOT HAVE A PLATFORM SET, RESULTS MAY BE INACCURATE"
+msgstr ""
+"SISTEM YANG DIPILIH TIDAK MEMPUNYAI SET PLATFORM, KEPUTUSAN MUNGKIN TIDAK "
+"TEPAT"
+
+msgid ""
+"AT LEAST ONE OF YOUR SELECTED SYSTEMS DOES NOT HAVE A PLATFORM SET, RESULTS "
+"MAY BE INACCURATE"
+msgstr ""
+"SEKURANG-KURANGNYA SATU DARIPADA SISTEM YANG ANDA PILIH TIDAK MEMPUNYAI "
+"PLATFORM YANG DITETAPKAN; KEPUTUSAN MUNGKIN TIDAK TEPAT"
+
+msgid "PLEASE SELECT AT LEAST ONE SYSTEM TO SCRAPE"
+msgstr "SILA PILIH SEKURANG-KURANGNYA SATU SISTEM UNTUK DIEKSTRAK"
+
+msgid "PLEASE SELECT AT LEAST ONE CONTENT TYPE TO SCRAPE"
+msgstr "SILA PILIH SEKURANG-KURANGNYA SATU JENIS KANDUNGAN UNTUK DIEKSTRAK"
+
+msgid "ALL GAMES WERE FILTERED, NOTHING TO SCRAPE"
+msgstr "SEMUA PERMAINAN TELAH DITAPIS, TIADA APA-APA UNTUK DIAMBIL (SCRAPE)"
+
+msgid "SCRAPING IN PROGRESS"
+msgstr "PENGAMBILAN DATA SEDANG BERLANGSUNG"
+
+msgid "REFINE SEARCH"
+msgstr "PERHALUS CARIAN"
+
+msgid "refine search"
+msgstr "perhalusi carian"
+
+msgid "SKIP"
+msgstr "LEWATKAN"
+
+msgid "skip game"
+msgstr "langkau permainan"
+
+msgid "stop"
+msgstr "berhenti"
+
+msgid "GAME"
+msgid_plural "GAMES"
+msgstr[0] "PERMAINAN"
+
+#, c-format
+msgid "GAME %i OF %i"
+msgstr "PERMAINAN %i DARIPADA %i"
+
+msgid "NO GAMES WERE SCRAPED"
+msgstr "TIADA PERMAINAN YANG DIAMBIL"
+
+#, c-format
+msgid "%i GAME SUCCESSFULLY SCRAPED"
+msgid_plural "%i GAMES SUCCESSFULLY SCRAPED"
+msgstr[0] "%i PERMAINAN TELAH DIKIKIS DENGAN BERJAYA"
+
+#, c-format
+msgid "%i GAME SKIPPED"
+msgid_plural "%i GAMES SKIPPED"
+msgstr[0] "%i PERMAINAN DI-LALU"
+
+msgid "RATING:"
+msgstr "PENARAFAN:"
+
+msgid "RELEASED:"
+msgstr "DIKELUARKAN:"
+
+msgid "DEVELOPER:"
+msgstr "PEMAJU:"
+
+msgid "PUBLISHER:"
+msgstr "PENERBIT:"
+
+msgid "GENRE:"
+msgstr "GENRE:"
+
+msgid "PLAYERS:"
+msgstr "PEMAIN:"
+
+msgid "NO GAMES FOUND"
+msgstr "TIADA PERMAINAN DIJUMPAI"
+
+msgid "API CALLS:"
+msgstr "PANGGILAN API:"
+
+#, c-format
+msgid "%i REMAINING"
+msgid_plural "%i REMAINING"
+msgstr[0] "%i BAKI"
+
+msgid "RETRY"
+msgstr "CUBA SEMULA"
+
+msgid "Error downloading thumbnail:"
+msgstr "Ralat memuat turun imej kecil:"
+
+msgid "SEARCH"
+msgstr "CARI"
+
+msgid "SEARCH USING REFINED NAME?"
+msgstr "CARIAN MENGGUNAKAN NAMA YANG DIHALUSKAN?"
+
+msgid "skip"
+msgstr "langkau"
+
+msgid "accept result"
+msgstr "terima keputusan"
+
+msgid "back (cancel)"
+msgstr "kembali (batal)"
+
+msgid "START SCREENSAVER AFTER (MINUTES)"
+msgstr "MULAKAN PENYIMPAN SKRIN SELEPAS (MINIT)"
+
+msgid "SCREENSAVER TYPE"
+msgstr "JENIS PENYIMPAN SKRIN"
+
+msgid "DIM"
+msgstr "MAMPUR"
+
+msgid "SLIDESHOW"
+msgstr "TAYANGAN SLAID"
+
+msgid "VIDEO"
+msgstr "VIDEO"
+
+msgid "ENABLE SCREENSAVER CONTROLS"
+msgstr "AKTIFKAN KAWALAN PENYIMPAN SKRIN"
+
+msgid "SLIDESHOW SCREENSAVER SETTINGS"
+msgstr "TETAPAN PENYIMPAN SKRIN TAYANGAN SLAID"
+
+msgid "VIDEO SCREENSAVER SETTINGS"
+msgstr "TETAPAN PENYIMPAN SKRIN VIDEO"
+
+msgid "SLIDESHOW SCREENSAVER"
+msgstr "PENYIMPAN SKRIN TAYANGAN SLAID"
+
+msgid "SWAP IMAGES AFTER (SECONDS)"
+msgstr "TUKAR IMEJ SELEPAS (SAAT)"
+
+msgid "ONLY INCLUDE FAVORITE GAMES"
+msgstr "SERTAKAN PERMAINAN KEGEMARAN SAHAJA"
+
+msgid "STRETCH IMAGES TO SCREEN RESOLUTION"
+msgstr "REGANGKAN IMEJ MENGIKUT RESOLUSI SKRIN"
+
+msgid "DISPLAY GAME INFO OVERLAY"
+msgstr "PAPARKAN LAPISAN MAKLUMAT PERMAINAN"
+
+msgid "RENDER SCANLINES"
+msgstr "RENDAR GARIS IMBAS"
+
+msgid "USE CUSTOM IMAGES"
+msgstr "GUNAKAN IMEJ TERSUAI"
+
+msgid "CUSTOM IMAGE DIRECTORY RECURSIVE SEARCH"
+msgstr "CARIAN REKURSIF DIREKTORI IMEJ TERSUAI"
+
+msgid "CUSTOM IMAGE DIRECTORY"
+msgstr "DIREKTORI IMEJ TERSUAI"
+
+msgid "VIDEO SCREENSAVER"
+msgstr "PENYIMPAN SKRIN VIDEO"
+
+msgid "SWAP VIDEOS AFTER (SECONDS)"
+msgstr "TUKAR VIDEO SELEPAS (SAAT)"
+
+msgid "RENDER BLUR"
+msgstr "HASILKAN KABUR"
+
+msgid "DISPLAY BLUETOOTH STATUS INDICATOR"
+msgstr "PAPARKAN PENUNJUK STATUS BLUETOOTH"
+
+msgid "DISPLAY WI-FI STATUS INDICATOR"
+msgstr "PAPARKAN PENUNJUK STATUS WI-FI"
+
+msgid "DISPLAY CELLULAR STATUS INDICATOR"
+msgstr "PAPARKAN PENUNJUK STATUS SELULAR"
+
+msgid "DISPLAY BATTERY STATUS INDICATOR"
+msgstr "PAPARKAN PENUNJUK STATUS BATERI"
+
+msgid "DISPLAY BATTERY CHARGE PERCENTAGE"
+msgstr "PAPARKAN PERATUSAN CAJ BATERI"
+
+msgid "DOWNLOADING THEMES LIST 100%"
+msgstr "SEDANG MEMUAT TURUN SENARAI TEMA 100%"
+
+msgid "REPOSITORY HAS DIVERGED FROM ORIGIN"
+msgstr "REPOSITORI TELAH BERPISAH DARI ASAL"
+
+msgid "THEME ALREADY UP TO DATE"
+msgstr "TEMA SUDAH TERKINI"
+
+msgid "THEME HAS BEEN UPDATED"
+msgstr "TEMA TELAH DIKEMASKINI"
+
+#, c-format
+msgid ""
+"COULDN'T RENAME DIRECTORY \"%s\"\n"
+"PERMISSION PROBLEMS?"
+msgstr "TIDAK DAPAT MENAMAKAN SEMULA DIREKTORI \"%s\"\\N MASALAH KEBENARAN?"
+
+msgid "COULDN'T FIND THE THEMES LIST CONFIGURATION FILE"
+msgstr "TIDAK DAPAT MENEMUI FAIL KONFIGURASI SENARAI TEMA"
+
+msgid ""
+"COULDN'T PARSE THE THEMES LIST CONFIGURATION FILE, MAYBE THE LOCAL "
+"REPOSITORY IS CORRUPT?"
+msgstr ""
+"COULDN'T PARSE THE THEMES LIST CONFIGURATION FILE, MAYBE THE LOCAL "
+"REPOSITORY IS CORRUPT?"
+
+msgid ""
+"IT SEEMS AS IF YOU'RE NOT RUNNING THE LATEST ES-DE RELEASE, PLEASE UPGRADE "
+"BEFORE PROCEEDING AS THESE THEMES MAY NOT BE COMPATIBLE WITH YOUR VERSION"
+msgstr ""
+"NAMPAKNYA ANDA TIDAK MENGGUNAKAN KELUARAN ES-DE TERKINI; SILA LAKUKAN NAIK "
+"TARAFSEBELUM MENERUSKAN, MEMANDANGKAN TEMA-TEMA INI MUNGKIN TIDAK SERASI "
+"DENGAN VERSI ANDA"
+
+msgid "and"
+msgstr "dan"
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS THEME HAS BEEN MANUALLY DOWNLOADED INSTEAD OF VIA THIS "
+"THEME DOWNLOADER. A FRESH DOWNLOAD IS REQUIRED AND THE OLD THEME DIRECTORY "
+"\"%s\" WILL BE RENAMED TO \"%s_DISABLED\""
+msgstr ""
+"Nampaknya tema ini telah dimuat turun secara manual dan bukannya melalui "
+"pemuat turun tema ini. Muat turun semula diperlukan dan direktori tema lama "
+"\"%s\" akan dinamakan semula kepada \"%s_DISABLED\"."
+
+msgid "DOWNLOADING THEME"
+msgstr "SEDANG MUAT TURUN TEMA"
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS THEME REPOSITORY IS CORRUPT, WHICH COULD HAVE BEEN "
+"CAUSED BY AN INTERRUPTION OF A PREVIOUS DOWNLOAD OR UPDATE, FOR EXAMPLE IF "
+"THE ES-DE PROCESS WAS KILLED. A FRESH DOWNLOAD IS REQUIRED AND THE OLD THEME "
+"DIRECTORY \"%s\" WILL BE RENAMED TO \"%s_CORRUPT_DISABLED\""
+msgstr ""
+"Nampaknya repositori tema ini rosak, yang mungkin disebabkan oleh gangguan "
+"semasa muat turun atau kemas kini sebelum ini, contohnya jika proses ES-DE "
+"dihentikan secara paksa. Pemuat turun semula diperlukan dan direktori tema "
+"lama \"%s\" akan dinamakan semula kepada \"%s_CORRUPT_DISABLED\""
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS IS A SHALLOW REPOSITORY WHICH MEANS THAT IT HAS BEEN "
+"DOWNLOADED USING SOME OTHER TOOL THAN THIS THEME DOWNLOADER. A FRESH "
+"DOWNLOAD IS REQUIRED AND THE OLD THEME DIRECTORY \"%s\" WILL BE RENAMED TO "
+"\"%s_DISABLED\""
+msgstr ""
+"Nampaknya ini adalah repositori cetek yang bermakna ia telah dimuat turun "
+"menggunakan alat lain selain pemuat turun tema ini. Muat turun semula "
+"diperlukan dan direktori tema lama \"%s\" akan dinamakan semula kepada "
+"\"%s_DISABLED\"."
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS IS A DIVERGED REPOSITORY WHICH USUALLY MEANS THERE IS AN "
+"UPSTREAM MERGE CONFLICT THAT NEEDS TO BE RESOLVED BY THE THEME DEVELOPER. A "
+"FRESH DOWNLOAD IS REQUIRED AND THE OLD THEME DIRECTORY \"%s\" WILL BE "
+"RENAMED TO \"%s_DIVERGED_DISABLED\""
+msgstr ""
+"Nampaknya ini adalah repositori yang bercabang, yang biasanya bermakna "
+"terdapat konflik gabungan hulu yang perlu diselesaikan oleh pembangun tema. "
+"Pemunggahan semula diperlukan dan direktori tema lama \"%s\" akan dinamakan "
+"semula kepada \"%s_DIVERGED_DISABLED\""
+
+#, c-format
+msgid ""
+"THE LOCALLY CLONED REPOSITORY CONTAINS THE WRONG URL WHICH NORMALLY MEANS "
+"THE THEME HAS BEEN MOVED TO A NEW GIT SITE. A FRESH DOWNLOAD IS REQUIRED AND "
+"THE OLD THEME DIRECTORY \"%s\" WILL BE RENAMED TO \"%s_WRONG_URL_DISABLED\""
+msgstr ""
+"REPOSITORI KLON TEMPATAN MENGANDUNG URL YANG SALAH YANG BIASANYA BERMAKNA "
+"TEMAN INI TELAH DIALIHKAN KE LAMAN GIT BARU. MUAT TURUN BARU DIKEHENDAKI DAN "
+"DIREKTORI TEMAN LAMA \"%s\" AKAN DIUBAH NAMA MENJADI "
+"\"%s_WRONG_URL_DISABLED\""
+
+#, c-format
+msgid ""
+"THEME REPOSITORY \"%s\" CONTAINS LOCAL CHANGES. PROCEED TO OVERWRITE YOUR "
+"CHANGES OR CANCEL TO SKIP ALL UPDATES FOR THIS THEME"
+msgstr ""
+"REPOSITORI TEMA \"%s\" MENGANDUNGI PERUBAHAN TEMPATAN. TERUSKAN UNTUK "
+"MENIMPA PERUBAHAN ANDA ATAU BATALKAN UNTUK MENGABAIKAN SEMUA KEMAS KINI "
+"UNTUK TEMA INI"
+
+msgid "UPDATING THEME"
+msgstr "MENGEMAS KINI TEMA"
+
+msgid "VARIANTS:"
+msgstr "VARIAN:"
+
+msgid "COLOR SCHEMES:"
+msgstr "SKEMA WARNA:"
+
+msgid "ASPECT RATIOS:"
+msgstr "NISBAH ASPEK:"
+
+msgid "FONT SIZES:"
+msgstr "SAIZ FON:"
+
+msgid "INSTALLED"
+msgstr "TELAH DIPASANG"
+
+msgid "MANUAL DOWNLOAD"
+msgstr "MUAT TURUN MANUAL"
+
+msgid "CORRUPT"
+msgstr "ROSAK"
+
+msgid "DIVERGED"
+msgstr "DIVERGED"
+
+msgid "SHALLOW"
+msgstr "CETEK"
+
+msgid "NOT INSTALLED (NEW)"
+msgstr "BELUM DIPASANG (BARU)"
+
+msgid "NOT INSTALLED"
+msgstr "TIDAK DIPASANG"
+
+msgid "WRONG URL"
+msgstr "URL SALAH"
+
+msgid "LOCAL CHANGES"
+msgstr "PERUBAHAN TEMPATAN"
+
+msgid "THIS THEME ENTRY WILL BE REMOVED IN THE NEAR FUTURE"
+msgstr "ENTRI TEMA INI AKAN DIBUANG DALAM MASA TERDEKAT"
+
+msgid "CREATED BY"
+msgstr "DIHASILKAN OLEH"
+
+msgid "ERROR:"
+msgstr "RALAT:"
+
+msgid "COULDN'T DOWNLOAD THEMES LIST"
+msgstr "TIDAK DAPAT MEMUAT TURUN SENARAI TEMA"
+
+msgid "DOWNLOADING THEMES LIST"
+msgstr "SEDANG MEMUAT TURUN SENARAI TEMA"
+
+msgid "THIS WILL COMPLETELY DELETE THE THEME"
+msgstr "INI AKAN MEMADAM TEMA TERSEBUT SEPENUHNYA"
+
+msgid ""
+"THIS WILL COMPLETELY DELETE THE THEME INCLUDING ANY LOCAL CUSTOMIZATIONS"
+msgstr ""
+"INILAH AKAN MEMADAMKAN TEMAN INI SECARA PENUH TERMASUK SEBARANG PENYESUAIAN "
+"TEMAN TEMPATAN"
+
+msgid "COULDN'T DELETE THEME, PERMISSION PROBLEMS?"
+msgstr "TIDAK DAPAT MEMADAMKAN TEMA, MASALAH KEBENARAN?"
+
+msgid "THEME WAS DELETED"
+msgstr "TEMA TELAH DIPADAM"
+
+msgid "view screenshots"
+msgstr "lihat tangkapan skrin"
+
+msgid "fetch updates"
+msgstr "ambil kemas kini"
+
+msgid "delete"
+msgstr "padam"
+
+msgid "download"
+msgstr "muat turun"
+
+msgid ""
+"IT SEEMS AS IF THE THEMES LIST REPOSITORY IS CORRUPT, WHICH COULD HAVE BEEN "
+"CAUSED BY AN INTERRUPTION OF A PREVIOUS DOWNLOAD OR UPDATE, FOR EXAMPLE IF "
+"THE ES-DE PROCESS WAS KILLED. A FRESH DOWNLOAD IS REQUIRED AND THE OLD "
+"DIRECTORY \"themes-list\" WILL BE RENAMED TO \"themes-list_CORRUPT_DISABLED\""
+msgstr ""
+"NAMPAKNYA REPOSITORI SENARAI TEMA ADALAH KORUP, YANG BOLEHDISEBABKAN OLEH "
+"GANGGUAN MUAT TURUN ATAU KEMASKINI SEBELUM INI, CONTOHNYA JIKA PROSES ES-DE "
+"TELAH DIBUNUH. MUAT TURUN BARU DIPERLUKAN DAN YANG LAMA DIRECTORY \"themes-"
+"list\" AKAN DIKENAKAN SEMULA KEPADA \"themes-list_CORRUPT_DISABLED\\"
+
+msgid "UPDATING THEMES LIST"
+msgstr "MENGEMASKINI SENARAI TEMA"
+
+msgid ""
+"IT SEEMS AS IF YOU'RE USING THE THEME DOWNLOADER FOR THE FIRST TIME. AS SUCH "
+"THE THEMES LIST REPOSITORY WILL BE DOWNLOADED WHICH WILL TAKE A LITTLE "
+"WHILE. SUBSEQUENT RUNS WILL HOWEVER BE MUCH FASTER AS ONLY NEW OR MODIFIED "
+"FILES WILL BE FETCHED. THE SAME IS TRUE FOR ANY THEMES YOU DOWNLOAD. NOTE "
+"THAT YOU CAN'T ABORT AN ONGOING DOWNLOAD AS THAT COULD LEAD TO DATA "
+"CORRUPTION."
+msgstr ""
+"NAMPAKNYA ANDA MENGGUNAKAN PEMUAT TURUN TEMA BUAT KALI PERTAMA. OLEH ITU, "
+"REPOSITORI SENARAI TEMA AKAN DIMUAT TURUN, YANG MUNGKIN MENGAMBIL SEDIKIT "
+"MASA. WALAU BAGAIMANAPUN, PENGGUNAAN SETERUSNYA AKAN MENJADI JAUH LEBIH "
+"PANTAS KERANA HANYA FAIL BAHARU ATAU YANG TELAH DIUBAH SUAI SAHAJA YANG AKAN "
+"DIAMBIL. PERKARA YANG SAMA JUGA TERPAKAI UNTUK MANA-MANA TEMA YANG ANDA MUAT "
+"TURUN. SILA AMBIL PERHATIAN BAHAWA ANDA TIDAK BOLEH MEMBATALKAN PROSES MUAT "
+"TURUN YANG SEDANG BERJALAN, KERANA TINDAKAN INI BOLEH MENYEBABKAN KEROSAKAN "
+"DATA."
+
+msgid "browse"
+msgstr "layari"
+
+msgid "pdf manual"
+msgstr "manual pdf"
+
+msgid "first"
+msgstr "pertama"
+
+msgid "last"
+msgstr "terakhir"
+
+msgid "SCREENSHOT"
+msgstr "TANGKAPAN SKRIN"
+
+msgid "BOX COVER"
+msgstr "PENUTUP KOTAK"
+
+msgid "BOX BACK COVER"
+msgstr "PENUTUP BELAKANG KOTAK"
+
+msgid "TITLE SCREEN"
+msgstr "SKRIN TAJUK"
+
+msgid "MIXIMAGE"
+msgstr "MIXIMAGE"
+
+msgid "CUSTOM"
+msgstr "KHUSUS"
+
+msgctxt "metadata"
+msgid "NAME"
+msgstr "NAMA"
+
+msgctxt "metadata"
+msgid "ENTER NAME"
+msgstr "MASUKKAN NAMA"
+
+msgctxt "metadata"
+msgid "SORTNAME"
+msgstr "NAMA ISIH"
+
+msgctxt "metadata"
+msgid "ENTER SORTNAME"
+msgstr "MASUKKAN NAMA PENGISIHAN"
+
+msgctxt "metadata"
+msgid "CUSTOM COLLECTIONS SORTNAME"
+msgstr "NAMA ISIHAN KOLEKSI TERSUAI"
+
+msgctxt "metadata"
+msgid "ENTER COLLECTIONS SORTNAME"
+msgstr "MASUKKAN NAMA PENGISIHAN KOLEKSI"
+
+msgctxt "metadata"
+msgid "DESCRIPTION"
+msgstr "HURAIAN"
+
+msgctxt "metadata"
+msgid "ENTER DESCRIPTION"
+msgstr "MASUKKAN PENERANGAN"
+
+msgctxt "metadata"
+msgid "RATING"
+msgstr "PENARAFAN"
+
+msgctxt "metadata"
+msgid "RELEASE DATE"
+msgstr "TARIKH PELANCARAN"
+
+msgctxt "metadata"
+msgid "DEVELOPER"
+msgstr "PEMAJU"
+
+msgctxt "metadata"
+msgid "ENTER DEVELOPER"
+msgstr "MASUKKAN PEMBANGUN"
+
+msgctxt "metadata"
+msgid "PUBLISHER"
+msgstr "PENERBIT"
+
+msgctxt "metadata"
+msgid "ENTER PUBLISHER"
+msgstr "MASUKKAN PENERBIT"
+
+msgctxt "metadata"
+msgid "GENRE"
+msgstr "GENRE"
+
+msgctxt "metadata"
+msgid "ENTER GENRE"
+msgstr "MASUKKAN GENRE"
+
+msgctxt "metadata"
+msgid "PLAYERS"
+msgstr "PEMAIN"
+
+msgctxt "metadata"
+msgid "ENTER NUMBER OF PLAYERS"
+msgstr "MASUKKAN BILANGAN PEMAIN"
+
+msgctxt "metadata"
+msgid "FAVORITE"
+msgstr "KEGEMARAN"
+
+msgctxt "metadata"
+msgid "COMPLETED"
+msgstr "SELESAI"
+
+msgctxt "metadata"
+msgid "KIDGAME"
+msgstr "PERMAINAN KANAK KANAK"
+
+msgctxt "metadata"
+msgid "KIDGAME (ONLY AFFECTS BADGES)"
+msgstr "PERMAINAN KANAK KANAK (HANYA MEMBERI KESAN KEPADA LENCANA)"
+
+msgctxt "metadata"
+msgid "HIDDEN"
+msgstr "TERSEMBUNYI"
+
+msgctxt "metadata"
+msgid "BROKEN/NOT WORKING"
+msgstr "ROSAK/TIDAK BERFUNGSI"
+
+msgctxt "metadata"
+msgid "EXCLUDE FROM GAME COUNTER"
+msgstr "KECUALIKAN DARIPADA PEMBILANG PERMAINAN"
+
+msgctxt "metadata"
+msgid "EXCLUDE FROM MULTI-SCRAPER"
+msgstr "KECUALIKAN DARIPADA PENGKISAR BERBILANG"
+
+msgctxt "metadata"
+msgid "HIDE METADATA FIELDS"
+msgstr "Sembunyikan medan metadata"
+
+msgctxt "metadata"
+msgid "TIMES PLAYED"
+msgstr "JUMLAH KALI DIMAINKAN"
+
+msgctxt "metadata"
+msgid "ENTER NUMBER OF TIMES PLAYED"
+msgstr "MASUKKAN BILANGAN KALI DIMAINKAN"
+
+msgctxt "metadata"
+msgid "PLAY TIME"
+msgstr "MASA BERMAIN"
+
+msgctxt "metadata"
+msgid "ENTER PLAY TIME"
+msgstr "MASUKKAN TEMPOH BERMAIN"
+
+msgctxt "metadata"
+msgid "CONTROLLER"
+msgstr "PENGAWAL"
+
+msgctxt "metadata"
+msgid "SELECT CONTROLLER"
+msgstr "PILIH PENGENDALI"
+
+msgctxt "metadata"
+msgid "ALTERNATIVE EMULATOR"
+msgstr "EMULATOR ALTERNATIF"
+
+msgctxt "metadata"
+msgid "SELECT ALTERNATIVE EMULATOR"
+msgstr "PILIH EMULATOR ALTERNATIF"
+
+msgctxt "metadata"
+msgid "LAUNCH ON SCREEN"
+msgstr "LANCARKAN PADA SKRIN"
+
+msgctxt "metadata"
+msgid "LAUNCH ON WHICH SCREEN"
+msgstr "LANCARKAN PADA SKRIN YANG MANA"
+
+msgctxt "metadata"
+msgid "FOLDER LINK"
+msgstr "PAUTAN FOLDER"
+
+msgctxt "metadata"
+msgid "SELECT FOLDER LINK"
+msgstr "PILIH PAUTAN FOLDER"
+
+msgctxt "metadata"
+msgid "LAST PLAYED"
+msgstr "TERAKHIR DIMAINKAN"
+
+msgctxt "metadata"
+msgid "ENTER LAST PLAYED DATE"
+msgstr "MASUKKAN TARIKH TERAKHIR DIMAINKAN"
+
+msgid "No screenshot found, couldn't generate miximage"
+msgstr "Tiada tangkapan skrin ditemui, tidak dapat menjana imej gabungan"
+
+msgid "Screenshot in unknown format, couldn't generate miximage"
+msgstr ""
+"Tangkapan skrin dalam format yang tidak diketahui, tidak dapat menjana imej "
+"gabungan"
+
+msgid "Screenshot in unsupported format, couldn't generate miximage"
+msgstr ""
+"Tangkapan skrin dalam format yang tidak disokong, tidak dapat menjana imej "
+"gabungan"
+
+msgid "Error loading screenshot, couldn't generate miximage"
+msgstr "Ralat memuatkan tangkapan skrin, tidak dapat menjana imej gabungan"
+
+msgid "Error loading marquee image, corrupt file?"
+msgstr "Ralat memuatkan imej marquee, fail rosak?"
+
+msgid "Error loading 3d box image, corrupt file?"
+msgstr "Ralat memuatkan imej kotak 3D, fail rosak?"
+
+msgid "Error loading box cover image, corrupt file?"
+msgstr "Ralat memuatkan imej kulit kotak, fail rosak?"
+
+msgid "Error loading physical media image, corrupt file?"
+msgstr "Ralat memuatkan imej media fizikal, fail rosak?"
+
+#, c-format
+msgid "PAGE %s OF %s"
+msgstr "HALAMAN %s DARIPADA %s"
+
+msgid "pan"
+msgstr "kuali"
+
+msgid "reset"
+msgstr "tetap semula"
+
+msgid "game media"
+msgstr "media permainan"
+
+msgid "zoom"
+msgstr "zum"
+
+msgid "You have exceeded your daily scrape quota"
+msgstr "Anda telah melebihi kuota pengumpulan data harian anda"
+
+msgid "Network error:"
+msgstr "Ralat rangkaian:"
+
+msgid "Media directory does not exist and can't be created."
+msgstr "Direktori media tidak wujud dan tidak dapat dicipta."
+
+msgid "Permission problems?"
+msgstr "Masalah kebenaran?"
+
+msgid "Failed to open path for writing media file."
+msgstr "Gagal membuka laluan untuk menulis fail media."
+
+msgid "Couldn't save media file, permission problems or is the disk full?"
+msgstr ""
+"Gagal menyimpan fail media; adakah terdapat masalah kebenaran atau adakah "
+"cakera sudah penuh?"
+
+msgid "Couldn't save resized image, permission problems or is the disk full?"
+msgstr ""
+"Gagal menyimpan imej yang telah diubah saiz; masalah kebenaran akses atau "
+"adakah cakera sudah penuh?"
+
+msgid "ScreenScraper error:"
+msgstr "Ralat ScreenScraper:"
+
+msgid "ScreenScraper: Wrong username or password"
+msgstr "ScreenScraper: Nama pengguna atau kata laluan salah"
+
+msgid "No Entries Found"
+msgstr "Tiada Entri Ditemui"
+
+msgctxt "theme"
+msgid "all"
+msgstr "semua"
+
+msgctxt "theme"
+msgid "all games"
+msgstr "semua permainan"
+
+msgctxt "theme"
+msgid "recent"
+msgstr "terkini"
+
+msgctxt "theme"
+msgid "last played"
+msgstr "terakhir dimainkan"
+
+msgctxt "theme"
+msgid "favorites"
+msgstr "kegemaran"
+
+msgctxt "theme"
+msgid "collections"
+msgstr "koleksi"
+
+msgid "CAN'T ADD CUSTOM COLLECTIONS TO CUSTOM COLLECTIONS"
+msgstr "TIDAK BOLEH MENAMBAH KOLEKSI TERSUAI KE DALAM KOLEKSI TERSUAI"
+
+msgid "CAN'T ADD PLACEHOLDERS TO CUSTOM COLLECTIONS"
+msgstr "TIDAK BOLEH MENAMBAH PEMEGANG TEMPAT PADA KOLEKSI TERSUAI"
+
+msgid "CAN'T ADD FOLDERS TO CUSTOM COLLECTIONS"
+msgstr "TIDAK BOLEH MENAMBAH FOLDER KE DALAM KOLEKSI TERSUAI"
+
+#, c-format
+msgid "MARKED FOLDER '%s' AS FAVORITE"
+msgstr "MENANDAKAN FOLDER '%s' SEBAGAI KEGEMARAN"
+
+#, c-format
+msgid "REMOVED FAVORITE MARKING FOR FOLDER '%s'"
+msgstr "PINDAH TANDAN KESUKAIAN UNTUK PAPAN LAMA '%s'"
+
+msgid "CAN'T ADD ENTRIES THAT ARE NOT COUNTED AS GAMES TO CUSTOM COLLECTIONS"
+msgstr ""
+"TIDAK DAPAT MENAMBAH ENTRI YANG TIDAK DIKIRA SEBAGAI PERMAINAN KE DALAM "
+"KOLEKSI TERSUAI"
+
+msgid "system"
+msgstr "sistem"
+
+msgid "view media"
+msgstr "lihat media"
+
+msgid "options"
+msgstr "pilihan"
+
+msgid "random"
+msgstr "rawak"
+
+msgid "jump to game"
+msgstr "pergi ke permainan"
+
+msgctxt "theme"
+msgid "yes"
+msgstr "ya"
+
+msgctxt "theme"
+msgid "no"
+msgstr "tidak"
+
+msgid "screensaver"
+msgstr "penyelamat skrin"
+
+#, c-format
+msgctxt "theme"
+msgid "%i game"
+msgid_plural "%i games"
+msgstr[0] "%i permainan"
+
+#, c-format
+msgctxt "theme"
+msgid "(%i favorite)"
+msgid_plural "(%i favorites)"
+msgstr[0] "(%i kegemaran)"
+
+#, c-format
+msgctxt "theme"
+msgid "%i favorite"
+msgid_plural "%i favorites"
+msgstr[0] "%i kegemaran"
+
+msgid ""
+"IT SEEMS AS IF AN UNSAFE UPGRADE HAS BEEN MADE, POSSIBLY BY UNPACKING THE "
+"NEW RELEASE ON TOP OF THE OLD ONE? THIS MAY CAUSE VARIOUS PROBLEMS, SOME OF "
+"WHICH MAY NOT BE APPARENT IMMEDIATELY. MAKE SURE TO ALWAYS FOLLOW THE "
+"UPGRADE INSTRUCTIONS IN THE README.TXT FILE THAT CAN BE FOUND IN THE ES-DE "
+"DIRECTORY."
+msgstr ""
+"NAMPAKNYA SATU NAIK TARAF YANG TIDAK SELAMAT TELAH DILAKUKAN, MUNGKIN DENGAN "
+"MENGEKSTRAK KELUARAN BAHARU KE ATAS VERSI LAMA? INI BOLEH MENYEBABKAN "
+"PELBAGAI MASALAH, YANG MANA SEBAHAGIAN DARIPADANYA MUNGKIN TIDAK DAPAT "
+"DIKESAN SERTA-MERTA. PASTIKAN ANDA SENTIASA MENGIKUTI ARAHAN NAIK TARAF DI "
+"DALAM FAIL README.TXT YANG TERDAPAT DI DALAM DIREKTORI ES-DE."
+
+msgid ""
+"COULDN'T PARSE THE SYSTEMS CONFIGURATION FILE. IF YOU HAVE A CUSTOMIZED "
+"es_systems.xml FILE, THEN SOMETHING IS LIKELY WRONG WITH YOUR XML SYNTAX. IF "
+"YOU DON'T HAVE A CUSTOM SYSTEMS FILE, THEN THE ES-DE INSTALLATION IS BROKEN. "
+"SEE THE APPLICATION LOG FILE es_log.txt FOR ADDITIONAL INFO"
+msgstr ""
+"GAGAL MENGHURAI FAIL KONFIGURASI SISTEM. JIKA ANDA MEMPUNYAI FAIL "
+"ES_SYSTEMS.XML YANG TELAH DIUBAH SUAI, KEMUNGKINAN TERDAPAT RALAT PADA "
+"SINTAKS XML ANDA. JIKA ANDA TIDAK MEMPUNYAI FAIL SISTEM TERSUAI, MAKA "
+"PEMASANGAN ES-DE MUNGKIN ROSAK. RUJUK FAIL LOG APLIKASI ES_LOG.TXT UNTUK "
+"MAKLUMAT LANJUT"
+
+msgid ""
+"NO GAME FILES WERE FOUND. EITHER IMPORT SOME GAMES OR PLACE THEM MANUALLY IN "
+"THE CONFIGURED ROM DIRECTORY. OPTIONALLY YOU CAN GENERATE THE ROM DIRECTORY "
+"STRUCTURE WHICH WILL CREATE A TEXT FILE FOR EACH SYSTEM PROVIDING SOME "
+"INFORMATION SUCH AS THE SUPPORTED FILE EXTENSIONS. THIS IS THE CONFIGURED "
+"ROM DIRECTORY:\n"
+msgstr ""
+"TIADA FAIL PERMAINAN DITEMUI. SILA IMPORT PERMAINAN ATAU LETAKKANNYA SECARA "
+"MANUAL KE DALAM DIREKTORI ROM YANG TELAH DIKONFIGURASIKAN. SEBAGAI PILIHAN, "
+"ANDA BOLEH MENJANA STRUKTUR DIREKTORI ROM, YANG AKAN MENGHASILKAN SATU FAIL "
+"TEKS BAGI SETIAP SISTEM YANG MENGANDUNGI MAKLUMAT SEPERTI SAMBUNGAN FAIL "
+"YANG DISOKONG. BERIKUT IALAH DIREKTORI ROM YANG TELAH DIKONFIGURASIKAN:\n"
+
+msgid ""
+"NO GAME FILES WERE FOUND. EITHER IMPORT SOME GAMES OR PLACE THEM MANUALLY IN "
+"THE CURRENTLY CONFIGURED ROM DIRECTORY. YOU CAN ALSO CHANGE THE ROM PATH AND "
+"OPTIONALLY GENERATE THE ROM DIRECTORY STRUCTURE WHICH WILL CREATE A TEXT "
+"FILE FOR EACH SYSTEM PROVIDING SOME INFORMATION SUCH AS THE SUPPORTED FILE "
+"EXTENSIONS. THIS IS THE CONFIGURED ROM DIRECTORY:\n"
+msgstr ""
+"TIADA FAIL PERMAINAN DITEMUI. SILA IMPORT PERMAINAN ATAU LETAKKANNYA SECARA "
+"MANUAL KE DALAM DIREKTORI ROM YANG TELAH DIKONFIGURASIKAN. ANDA JUGA BOLEH "
+"MENUKAR LALUAN ROM DAN SECARA PILIHAN, MENJANA STRUKTUR DIREKTORI ROM YANG "
+"AKAN MENGHASILKAN SATU FAIL TEKS BAGI SETIAP SISTEM, YANG MENGANDUNGI "
+"MAKLUMAT SEPERTI SAMBUNGAN FAIL YANG DISOKONG. BERIKUT IALAH DIREKTORI ROM "
+"YANG TELAH DIKONFIGURASIKAN:\n"
+
+msgid "CHANGE"
+msgstr "UBAH"
+
+msgid "ENTER ROM DIRECTORY PATH"
+msgstr "MASUKKAN LALUAN DIREKTORI ROM"
+
+msgid ""
+"ROM DIRECTORY SETTING SAVED, RESTART THE APPLICATION TO RESCAN THE SYSTEMS"
+msgstr ""
+"TETAPAN DIREKTORI ROM TELAH DISIMPAN; MULAKAN SEMULA APLIKASI UNTUK "
+"MENGIMBAS SEMULA SISTEM"
+
+msgid "Currently configured path:"
+msgstr "Laluan yang dikonfigurasikan pada masa ini:"
+
+msgid "LOAD CURRENTLY CONFIGURED PATH"
+msgstr "MUAT LALUAN YANG SEDANG DIKONFIGURASI"
+
+msgid "CLEAR (LEAVE BLANK TO RESET TO DEFAULT PATH)"
+msgstr "KOSONGKAN (BIARKAN KOSONG UNTUK MENETAP SEMULA KEPADA LALUAN LALAI)"
+
+msgid ""
+"THIS WILL CREATE DIRECTORIES FOR ALL THE GAME SYSTEMS DEFINED IN "
+"es_systems.xml\n"
+"\n"
+"THIS MAY CREATE A LOT OF FOLDERS SO IT'S ADVISED TO REMOVE THE ONES YOU "
+"DON'T NEED"
+msgstr ""
+"INI AKAN MEWUJUDKAN DIREKTORI UNTUK SEMUA SISTEM PERMAINAN YANG DITAKRIFKAN "
+"DALAM ES_SYSTEMS.XML\\N\\NTINDAKAN INI MUNGKIN MENGHASILKAN BANYAK FOLDER, "
+"JADI ANDA DISARANKAN UNTUK MEMBUANG FOLDER YANG TIDAK DIPERLUKAN"
+
+msgid ""
+"THE SYSTEM DIRECTORIES WERE SUCCESSFULLY GENERATED, EXIT THE APPLICATION AND "
+"PLACE YOUR GAMES IN THE NEW FOLDERS"
+msgstr ""
+"DIREKTORI SISTEM TELAH BERJAYA DIJANA; KELUAR DARIPADA APLIKASI DAN LETAKKAN "
+"PERMAINAN ANDA KE DALAM FOLDER-FOLDER BAHARU TERSEBUT"
+
+msgid ""
+"ERROR CREATING THE SYSTEM DIRECTORIES, PERMISSION PROBLEMS OR DISK FULL?\n"
+"\n"
+"SEE THE LOG FILE FOR MORE DETAILS"
+msgstr ""
+"RALAT SEMASA MENCIPTA DIREKTORI SISTEM; MASALAH KEBENARAN ATAU CAKERA "
+"PENUH?\n"
+"\n"
+"RUJUK FAIL LOG UNTUK BUTIRAN LANJUT"
+
+msgid ""
+"AT LEAST ONE OF YOUR SYSTEMS HAS AN INVALID ALTERNATIVE EMULATOR CONFIGURED "
+"WITH NO MATCHING ENTRY IN THE SYSTEMS CONFIGURATION FILE, PLEASE REVIEW YOUR "
+"SETUP USING THE 'ALTERNATIVE EMULATORS' INTERFACE IN THE 'OTHER SETTINGS' "
+"MENU"
+msgstr ""
+"SEKURANG-KURANGNYA SATU DARIPADA SISTEM ANDA MEMPUNYAI EMULATOR ALTERNATIF "
+"YANG TIDAK SAH DIKONFIGURASIKANTANPA ENTRI YANG SEPADAN DALAM FAIL "
+"KONFIGURASI SISTEM, SILA SEMAK SEMULAPERSEDIAAN ANDA MENGGUNAKAN ANTARA MUKA "
+"'EMULATOR ALTERNATIF' DALAM 'TETAPAN LAIN'MENU"
+
+msgid "UPDATE"
+msgstr "KEMASKINI"
+
+msgid ""
+"THE APPLICATION UPDATER WILL DOWNLOAD THE LATEST PORTABLE WINDOWS RELEASE "
+"FOR YOU, BUT YOU WILL NEED TO MANUALLY PERFORM THE UPGRADE. SEE THE "
+"README.TXT FILE INSIDE THE DOWNLOADED ZIP FILE FOR INSTRUCTIONS ON HOW THIS "
+"IS ACCOMPLISHED. AS IS ALSO DESCRIBED IN THAT DOCUMENT, NEVER UNPACK A NEW "
+"RELEASE ON TOP OF AN OLD INSTALLATION AS THAT MAY BREAK THE APPLICATION."
+msgstr ""
+"PENGEMAS KINI APLIKASI AKAN MEMUAT TURUN KELUARAN WINDOWS MUDAH ALIH TERKINI "
+"UNTUK ANDA, NAMUN ANDA PERLU MELAKUKAN PENINGKATAN TERSEBUT SECARA MANUAL. "
+"SILA RUJUK FAIL README.TXT DI DALAM FAIL ZIP YANG DIMUAT TURUN UNTUK "
+"MENDAPATKAN ARAHAN TENTANG CARA MELAKUKANNYA. SEPERTI YANG TURUT DINYATAKAN "
+"DALAM DOKUMEN TERSEBUT, JANGAN SEKALI-KALI MENGEKSTRAK KELUARAN BAHARU KE "
+"ATAS PEMASANGAN SEDIA ADA, KERANA TINDAKAN INI BOLEH MENYEBABKAN APLIKASI "
+"TERSEBUT ROSAK."
+
+msgid ""
+"THE APPLICATION UPDATER WILL DOWNLOAD THE LATEST WINDOWS INSTALLER RELEASE "
+"FOR YOU, BUT YOU WILL NEED TO MANUALLY RUN IT TO PERFORM THE UPGRADE. WHEN "
+"DOING THIS, MAKE SURE THAT YOU ANSWER YES TO THE QUESTION OF WHETHER TO "
+"UNINSTALL THE OLD VERSION, OR YOU MAY END UP WITH A BROKEN SETUP."
+msgstr ""
+"Pemutakhiran Aplikasi akan memuat turun keluaran Windows Installer terkini "
+"untuk anda, tetapi anda perlu menjalankannya secara manual untuk melakukan "
+"peningkatan. Apabila melakukan ini, pastikan anda menjawab YA kepada soalan "
+"sama ada untuk menyahpasang versi lama, atau anda mungkin berakhir dengan "
+"pemasangan yang rosak."
+
+msgid ""
+"THE APPLICATION UPDATER WILL DOWNLOAD THE LATEST RELEASE FOR YOU, BUT YOU "
+"WILL NEED TO MANUALLY INSTALL THE DMG FILE TO PERFORM THE UPGRADE."
+msgstr ""
+"PENGEMAS KINI APLIKASI AKAN MEMUAT TURUN KELUARAN TERKINI UNTUK ANDA, TETAPI "
+"ANDA PERLU MEMASANG FAIL DMG TERSEBUT SECARA MANUAL UNTUK MELAKSANAKAN NAIK "
+"TARAF."
+
+#, c-format
+msgid "LAUNCHING GAME '%s'"
+msgstr "MELANCARKAN PERMAINAN '%s'"
+
+msgid "menu"
+msgstr "menu"
+
+msgctxt "theme"
+msgid "never"
+msgstr "tidak pernah"
+
+#, c-format
+msgctxt "theme"
+msgid "%i day ago"
+msgid_plural "%i days ago"
+msgstr[0] "%i hari yang lalu"
+
+#, c-format
+msgctxt "theme"
+msgid "%i hour ago"
+msgid_plural "%i hours ago"
+msgstr[0] "%i jam yang lalu"
+
+#, c-format
+msgctxt "theme"
+msgid "%i minute ago"
+msgid_plural "%i minutes ago"
+msgstr[0] "%i minit yang lalu"
+
+#, c-format
+msgctxt "theme"
+msgid "%i second ago"
+msgid_plural "%i seconds ago"
+msgstr[0] "%i saat yang lalu"
+
+msgid "edit date"
+msgstr "tarikh suntingan"
+
+msgid "Y-M-D"
+msgstr "Y-M-D"
+
+msgid "modify"
+msgstr "ubah suai"
+
+#, c-format
+msgid "%i (OF %i)"
+msgstr "%i (DARIPADA %i)"
+
+#, c-format
+msgid "%s SELECTED"
+msgid_plural "%s SELECTED"
+msgstr[0] "%s TERPILIH"
+
+#, c-format
+msgid "%i SELECTED"
+msgid_plural "%i SELECTED"
+msgstr[0] "%i TERPILIH"
+
+msgid "change value"
+msgstr "ubah nilai"
+
+msgid "add half star"
+msgstr "tambah separuh bintang"
+
+msgid "toggle"
+msgstr "togol"
+
+msgid "move cursor"
+msgstr "gerakkan kursor"
+
+msgid "edit"
+msgstr "sunting"
+
+msgid "WELCOME"
+msgstr "SELAMAT DATANG"
+
+msgid "CONFIGURE INPUT DEVICE"
+msgstr "KONFIGUR PERANTI INPUT"
+
+#, c-format
+msgid "%i GAMEPAD DETECTED"
+msgid_plural "%i GAMEPADS DETECTED"
+msgstr[0] "%i GAMEPAD DIKESAN"
+
+msgid "NO GAMEPADS DETECTED"
+msgstr "TIADA ALAT KAWALAN PERMAINAN DIKESAN"
+
+msgid "(ONLY ACCEPTING INPUT FROM FIRST CONTROLLER)"
+msgstr "(HANYA MENERIMA INPUT DARIPADA PENGENDALI PERTAMA)"
+
+msgid "HOLD A BUTTON ON YOUR DEVICE TO CONFIGURE IT"
+msgstr "TEKAN DAN TAHAN BUTANG PADA PERANTI ANDA UNTUK MENGKONFIGURASIKANNYA"
+
+msgid "HOLD A BUTTON ON YOUR KEYBOARD TO CONFIGURE IT"
+msgstr "TEKAN BUTANG PADA PAPAN KEKUNCI ANDA UNTUK MENGONFIGURASINYA"
+
+msgid "PRESS ESC TO SKIP (OR THE QUIT SHORTCUT TO QUIT AT ANY TIME)"
+msgstr ""
+"TEKAN ESC UNTUK LANGKAU (ATAU PINTAS KELUAR UNTUK KELUAR PADA BILA-BILA MASA)"
+
+msgid "PRESS ESC TO CANCEL"
+msgstr "TEKAN ESC UNTUK MEMBATALKAN"
+
+msgid "CONFIGURING"
+msgstr "MENGKONFIGURASI"
+
+msgid "KEYBOARD"
+msgstr "PAPAN KEKUNCI"
+
+msgid "GAMEPAD"
+msgstr "PAD PERMAINAN"
+
+msgid "HOLD ANY BUTTON 1 SECOND TO SKIP"
+msgstr "TEKAN MANA-MANA ​​BUTANG 1 SAAT UNTUK LANGKAU"
+
+msgid "NOT DEFINED"
+msgstr "TIDAK DITENTUKAN"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "D-PAD UP"
+msgstr "D-PAD ATAS"
+
+msgid "D-PAD DOWN"
+msgstr "D-PAD BAWAH"
+
+msgid "D-PAD LEFT"
+msgstr "D-PAD KIRI"
+
+msgid "D-PAD RIGHT"
+msgstr "D-PAD Kanan"
+
+msgid "MINUS"
+msgstr "TOLAK"
+
+msgid "PLUS"
+msgstr "TAMBAH"
+
+msgid "CROSS"
+msgstr "SILANG"
+
+msgid "CIRCLE"
+msgstr "BULATAN"
+
+msgid "SQUARE"
+msgstr "SEGI EMPAT"
+
+msgid "TRIANGLE"
+msgstr "SEGITIGA"
+
+msgid "OPTIONS"
+msgstr "PILIHAN"
+
+msgid "VIEW"
+msgstr "LIHAT"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "LEFT SHOULDER"
+msgstr "BAHU KIRI"
+
+msgid "RIGHT SHOULDER"
+msgstr "BAHU KANAN"
+
+msgid "LEFT TRIGGER"
+msgstr "PICU KIRI"
+
+msgid "RIGHT TRIGGER"
+msgstr "PICU KANAN"
+
+msgid "LEFT THUMBSTICK UP"
+msgstr "TOMBOL ANALOG KIRI KE ATAS"
+
+msgid "LEFT THUMBSTICK DOWN"
+msgstr "TOMBOL ANALOG KIRI KE BAWAH"
+
+msgid "LEFT THUMBSTICK LEFT"
+msgstr "TOMBOL ANALOG KIRI KE KIRI"
+
+msgid "LEFT THUMBSTICK RIGHT"
+msgstr "TOMBOL ANALOG KIRI KE KANAN"
+
+msgid "LEFT THUMBSTICK CLICK"
+msgstr "TOMBOL ANALOG KIRI KE KLIK"
+
+msgid "RIGHT THUMBSTICK UP"
+msgstr "TOMBOL ANALOG KANAN KE ATAS"
+
+msgid "RIGHT THUMBSTICK DOWN"
+msgstr "TOMBOL ANALOG KANAN KE BAWAH"
+
+msgid "RIGHT THUMBSTICK LEFT"
+msgstr "TOMBOL ANALOG KANAN KE KIRI"
+
+msgid "RIGHT THUMBSTICK RIGHT"
+msgstr "TOMBOL ANALOG KANAN KE KANAN"
+
+msgid "RIGHT THUMBSTICK CLICK"
+msgstr "TOMBOL ANALOG KANAN KE KLIK"
+
+msgid "ALREADY TAKEN"
+msgstr "SUDAH DIAMBIL"
+
+msgid "PRESS ANYTHING"
+msgstr "TEKAN APA APA"
+
+msgid "SPACE"
+msgstr "RUANG"
+
+msgid "LOAD"
+msgstr "MUAT"
+
+msgid "shift"
+msgstr "anjakan"
+
+msgid "alt"
+msgstr "alt"
+
+msgid "newline"
+msgstr "baris baharu"
+
+msgid "backspace"
+msgstr "undur"
+
+msgid "space"
+msgstr "ruang"
+
+msgid "LOAD DEFAULT"
+msgstr "MUAT LALAI"
+
+msgid "DISCARD CHANGES"
+msgstr "ABAIKAN PERUBAHAN"
+
+msgid "discard changes"
+msgstr "abaikan perubahan"
+
+#, c-format
+msgid "Server returned HTTP error code %s"
+msgstr "Pelayan mengembalikan kod ralat HTTP %s"
+
+#, c-format
+msgid "ADDED INPUT DEVICE '%s'"
+msgstr "PERANTI INPUT '%s' TELAH DITAMBAH"
+
+#, c-format
+msgid "REMOVED INPUT DEVICE '%s'"
+msgstr "PERANTI INPUT '%s' DIBUANG"
+
+msgid "medium"
+msgstr "sederhana"
+
+msgid "large"
+msgstr "besar"
+
+msgid "small"
+msgstr "kecil"
+
+msgid "extra small"
+msgstr "sangat kecil"
+
+msgid "extra large"
+msgstr "sangat besar"
+
+msgid "automatic"
+msgstr "automatik"
+
+msgid "16:9 vertical"
+msgstr "16:9 menegak"
+
+msgid "16:10 vertical"
+msgstr "16:10 menegak"
+
+msgid "3:2 vertical"
+msgstr "3:2 menegak"
+
+msgid "4:3 vertical"
+msgstr "4:4 menegak"
+
+msgid "5:3 vertical"
+msgstr "5:3 menegak"
+
+msgid "5:4 vertical"
+msgstr "5:4 menegak"
+
+msgid "8:7 vertical"
+msgstr "8:7 menegak"
+
+msgid "19.5:9 vertical"
+msgstr "19.5:9 menegak"
+
+msgid "20:9 vertical"
+msgstr "20:9 menegak"
+
+msgid "21:9 vertical"
+msgstr "21:9 menegak"
+
+msgid "32:9 vertical"
+msgstr "32:9 menegak"
+
+msgid "Searching for games..."
+msgstr "Sedang mencari permainan..."
+
+msgid "Loading systems..."
+msgstr "Memuatkan sistem..."
+
+msgid "Reloading..."
+msgstr "Memuat semula..."
+
+msgid "Copying resources..."
+msgstr "Menyalin sumber..."
+
+msgid "Creating system directories..."
+msgstr "Mencipta direktori sistem..."
+
+msgid "ERROR: COULDN'T RENDER PDF FILE"
+msgstr "RALAT: FAIL PDF TIDAK DAPAT DIPAPARKAN"
+
+#~ msgid "USE RETROARCH IN SAFE MODE (NOT RECOMMENDED)"
+#~ msgstr "GUNAKAN RETROARCH DALAM MOD SELAMAT (TIDAK DISARANKAN)"

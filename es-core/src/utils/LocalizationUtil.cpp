@@ -32,6 +32,7 @@ namespace Utils
         const std::vector<std::pair<std::string, std::string>> sSupportedLocales {{{"en"}, {"US"}},
                                                                                   {{"en"}, {"GB"}},
                                                                                   {{"id"}, {"ID"}},
+                                                                                  {{"ms"}, {"MY"}},
                                                                                   {{"bs"}, {"BA"}},
                                                                                   {{"ca"}, {"ES"}},
                                                                                   {{"cs"}, {"CZ"}},
@@ -201,6 +202,8 @@ namespace Utils
 
             // Language-specific menu title scale factor.
             if (localePair.first == "id")
+                sMenuTitleScaleFactor = 0.92f;
+            else if (localePair.first == "ms")
                 sMenuTitleScaleFactor = 0.92f;
             else if (localePair.first == "bs")
                 sMenuTitleScaleFactor = 0.92f;
