@@ -9,6 +9,17 @@
         <langLabelLastPlayed>Last Played</langLabelLastPlayed>
         <langLabelPlayTime>Play Time</langLabelPlayTime>
     </variables>
+    <language name="id_ID">
+        <variables>
+            <langLabelReleasedate>Tanggal Rilis</langLabelReleasedate>
+            <langLabelDeveloper>Pengembang</langLabelDeveloper>
+            <langLabelPublisher>Penerbit</langLabelPublisher>
+            <langLabelGenre>Genre</langLabelGenre>
+            <langLabelPlayers>Pemain</langLabelPlayers>
+            <langLabelLastPlayed>Permainan Terakhir</langLabelLastPlayed>
+            <langLabelPlayTime>Waktu Bermain</langLabelPlayTime>
+        </variables>
+    </language>
     <language name="bs_BA">
         <variables>
             <langLabelReleasedate>Objavljeno</langLabelReleasedate>

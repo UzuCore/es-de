@@ -24,10 +24,11 @@ The following options are included:
 - 4:3
 - 4:3 vertical
 
-24 languages:
+25 languages:
 
 - English (United States)
 - English (United Kingdom)
+- Bahasa Indonesia
 - Bosanski
 - Català
 - Čeština
