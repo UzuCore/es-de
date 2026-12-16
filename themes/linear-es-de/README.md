@@ -31,11 +31,12 @@ The following options are included:
 - 4:3
 - 21:9
 
-25 languages:
+26 languages:
 
 - English (United States)
 - English (United Kingdom)
 - Bahasa Indonesia
+- Bahasa Melayu
 - Bosanski
 - Català
 - Čeština

@@ -8,6 +8,7 @@
     <language>en_US</language>
     <language>en_GB</language>
     <language>id_ID</language>
+    <language>ms_MY</language>
     <language>bs_BA</language>
     <language>ca_ES</language>
     <language>cs_CZ</language>
@@ -43,6 +44,7 @@
         <label language="en_US">Dark</label>
         <label language="en_GB">Dark</label>
         <label language="id_ID">Gelap</label>
+        <label language="ms_MY">Gelap</label>
         <label language="bs_BA">Tamna</label>
         <label language="ca_ES">Fosc</label>
         <label language="cs_CZ">Tmavé</label>
@@ -71,6 +73,7 @@
         <label language="en_US">Light</label>
         <label language="en_GB">Light</label>
         <label language="id_ID">Terang</label>
+        <label language="ms_MY">Cerah</label>
         <label language="bs_BA">Svjetla</label>
         <label language="ca_ES">Clar</label>
         <label language="cs_CZ">Světlé</label>
@@ -115,6 +118,7 @@
         <label language="en_US">Textlist</label>
         <label language="en_GB">Textlist</label>
         <label language="id_ID">Tekslist</label>
+        <label language="ms_MY">Senarai teks</label>
         <label language="bs_BA">Tekstlista</label>
         <label language="ca_ES">Llistat</label>
         <label language="cs_CZ">Seznam</label>
@@ -144,6 +148,7 @@
         <label language="en_US">Textlist without videos</label>
         <label language="en_GB">Textlist without videos</label>
         <label language="id_ID">Tekslist tanpa video</label>
+        <label language="ms_MY">Senarai teks tanpa video</label>
         <label language="bs_BA">Tekstlista bez videa</label>
         <label language="ca_ES">Llistat sense vídeos</label>
         <label language="cs_CZ">Seznam bez videí</label>
@@ -173,6 +178,7 @@
         <label language="en_US">Simple textlist</label>
         <label language="en_GB">Simple textlist</label>
         <label language="id_ID">Tekslist simpel</label>
+        <label language="ms_MY">Senarai teks ringkas</label>
         <label language="bs_BA">Jednostavna tekstlista</label>
         <label language="ca_ES">Llistat simple</label>
         <label language="cs_CZ">Jednoduchý seznam</label>
@@ -202,6 +208,7 @@
         <label language="en_US">Simple textlist without videos</label>
         <label language="en_GB">Simple textlist without videos</label>
         <label language="id_ID">Tekslist simpel tanpa video</label>
+        <label language="ms_MY">Senarai teks ringkas tanpa video</label>
         <label language="bs_BA">Jednostavna tekstlista bez videa</label>
         <label language="ca_ES">Llistat simple sense vídeos</label>
         <label language="cs_CZ">Jednoduchý seznam bez videí</label>
@@ -231,6 +238,7 @@
         <label language="en_US">Carousel</label>
         <label language="en_GB">Carousel</label>
         <label language="id_ID">Carousel</label>
+        <label language="ms_MY">Karussel</label>
         <label language="bs_BA">Vrtuljak</label>
         <label language="ca_ES">Carrusel</label>
         <label language="cs_CZ">Karusel</label>
@@ -260,6 +268,7 @@
         <label language="en_US">Simple carousel</label>
         <label language="en_GB">Simple carousel</label>
         <label language="id_ID">Carousel simpel</label>
+        <label language="ms_MY">Karussel mudah</label>
         <label language="bs_BA">Jednostavan vrtuljak</label>
         <label language="ca_ES">Carrusel simple</label>
         <label language="cs_CZ">Jednoduchý karusel</label>
@@ -289,6 +298,7 @@
         <label language="en_US">Instant and slide</label>
         <label language="en_GB">Instant and slide</label>
         <label language="id_ID">Instan dan slide</label>
+        <label language="ms_MY">Segera dan gelangsar</label>
         <label language="bs_BA">Instantno i klizivo</label>
         <label language="ca_ES">Instantani i lliscar</label>
         <label language="cs_CZ">Okamžité a snímkové</label>
@@ -324,6 +334,7 @@
         <label language="en_US">Instant</label>
         <label language="en_GB">Instant</label>
         <label language="id_ID">Instan</label>
+        <label language="ms_MY">Segera</label>
         <label language="bs_BA">Instantno</label>
         <label language="ca_ES">Instantani</label>
         <label language="cs_CZ">Okamžité</label>
@@ -359,6 +370,7 @@
         <label language="en_US">Fade</label>
         <label language="en_GB">Fade</label>
         <label language="id_ID">Memudar</label>
+        <label language="ms_MY">Luntur</label>
         <label language="bs_BA">Blijed</label>
         <label language="ca_ES">Desaparèixer</label>
         <label language="cs_CZ">Prolínání</label>

@@ -26,6 +26,20 @@
             <langYourCollections>Koleksiku</langYourCollections>
         </variables>
     </language>
+    <language name="ms_MY">
+        <variables>
+            <langLabelRating>Penarafan</langLabelRating>
+            <langLabelReleasedate>Dilepaskan</langLabelReleasedate>
+            <langLabelPlayers>Pemain</langLabelPlayers>
+            <langLabelGenre>Genre</langLabelGenre>
+            <langLabelDeveloper>Pembangun</langLabelDeveloper>
+            <langLabelPublisher>Penerbit</langLabelPublisher>
+            <langLabelLastPlayed>Terakhir dimainkan</langLabelLastPlayed>
+            <langLabelPlayTime>Masa Bermain</langLabelPlayTime>
+            <langCustomCollections>Koleksi Tersuai</langCustomCollections>
+            <langYourCollections>Koleksi Anda</langYourCollections>
+        </variables>
+    </language>
     <language name="bs_BA">
         <variables>
             <langLabelRating>Ocjena</langLabelRating>
