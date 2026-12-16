@@ -130,6 +130,18 @@
             <langUnknown>Sconosciuto</langUnknown>
         </variables>
     </language>
+    <language name="hu_HU">
+        <variables>
+            <langLabelRating>Értékelés</langLabelRating>
+            <langLabelReleasedate>Kiadás dátuma</langLabelReleasedate>
+            <langLabelPlayers>Játékosok száma</langLabelPlayers>
+            <langLabelGenre>Műfaj</langLabelGenre>
+            <langLabelPlayTime>Játékidő</langLabelPlayTime>
+            <langLabelDeveloper>Fejlesztő</langLabelDeveloper>
+            <langLabelPublisher>Kiadó</langLabelPublisher>
+            <langUnknown>Ismeretlen</langUnknown>
+        </variables>
+    </language>
     <language name="nl_NL">
         <variables>
             <langLabelRating>Waardering</langLabelRating>
