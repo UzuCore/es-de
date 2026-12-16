@@ -41,6 +41,7 @@ namespace Utils
                                                                                   {{"fr"}, {"FR"}},
                                                                                   {{"hr"}, {"HR"}},
                                                                                   {{"it"}, {"IT"}},
+                                                                                  {{"hu"}, {"HU"}},
                                                                                   {{"nl"}, {"NL"}},
                                                                                   {{"pl"}, {"PL"}},
                                                                                   {{"pt"}, {"BR"}},
@@ -221,6 +222,8 @@ namespace Utils
                 sMenuTitleScaleFactor = 0.92f;
             else if (localePair.first == "it")
                 sMenuTitleScaleFactor = 0.94f;
+            else if (localePair.first == "hu")
+                sMenuTitleScaleFactor = 0.92f;
             else if (localePair.first == "nl")
                 sMenuTitleScaleFactor = 0.94f;
             else if (localePair.first == "pl")

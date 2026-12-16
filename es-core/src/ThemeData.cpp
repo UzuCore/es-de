@@ -128,6 +128,7 @@ std::vector<std::pair<std::string, std::string>> ThemeData::sSupportedLanguages 
     {"fr_FR", "FRANÇAIS"},
     {"hr_HR", "HRVATSKI"},
     {"it_IT", "ITALIANO"},
+    {"hu_HU", "MAGYAR"},
     {"nl_NL", "NEDERLANDS"},
     {"pl_PL", "POLSKI"},
     {"pt_BR", "PORTUGUÊS (BRASIL)"},

@@ -587,6 +587,7 @@ void GuiMenu::openUIOptions()
     applicationLanguage->add("FRANÇAIS", "fr_FR", selectedApplicationLanguage == "fr_FR");
     applicationLanguage->add("HRVATSKI", "hr_HR", selectedApplicationLanguage == "hr_HR");
     applicationLanguage->add("ITALIANO", "it_IT", selectedApplicationLanguage == "it_IT");
+    applicationLanguage->add("MAGYAR", "hu_HU", selectedApplicationLanguage == "hu_HU");
     applicationLanguage->add("NEDERLANDS", "nl_NL", selectedApplicationLanguage == "nl_NL");
     applicationLanguage->add("POLSKI", "pl_PL", selectedApplicationLanguage == "pl_PL");
     applicationLanguage->add("PORTUGUÊS (BRASIL)", "pt_BR", selectedApplicationLanguage == "pt_BR");
