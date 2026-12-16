@@ -19,6 +19,10 @@ Nils Bonenberger
 
 **English (United Kingdom)** \
 Weestuarty \
+**Indonesian** \
+Verdanu \
+**Malay** \
+JoKeR \
 **Bosnian** \
 SecularSteve \
 **Catalan** \
@@ -30,20 +34,14 @@ Thorsten \
 Pest \
 **Spanish (Spain)** \
 Dani (stshunz) \
-**Finnish** \
-akettunen \
 **French** \
 Fredy27 (neuromancer974) \
 **Croatian** \
 SecularSteve \
-**Hungarian** \
-Veh \
-**Indonesian** \
-Verdanu \
 **Italian** \
 Viler \
-**Malay** \
-JoKeR \
+**Hungarian** \
+Veh \
 **Dutch** \
 Stefan VDB\
 **Polish** \
@@ -58,6 +56,8 @@ SilverGreen93 \
 Lulzee \
 **Serbian** \
 SecularSteve \
+**Finnish** \
+akettunen \
 **Swedish** \
 Leon Styhre \
 Daniel Nylander \
