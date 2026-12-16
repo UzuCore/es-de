@@ -31,6 +31,7 @@ namespace Utils
         // When adding a new locale, then make sure to also update ThemeData::sSupportedLanguages.
         const std::vector<std::pair<std::string, std::string>> sSupportedLocales {{{"en"}, {"US"}},
                                                                                   {{"en"}, {"GB"}},
+                                                                                  {{"id"}, {"ID"}},
                                                                                   {{"bs"}, {"BA"}},
                                                                                   {{"ca"}, {"ES"}},
                                                                                   {{"cs"}, {"CZ"}},
@@ -199,9 +200,11 @@ namespace Utils
             }
 
             // Language-specific menu title scale factor.
-            if (localePair.first == "ca")
+            if (localePair.first == "id")
                 sMenuTitleScaleFactor = 0.92f;
             else if (localePair.first == "bs")
+                sMenuTitleScaleFactor = 0.92f;
+            else if (localePair.first == "ca")
                 sMenuTitleScaleFactor = 0.92f;
             else if (localePair.first == "cs")
                 sMenuTitleScaleFactor = 0.92f;

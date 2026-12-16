@@ -118,6 +118,7 @@ std::vector<std::pair<std::string, std::string>> ThemeData::sSupportedLanguages 
     {"automatic", "automatic"},
     {"en_US", "ENGLISH (UNITED STATES)"},
     {"en_GB", "ENGLISH (UNITED KINGDOM)"},
+    {"id_ID", "BAHASA INDONESIA"},
     {"bs_BA", "BOSANSKI"},
     {"ca_ES", "CATALÀ"},
     {"cs_CZ", "ČEŠTINA"},

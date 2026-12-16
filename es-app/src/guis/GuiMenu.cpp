@@ -577,6 +577,7 @@ void GuiMenu::openUIOptions()
                              selectedApplicationLanguage == "en_US");
     applicationLanguage->add("ENGLISH (UNITED KINGDOM)", "en_GB",
                              selectedApplicationLanguage == "en_GB");
+    applicationLanguage->add("BAHASA INDONESIA", "id_ID", selectedApplicationLanguage == "id_ID");
     applicationLanguage->add("BOSANSKI", "bs_BA", selectedApplicationLanguage == "bs_BA");
     applicationLanguage->add("CATALÀ", "ca_ES", selectedApplicationLanguage == "ca_ES");
     applicationLanguage->add("ČEŠTINA", "cs_CZ", selectedApplicationLanguage == "cs_CZ");
