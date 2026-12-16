@@ -20,6 +20,17 @@
             <langLabelPlayTime>Waktu Bermain</langLabelPlayTime>
         </variables>
     </language>
+    <language name="ms_MY">
+        <variables>
+            <langLabelReleasedate>Dilepaskan</langLabelReleasedate>
+            <langLabelDeveloper>Pembangun</langLabelDeveloper>
+            <langLabelPublisher>Penerbit</langLabelPublisher>
+            <langLabelGenre>Genre</langLabelGenre>
+            <langLabelPlayers>Pemain</langLabelPlayers>
+            <langLabelLastPlayed>Terakhir dimainkan</langLabelLastPlayed>
+            <langLabelPlayTime>Masa Bermain</langLabelPlayTime>
+        </variables>
+    </language>
     <language name="bs_BA">
         <variables>
             <langLabelReleasedate>Objavljeno</langLabelReleasedate>

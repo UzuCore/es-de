@@ -8,6 +8,7 @@
     <language>en_US</language>
     <language>en_GB</language>
     <language>id_ID</language>
+    <language>ms_MY</language>
     <language>bs_BA</language>
     <language>ca_ES</language>
     <language>cs_CZ</language>
@@ -43,6 +44,7 @@
         <label language="en_US">Dark</label>
         <label language="en_GB">Dark</label>
         <label language="id_ID">Gelap</label>
+        <label language="ms_MY">Gelap</label>
         <label language="bs_BA">Tamna</label>
         <label language="ca_ES">Fosc</label>
         <label language="cs_CZ">Tmavé</label>
@@ -71,6 +73,7 @@
         <label language="en_US">Light</label>
         <label language="en_GB">Light</label>
         <label language="id_ID">Terang</label>
+        <label language="ms_MY">Cerah</label>
         <label language="bs_BA">Svjetla</label>
         <label language="ca_ES">Clar</label>
         <label language="cs_CZ">Světlé</label>
@@ -99,6 +102,7 @@
         <label language="en_US">Slide</label>
         <label language="en_GB">Slide</label>
         <label language="id_ID">Slide</label>
+        <label language="ms_MY">Gelangsar</label>
         <label language="bs_BA">Klizivo</label>
         <label language="ca_ES">Lliscar</label>
         <label language="cs_CZ">Snímkové</label>
@@ -132,6 +136,7 @@
         <label language="en_US">Instant</label>
         <label language="en_GB">Instant</label>
         <label language="id_ID">Instan</label>
+        <label language="ms_MY">Segera</label>
         <label language="bs_BA">Instantno</label>
         <label language="ca_ES">Instantani</label>
         <label language="cs_CZ">Okamžité</label>
@@ -167,6 +172,7 @@
         <label language="en_US">Fade</label>
         <label language="en_GB">Fade</label>
         <label language="id_ID">Memudar</label>
+        <label language="ms_MY">Luntur</label>
         <label language="bs_BA">Blijed</label>
         <label language="ca_ES">Desaparèixer</label>
         <label language="cs_CZ">Prolínání</label>
@@ -208,6 +214,7 @@
         <label language="en_US">Textlist with videos</label>
         <label language="en_GB">Textlist with videos</label>
         <label language="id_ID">Tekslist dengan video</label>
+        <label language="ms_MY">Senarai teks dengan video</label>
         <label language="bs_BA">Tekstlista s videima</label>
         <label language="ca_ES">Llistat amb vídeos</label>
         <label language="cs_CZ">Seznam s videi</label>
@@ -242,6 +249,7 @@
         <label language="en_US">Textlist without videos</label>
         <label language="en_GB">Textlist without videos</label>
         <label language="id_ID">Tekslist tanpa video</label>
+        <label language="ms_MY">Senarai teks tanpa video</label>
         <label language="bs_BA">Tekstlista bez videa</label>
         <label language="ca_ES">Llistat sense vídeos</label>
         <label language="cs_CZ">Seznam bez videa</label>
