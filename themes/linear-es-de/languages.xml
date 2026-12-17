@@ -279,6 +279,20 @@
             <langYourCollections>Dina Samlingar</langYourCollections>
         </variables>
     </language>
+    <language name="fi_FI">
+        <variables>
+            <langLabelRating>Arvosana</langLabelRating>
+            <langLabelReleasedate>Julkaistu</langLabelReleasedate>
+            <langLabelPlayers>Pelaajat</langLabelPlayers>
+            <langLabelGenre>Luokka</langLabelGenre>
+            <langLabelDeveloper>Kehittäjä</langLabelDeveloper>
+            <langLabelPublisher>Julkaisija</langLabelPublisher>
+            <langLabelLastPlayed>Viimeksi Pelattu</langLabelLastPlayed>
+            <langLabelPlayTime>Pelattu Aika</langLabelPlayTime>
+            <langCustomCollections>Mukautetut kokoelmat</langCustomCollections>
+            <langYourCollections>Sinun Kokoelmasi</langYourCollections>
+        </variables>
+    </language>
     <language name="vi_VN">
         <variables>
             <langLabelRating>Đánh giá</langLabelRating>

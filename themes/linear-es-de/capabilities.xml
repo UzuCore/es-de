@@ -25,6 +25,7 @@
     <language>ro_RO</language>
     <language>ru_RU</language>
     <language>sr_RS</language>
+    <language>fi_FI</language>
     <language>sv_SE</language>
     <language>vi_VN</language>
     <language>ar_SA</language>
@@ -62,6 +63,7 @@
         <label language="ro_RO">Întunecată</label>
         <label language="ru_RU">Тёмная</label>
         <label language="sr_RS">Tamna</label>
+        <label language="fi_FI">Tumma</label>
         <label language="sv_SE">Mörkt</label>
         <label language="vi_VN">Tối</label>
         <label language="ar_SA">داكن</label>
@@ -92,6 +94,7 @@
         <label language="ru_RU">Светлая</label>
         <label language="ro_RO">Luminoasă</label>
         <label language="sr_RS">Svetla</label>
+        <label language="fi_FI">Vaalea</label>
         <label language="sv_SE">Ljust</label>
         <label language="vi_VN">Sáng</label>
         <label language="ar_SA">فاتح</label>
@@ -138,6 +141,7 @@
         <label language="ro_RO">Listă text</label>
         <label language="ru_RU">Текст</label>
         <label language="sr_RS">Tekstlista</label>
+        <label language="fi_FI">Tekstilista</label>
         <label language="sv_SE">Textlista</label>
         <label language="vi_VN">Danh sách văn bản</label>
         <label language="ar_SA">قائمة نصية</label>
@@ -169,6 +173,7 @@
         <label language="ro_RO">Listă text fără videouri</label>
         <label language="ru_RU">Текст без видео</label>
         <label language="sr_RS">Tekstlista bez videa</label>
+        <label language="fi_FI">Tekstilista ilman videoita</label>
         <label language="sv_SE">Textlista utan video</label>
         <label language="vi_VN">Văn bản không có video</label>
         <label language="ar_SA">قائمة نصية بدون فيديو</label>
@@ -200,6 +205,7 @@
         <label language="ro_RO">Listă text simplă</label>
         <label language="ru_RU">Простой текст</label>
         <label language="sr_RS">Jednostavna tekstlista</label>
+        <label language="fi_FI">Simppeli tekstilista</label>
         <label language="sv_SE">Enkel textlista</label>
         <label language="vi_VN">Danh sách đơn giản</label>
         <label language="ar_SA">قائمة نصية بسيطة</label>
@@ -231,6 +237,7 @@
         <label language="ro_RO">Listă text simplă fără videouri</label>
         <label language="ru_RU">Простой текст без видео</label>
         <label language="sr_RS">Jednostavna tekstlista bez videa</label>
+        <label language="fi_FI">Simppeli tekstilista ilman videoita</label>
         <label language="sv_SE">Enkel textlista utan video</label>
         <label language="vi_VN">Danh sách đơn giản không video</label>
         <label language="ar_SA">قائمة نصية بسيطة بدون فيديو</label>
@@ -262,6 +269,7 @@
         <label language="ro_RO">Carusel</label>
         <label language="ru_RU">Карусель</label>
         <label language="sr_RS">Vrteška</label>
+        <label language="fi_FI">Karuselli</label>
         <label language="sv_SE">Karusell</label>
         <label language="vi_VN">Xoay vòng</label>
         <label language="ar_SA">دوارة</label>
@@ -293,6 +301,7 @@
         <label language="ro_RO">instant și glisează</label>
         <label language="ru_RU">Простая карусель</label>
         <label language="sr_RS">Jednostavna vrteška</label>
+        <label language="fi_FI">Simppeli karuselli</label>
         <label language="sv_SE">Enkel karusell</label>
         <label language="vi_VN">Xoay vòng đơn giản</label>
         <label language="ar_SA">دوارة بسيطة</label>
@@ -324,6 +333,7 @@
         <label language="ro_RO">Instant și glisează</label>
         <label language="ru_RU">Мгновенное скольжение</label>
         <label language="sr_RS">Instantno i klizivo</label>
+        <label language="fi_FI">Välitön ja liukuva</label>
         <label language="sv_SE">Direkt och glidande</label>
         <label language="vi_VN">Trượt và ngay lập tức</label>
         <label language="ar_SA">فوري وانزلاق</label>
@@ -361,6 +371,7 @@
         <label language="ro_RO">Instant</label>
         <label language="ru_RU">Мгновенно</label>
         <label language="sr_RS">Instantno</label>
+        <label language="fi_FI">Välitön</label>
         <label language="sv_SE">Direkt</label>
         <label language="vi_VN">Ngay lập tức</label>
         <label language="ar_SA">فوري</label>
@@ -398,6 +409,7 @@
         <label language="ro_RO">Estompează</label>
         <label language="ru_RU">Затухание</label>
         <label language="sr_RS">Bled</label>
+        <label language="fi_FI">Haalistua</label>
         <label language="sv_SE">Uttoning</label>
         <label language="vi_VN">Mờ dần</label>
         <label language="ar_SA">تلاشى</label>
