@@ -596,6 +596,7 @@ void GuiMenu::openUIOptions()
     applicationLanguage->add("ROMÂNĂ", "ro_RO", selectedApplicationLanguage == "ro_RO");
     applicationLanguage->add("РУССКИЙ", "ru_RU", selectedApplicationLanguage == "ru_RU");
     applicationLanguage->add("SRPSKI", "sr_RS", selectedApplicationLanguage == "sr_RS");
+    applicationLanguage->add("SUOMI", "fi_FI", selectedApplicationLanguage == "fi_FI");
     applicationLanguage->add("SVENSKA", "sv_SE", selectedApplicationLanguage == "sv_SE");
     applicationLanguage->add("TIẾNG VIỆT", "vi_VN", selectedApplicationLanguage == "vi_VN");
     applicationLanguage->add("العربية", "ar_SA", selectedApplicationLanguage == "ar_SA");

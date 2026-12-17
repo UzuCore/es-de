@@ -1,0 +1,3201 @@
+# ES-DE Frontend translation strings.
+# Copyright (c) 2024-2027 Northwestern Software AB
+# This file is distributed under the same license as the ES-DE Frontend package.
+# Northwestern Software <info@es-de.org>, 2024-2027.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ES-DE Frontend\n"
+"Report-Msgid-Bugs-To: info@es-de.org\n"
+"POT-Creation-Date: 2026-12-17 11:31+0100\n"
+"PO-Revision-Date: 2026-12-06 18:17+0200\n"
+"Last-Translator: Northwestern Software <info@es-de.org>\n"
+"Language-Team: Suomi <info@es-de.org>\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid "Network error (status:"
+msgstr "Netti häiriö (tilanne:"
+
+msgid "New prerelease available:"
+msgstr "Uusi ennakkojulkaisu saatavilla:"
+
+msgid "New release available:"
+msgstr "Uusi julkaisu saatavilla:"
+
+msgid "For more information visit"
+msgstr "Lisätietoja varten vieraile"
+
+msgid "all games"
+msgstr "kaikki pelit"
+
+msgid "last played"
+msgstr "viimeksi pelattu"
+
+msgid "favorites"
+msgstr "suosikit"
+
+msgid "collections"
+msgstr "kokoelmat"
+
+#, c-format
+msgid "DISABLED '%s' IN '%s'"
+msgstr "POISTETTU KÄYTÖSTÄ '%s' KOOHTEESSA '%s'"
+
+#, c-format
+msgid "EDITING '%s' COLLECTION, ADD/REMOVE GAMES WITH %s"
+msgstr "MUOKATTU '%s' KOKOELMA, LISÄÄ/POISTA PELEJÄ KANSSA %s"
+
+#, c-format
+msgid "FINISHED EDITING '%s' COLLECTION"
+msgstr "VALMIS MUOKKAUS '%s' KOKOELMASSA"
+
+msgid "Favorites"
+msgstr "Suosikit"
+
+#, c-format
+msgid "ADDED '%s' TO '%s'"
+msgstr "LISÄTTY '%s' KOHTEESEEN '%s'"
+
+#, c-format
+msgid "REMOVED '%s' FROM '%s'"
+msgstr "POISTETTU '%s' KOHTEESTA '%s'"
+
+msgid "This collection is empty"
+msgstr "Tämä kokoelma on tyhjä"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 1 game: '%s [%s]'"
+msgstr "Tämä kokoelma sisältää 1 pelin '%s [%s]'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 2 games: '%s [%s]' and '%s [%s]'"
+msgstr "Tämä kokoelma sisältää 2 pelin '%s [%s]' ja '%s [%s]'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 3 games: '%s [%s]', '%s [%s]' and '%s [%s]'"
+msgstr "Tämä kokoelma sisältää 3 peliä: '%s [%s]', '%s [%s]' ja '%s [%s]'"
+
+#, c-format
+msgctxt "theme"
+msgid ""
+"This collection contains %i games: '%s [%s]', '%s [%s]' and '%s [%s]', among "
+"others"
+msgid_plural ""
+"This collection contains %i games: '%s [%s]', '%s [%s]' and '%s [%s]', among "
+"others"
+msgstr[0] ""
+"Tämä kokoelma sisältää %i pelejä: '%s [%s]', '%s [%s]' ja '%s [%s]', muiden "
+"joukossa"
+msgstr[1] ""
+"Tämä kokoelma sisältää %i pelejä: '%s [%s]', '%s [%s]' ja '%s [%s]', muiden "
+"joukossa"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 1 game: '%s'"
+msgstr "Tämä kokoelma sisältää 1 pelin: '%s'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 2 games: '%s' and '%s'"
+msgstr "Tämä kokoelma sisältää 2 peliä: '%s' ja '%s'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains 3 games: '%s', '%s' and '%s'"
+msgstr "Tämä kokoelma sisältää 3 peliä: '%s', '%s' ja '%s'"
+
+#, c-format
+msgctxt "theme"
+msgid "This collection contains %i games: '%s', '%s' and '%s', among others"
+msgid_plural ""
+"This collection contains %i games: '%s', '%s' and '%s', among others"
+msgstr[0] ""
+"Tämä kokoelma sisältää %i pelejä: '%s', '%s' ja '%s', muiden joukossa"
+msgstr[1] ""
+"Tämä kokoelma sisältää %i pelejä: '%s', '%s' ja '%s', muiden joukossa"
+
+#, c-format
+msgctxt "theme"
+msgid "'%s' is filtered so there may be more games available"
+msgstr "'%s' on suodatettu joten saatavilla voi olla enemmän pelejä"
+
+#, c-format
+msgid "DELETED COLLECTION '%s'"
+msgstr "POISTETTU KOKOELMA '%s'"
+
+msgctxt "theme"
+msgid "unknown"
+msgstr "tuntematon"
+
+#, c-format
+msgctxt "theme"
+msgid "%i minute"
+msgid_plural "%i minutes"
+msgstr[0] "%i minuutti"
+msgstr[1] "%i minuuttia"
+
+#, c-format
+msgctxt "theme"
+msgid "%i hour"
+msgid_plural "%i hours"
+msgstr[0] "%i tunti"
+msgstr[1] "%i tuntia"
+
+#, c-format
+msgid "ERROR: MISSING PRE-COMMAND FIND RULES CONFIGURATION FOR '%s'"
+msgstr ""
+"VIRHE: PUUTTUU ESIKOMENNON ETSIMISEN SÄÄNTÖJEN MÄÄRITELMÄT KOHDALLE '%s'"
+
+msgid "ERROR: COULDN'T FIND PRE-COMMAND, HAS IT BEEN PROPERLY INSTALLED?"
+msgstr "VIRHE: ESIKOMENTOA EI LÖYTYNYT, ONKO SE ASENNETTU OIKEIN?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND PRE-COMMAND '%s', HAS IT BEEN PROPERLY INSTALLED?"
+msgstr ""
+"VIRHE: EI PYSTYNYT LÖYTÄMÄÄN ESIKOMENTOA '%s', ONKO SE ASENNETTU OIKEIN?"
+
+#, c-format
+msgid "ERROR: MISSING EMULATOR FIND RULES CONFIGURATION FOR '%s'"
+msgstr ""
+"VIRHE: EMULAATTORIN ETSIMISSÄÄNTÖJEN MÄÄRITELMÄT PUUTTUVAT KOHDALLE '%s'"
+
+msgid "ERROR: COULDN'T FIND APP, HAS IT BEEN PROPERLY INSTALLED?"
+msgstr "VIRHE: APPIA EI LÖYDY, ONKO SE ASENNETTU OIKEIN?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND APP '%s', HAS IT BEEN PROPERLY INSTALLED?"
+msgstr "VIRHE: APPIA EI LÖYDY '%s', ONKO SE ASENNETTU OIKEIN?"
+
+msgid "ERROR: COULDN'T FIND EMULATOR, HAS IT BEEN PROPERLY INSTALLED?"
+msgstr "VIRHE: EMULAATTORIA EI LÖYDY, ONKO SE ASENNETTU OIKEIN?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND EMULATOR '%s', HAS IT BEEN PROPERLY INSTALLED?"
+msgstr "VIRHE: EMULAATTORIN '%s' EI LÖYDY, ONKO SE ASENNETTU OIKEIN?"
+
+#, c-format
+msgid "ERROR: COULDN'T FIND EMULATOR CORE FILE '%s'"
+msgstr "VIRHE: EMULAATTORIN YDINTÄ EI LÖYDY '%s'"
+
+msgid "ERROR: INVALID ENTRY IN SYSTEMS CONFIGURATION FILE"
+msgstr "VIRHE: VIRHEELLINEN SISÄÄNKÄYNTI SYSTEEMIN MUOKKAUS TIEDOSTOON"
+
+#, c-format
+msgid "ERROR: MISSING CORE CONFIGURATION FOR '%s'"
+msgstr "VIRHE: PUUTTUVA YTIMEN MUOKKAUS '%s'"
+
+#, c-format
+msgid "ERROR: INVALID %s VARIABLE ENTRY"
+msgstr "VIRHE: VIRHEELLINEN %s MUUTTUVA SISÄÄNKÄYNTI"
+
+#, c-format
+msgid ""
+"ERROR: DIRECTORY DEFINED BY %s COULD NOT BE CREATED, PERMISSION PROBLEMS?"
+msgstr ""
+"VIRHE: HAKEMISTOA, JOTA MÄÄRITTELI %s, EI VOITU LUODA, KÄYTTÖOIKEUSONGELMIA?"
+
+msgid "ERROR: APP OR ALIAS FILE DOESN'T EXIST OR IS UNREADABLE"
+msgstr ""
+"VIRHE: SOVELLUS TAI PEITENIMI TIEDOSTO EI OLE OLEMASSA TAI SITÄ EI VOIDA "
+"LUKEA"
+
+msgid "ERROR: DESKTOP FILE IS INVALID OR UNREADABLE"
+msgstr "VIRHE: TYÖPÖYTÄ TIEDOSTO ON VIRHEELLINEN TAI SITÄ EI VOIDA LUKEA"
+
+msgid "ERROR: DESKTOP FILE DOESN'T EXIST OR IS UNREADABLE"
+msgstr "VIRHE: TYÖPÖYTÄ TIEDOSTO EI OLE OLEMASSA TAI SITÄ EI VOIDA LUKEA"
+
+#, c-format
+msgid "ERROR LAUNCHING GAME '%s' (ERROR CODE %i)"
+msgstr "VIRHE: PELIN KÄYNNISTÄMINEN '%s' (VIRHE KOODI %i)"
+
+msgid "RATING"
+msgstr "ARVOSTELU"
+
+msgid "DEVELOPER"
+msgstr "KEHITTÄJÄ"
+
+msgid "PUBLISHER"
+msgstr "JULKAISIA"
+
+msgid "GENRE"
+msgstr "LAJI"
+
+msgid "PLAYERS"
+msgstr "PELAAJAT"
+
+msgid "FAVORITE"
+msgstr "SUOSIKKI"
+
+msgid "COMPLETED"
+msgstr "SUORITETTU"
+
+msgid "KIDGAME"
+msgstr "LASTENPELI"
+
+msgid "HIDDEN"
+msgstr "PIILOTETTU"
+
+msgid "BROKEN"
+msgstr "RIKKI"
+
+msgid "CONTROLLER"
+msgstr "OHJAIN"
+
+msgid "ALTERNATIVE EMULATOR"
+msgstr "VÄLIAIKAINEN EMULAATTORI"
+
+msgid "FALSE"
+msgstr "EPÄTOSI"
+
+msgid "TRUE"
+msgstr "TOSI"
+
+msgid "UNKNOWN"
+msgstr "TUNTEMATON"
+
+msgid "NONE SELECTED"
+msgstr "EI MITÄÄN VALITTUNA"
+
+msgid "name, ascending"
+msgstr "nimi, ylös"
+
+msgid "name, descending"
+msgstr "nimi, alas"
+
+msgid "rating, ascending"
+msgstr "arvostelu, ylös"
+
+msgid "rating, descending"
+msgstr "arvostelu, alas"
+
+msgid "release date, ascending"
+msgstr "julkaisu päivä, ylös"
+
+msgid "release date, descending"
+msgstr "julkaisupäivä, alas"
+
+msgid "developer, ascending"
+msgstr "kehittäjä, ylös"
+
+msgid "developer, descending"
+msgstr "kehittäjä, alas"
+
+msgid "publisher, ascending"
+msgstr "julkaisija, ylös"
+
+msgid "publisher, descending"
+msgstr "julkaisija alas"
+
+msgid "genre, ascending"
+msgstr "tyyppi, ylös"
+
+msgid "genre, descending"
+msgstr "tyyppi, alas"
+
+msgid "players, ascending"
+msgstr "pelaajat, ylös"
+
+msgid "players, descending"
+msgstr "pelaajat, alas"
+
+msgid "last played, ascending"
+msgstr "viimeksi pelattu, ylös"
+
+msgid "last played, descending"
+msgstr "viimeksi pelattu, alas"
+
+msgid "times played, ascending"
+msgstr "kertoja pelattu, ylös"
+
+msgid "times played, descending"
+msgstr "kertoja pelattu, alas"
+
+msgid "play time, ascending"
+msgstr "aikaa pelattu, ylös"
+
+msgid "play time, descending"
+msgstr "aikaa pelattu, alas"
+
+msgid "system, ascending"
+msgstr "järjestelmä, ylös"
+
+msgid "system, descending"
+msgstr "järjestelmä, alas"
+
+msgid "ALTERNATIVE EMULATORS"
+msgstr "VAIHTOEHTOISET EMULAATTORIT"
+
+msgid "BACK"
+msgstr "TAKAISIN"
+
+msgid "back"
+msgstr "takaisin"
+
+msgid "INVALID ENTRY"
+msgstr "VIRHEELLINEN SISÄÄNKÄYNTI"
+
+msgid "CLEARED ENTRY"
+msgstr "HYVÄKSYTTY MERKINTÄ"
+
+msgid "NO ALTERNATIVE EMULATORS DEFINED"
+msgstr "VAIHTOEHTOISIA EMULAATTOREITA EI MÄÄRITELTY"
+
+msgid "CLEAR INVALID ENTRY"
+msgstr "POISTA VIRHEELLINEN MERKINTÄ"
+
+msgid "DEFAULT"
+msgstr "OLETUS"
+
+msgid "select"
+msgstr "valitse"
+
+msgid "APPLICATION UPDATER"
+msgstr "SOVELLUKSEN PÄIVITYSOHJELMA"
+
+msgid "INSTALLATION STEPS:"
+msgstr "ASENNUSVAIHEET:"
+
+msgid "DOWNLOAD NEW RELEASE"
+msgstr "LATAA UUSI JULKAISU"
+
+msgid "DOWNLOAD NEW RELEASE TO THIS DIRECTORY:"
+msgstr "LATAA UUSI JULKAISU TÄHÄN HAKEMISTOON:"
+
+msgid "INSTALL PACKAGE"
+msgstr "ASENNA PAKETTI"
+
+msgid "QUIT AND MANUALLY RESTART ES-DE"
+msgstr "LOPETA JA KÄYNNISTÄ ES-DE MANUAALISESTI UUDELLEEN"
+
+msgid "QUIT AND MANUALLY UPGRADE ES-DE"
+msgstr "LOPETA JA PÄIVITÄ ES-DE MANUAALISESTI"
+
+msgid "STATUS MESSAGE:"
+msgstr "TILANNEVIESTI:"
+
+msgid "DOWNLOAD"
+msgstr "ASENNA"
+
+msgid "download new release"
+msgstr "asenna uusi julkaisu"
+
+msgid "Download directory does not exist"
+msgstr "Lataushakemistoa ei ole olemassa"
+
+msgid "CHANGE DIRECTORY"
+msgstr "VAIHDA HAKEMISTO"
+
+msgid "change download directory"
+msgstr "muuta lataushakemistoa"
+
+msgid "ENTER DOWNLOAD DIRECTORY"
+msgstr "SIIRRY LATAUSHAKEMISTOON"
+
+msgid "CANCEL"
+msgstr "PERUUTA"
+
+msgid "cancel"
+msgstr "peruuta"
+
+msgid "DOWNLOAD ABORTED"
+msgstr "ASENNUS KESKEYTETTY"
+
+msgid "NO PACKAGE SAVED TO DISK"
+msgstr "EI PAKETTIA TALLENNETTU LEVYLLE"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "PACKAGE WAS DOWNLOADED AND CAN BE MANUALLY INSTALLED"
+msgstr "PAKETTI LADATTIIN JA SEN VOIDAAN ASENTAA MANUAALISESTI"
+
+msgid "DOWNLOADING 100%"
+msgstr "ASENNETAAN 100%"
+
+msgid "Downloaded file does not match expected MD5 checksum"
+msgstr "Ladattu tiedosto ei vastaa odotettua MD5-tarkistussummaa"
+
+msgid "Error: Couldn't delete temporary package file, permission problems?"
+msgstr ""
+"Virhe: Väliaikaisen pakettitiedoston poistaminen epäonnistui, "
+"käyttöoikeusongelmia?"
+
+msgid "Error: Couldn't write package file, permission problems?"
+msgstr ""
+"Virhe: Pakettitiedoston kirjoittaminen epäonnistui , käyttöoikeusongelmia?"
+
+msgid "Error: Couldn't set permissions on AppImage file"
+msgstr "Virhe: AppImage-tiedoston käyttäjäoikeuksia ei voitu asettaa"
+
+#, c-format
+msgid "Downloaded %s"
+msgstr "Ladattu %s"
+
+msgid "Error: Couldn't open AppImage update file for reading"
+msgstr "Virhe: AppImage-päivitystiedostoa ei voitu avata lukemista varten"
+
+msgid "Error: Downloaded file does not match expected MD5 checksum"
+msgstr "Virhe: Ladattu tiedosto ei vastaa odotettua MD5-tarkistussummaa"
+
+msgid "Error: Couldn't rename running AppImage file, permission problems?"
+msgstr ""
+"Virhe: En voinut nimetä uudelleen ajaessani AppImage-tiedostoa, "
+"käyttöoikeusongelmia?"
+
+msgid "Error: Couldn't replace running AppImage file, permission problems?"
+msgstr ""
+"Virhe: En voinut korvata käynnissä olevaa AppImage-tiedostoa, "
+"käyttöoikeusongelmia?"
+
+#, c-format
+msgid "Successfully installed as %s"
+msgstr "Onnistuneesti asennettu %s-muodossa"
+
+msgid "DOWNLOADING"
+msgstr "ASENNETAAN"
+
+msgid "INSTALL"
+msgstr "LATAA"
+
+msgid "install package"
+msgstr "lataa paketti"
+
+msgid "Find the detailed changelog at"
+msgstr "Löydä yksityiskohtainen muutosloki osoitteesta"
+
+msgid "QUIT"
+msgstr "POISTU"
+
+msgid "quit application"
+msgstr "poistu sovelluksesta"
+
+#, c-format
+msgid "FINISH EDITING '%s' COLLECTION"
+msgstr "VIIMEISTELE '%s'-KOKOELMAN MUOKKAUS"
+
+msgid "SELECT COLLECTIONS"
+msgstr "VALITSE KOKOELMAT"
+
+msgid "AUTOMATIC GAME COLLECTIONS"
+msgstr "AUTOMAATTISET PELIKOKOELMAT"
+
+msgid "CUSTOM GAME COLLECTIONS"
+msgstr "RÄÄTÄLÖIDYT PELIKOKOELMAT"
+
+msgid "CREATE NEW CUSTOM COLLECTION FROM THEME"
+msgstr "LUO UUSI RÄÄTÄLÖITY KOKOELMA TEEMASTA"
+
+msgid "SELECT THEME FOLDER"
+msgstr "VALITSE TEEMAKANSIO"
+
+msgid "CREATE NEW CUSTOM COLLECTION"
+msgstr "LUO UUSI MUKAUTETTU KOKOELMA"
+
+msgid "NEW COLLECTION NAME"
+msgstr "UUSI KOKOELMAN NIMI"
+
+msgid "CREATE"
+msgstr "LUO"
+
+msgid "CREATE COLLECTION?"
+msgstr "LUO KOKOELMA?"
+
+msgid "DELETE CUSTOM COLLECTION"
+msgstr "POISTA MUKAUTETTU KOKOELMA"
+
+msgid "COLLECTION TO DELETE"
+msgstr "KOKOELMA POISTETTAVAKSI"
+
+#, c-format
+msgid ""
+"THIS WILL PERMANENTLY DELETE THE COLLECTION\n"
+"'%s'\n"
+"ARE YOU SURE?"
+msgstr ""
+"TÄMÄ POISTAA KOKOELMAN\n"
+" PYSYVÄSTI '%s'\n"
+" OLETKO VARMA?"
+
+msgid "YES"
+msgstr "JOO"
+
+msgid "NO"
+msgstr "EI"
+
+msgid "GROUP CUSTOM COLLECTIONS"
+msgstr "RYHMITTELE MUKAUTETTUJA KOKOELMIA"
+
+msgid "IF UNTHEMED"
+msgstr "JOS ILMAN TEEMAA"
+
+msgid "ALWAYS"
+msgstr "AINA"
+
+msgid "NEVER"
+msgstr "EI IKINÄ"
+
+msgid "SORT FAVORITES ON TOP FOR CUSTOM COLLECTIONS"
+msgstr "LAJITTELE SUOSIKIT PÄÄLLE MUKAUTETTUJA KOKOELMIA VARTEN"
+
+msgid "DISPLAY STAR MARKINGS FOR CUSTOM COLLECTIONS"
+msgstr "NÄYTÄ TÄHTIMERKINNÄT RÄÄTÄLÖITYIHIN KOKOELMIIN"
+
+msgid "IMPORT TO SYSTEM"
+msgstr "TUONTI JÄRJESTELMÄÄN"
+
+msgid "NO CONFIGURATION"
+msgstr "EI KONFIGURAATIOTA"
+
+msgid "REMOVE ENTRIES"
+msgstr "POISTA MERKINNÄT"
+
+msgid "ALL UNSELECTED"
+msgstr "EI MITÄÄN VALITTUNA"
+
+msgid "STRIP SPECIAL CHARACTERS"
+msgstr "STRIPPAA-ERIKOISHAHMOT"
+
+msgid "MEDIA TARGET TYPE"
+msgstr "MEDIAN KOHDETYYPPI"
+
+msgid "SCREENSHOTS"
+msgstr "NÄYTTÖKUVAT"
+
+msgid "TITLE SCREENS"
+msgstr "ALOITUS NÄYTÖT"
+
+msgid "COVERS"
+msgstr "KANNET"
+
+msgid "BACK COVERS"
+msgstr "TAKA KANNET"
+
+msgid "MARQUEES (WHEELS)"
+msgstr "VALINNAT (PYÖRÄT)"
+
+msgid "3D BOXES"
+msgstr "3D LAATIKOT"
+
+msgid "PHYSICAL MEDIA"
+msgstr "FYYSINEN MEDIA"
+
+msgid "FAN ART"
+msgstr "FANI TAIDE"
+
+msgid "MIXIMAGES"
+msgstr "SEKOITA KUVIA"
+
+msgid "IMPORT MEDIA"
+msgstr "TUO MEDIAA"
+
+msgid "IMPORT BANNERS OR LOGOS IF AVAILABLE"
+msgstr "TUO BANNEREITA TAI LOGOJA JOS SAATAVILLA"
+
+msgid "OVERWRITE MEDIA FILES"
+msgstr "YLIKIRJOITA MEDIATIEDOSTOT"
+
+msgid "ONLY INCLUDE APPS CATEGORIZED AS GAMES"
+msgstr "SISÄLLYTÄ VAIN PELIEN LUOKITELLUT SOVELLUKSET"
+
+msgid "START"
+msgstr "ALOITA"
+
+msgid "start importer"
+msgstr "aloita tuominen"
+
+msgid "WORKING..."
+msgstr "TYÖSTETÄÄN..."
+
+msgid "COULDN'T FIND ANYTHING TO IMPORT"
+msgstr "MITÄÄN TUOTAAVA EI LÖYDETTY"
+
+msgid "import"
+msgstr "tuo"
+
+#, c-format
+msgid ""
+"YOU HAVE CHOSEN TO REMOVE ALL UNSELECTED ENTRIES, THIS WILL DELETE ALL GAME "
+"FILES WITH THE \"%s\" FILE EXTENSION FROM THE \"%s\" SYSTEM DIRECTORY AND "
+"THEN IMPORT THE ENTRIES YOU SELECT ON THE NEXT SCREEN\n"
+"ARE YOU SURE?"
+msgstr ""
+"OLET VALINNUT POISTAA KAIKKI VALITSEMATTOMAT MERKINNÄT, JOLLOIN KAIKKI "
+"PELITIEDOSTOT, JOISSA ON \"%s\"-TIEDOSTOPÄÄTE \"%s\"-JÄRJESTELMÄKANSIOSTA JA "
+"TUO SITTEN VALITSEMASI MERKINNÄT SEURAAVASTA NÄYTÖSTÄ\n"
+" OLETKO VARMA?"
+
+msgid "MAKE YOUR SELECTION"
+msgstr "TEE VALINTASI"
+
+msgid "IMPORT"
+msgstr "TUO"
+
+msgid "SELECT ALL"
+msgstr "VALITSE KAIKKI"
+
+msgid "select all"
+msgstr "valitse kaikki"
+
+msgid "SELECT NONE"
+msgstr "ÄLÄL VALITSE MITÄÄN"
+
+msgid "select none"
+msgstr "älä valitse mitään"
+
+#, c-format
+msgid "IMPORTED %i ENTRY"
+msgid_plural "IMPORTED %i ENTRIES"
+msgstr[0] "TUOTU %i SISÄÄNKÄYNTI"
+msgstr[1] "TUOTU %i SISÄÄNKÄYNTI"
+
+msgid "FILTER GAMELIST"
+msgstr "SUODATA PELILISTA"
+
+msgid "RESET ALL FILTERS"
+msgstr "NOLLAA KAIKKI SUODATTIMET"
+
+msgid "GAME NAME"
+msgstr "PELIN NIMI"
+
+msgid "APPLY CHANGES?"
+msgstr "HYVÄKSY MUUTOKSET?"
+
+msgid "NOTHING TO FILTER"
+msgstr "EI MITÄÄN SUODATETTAVAA"
+
+msgid "GAMELIST OPTIONS"
+msgstr "PELILISTAN VAIHTOEHDOT"
+
+msgid "JUMP TO..."
+msgstr "SIIRRY KOHTAAN..."
+
+msgid "SORT GAMES BY"
+msgstr "JÄRJESTÄ PELIT"
+
+msgid "THIS SYSTEM HAS NO GAMES"
+msgstr "TÄSSÄ JÄRJESTELMÄSSÄ EI OLE PELEJÄ"
+
+msgid "ADD/REMOVE GAMES TO THIS COLLECTION"
+msgstr "TÄSSÄ JÄRJESTELMÄSSÄ EI OLE PELEJÄ"
+
+msgid "EDIT THIS FOLDER'S METADATA"
+msgstr "MUOKKAA TÄMÄN KANSION METATIETOJA"
+
+msgid "EDIT THIS GAME'S METADATA"
+msgstr "MUOKKAA TÄMÄN PELIN METATIETOJA"
+
+msgid "ENTER FOLDER (OVERRIDE FOLDER LINK)"
+msgstr "SYÖTÄ KANSIO (OHITA KANSIOLINKKI)"
+
+msgid "CLOSE"
+msgstr "SULJE"
+
+msgid "close"
+msgstr "sulje"
+
+msgid "APPLY"
+msgstr "OTA KÄYTTÖÖN"
+
+msgid "apply"
+msgstr "ota käyttöön"
+
+msgid "close (apply)"
+msgstr "sulje (ota käyttöön)"
+
+msgid "close (cancel)"
+msgstr "sulje (peruuta)"
+
+msgid "LAUNCHING GAME"
+msgstr "AVATAAN PELIÄ"
+
+msgid "HELP PROMPTS"
+msgstr "APUPYYNNÖT"
+
+msgid "TOP"
+msgstr "YLHÄÄLLÄ"
+
+msgid "BOTTOM"
+msgstr "POHJA"
+
+msgid "DISABLED"
+msgstr "POIS KÄYTÖSTÄ"
+
+msgid "DISPLAY MEDIA TYPES"
+msgstr "NÄYTTÖMEDIATYYPIT"
+
+msgid "KEEP VIDEOS RUNNING WHEN VIEWING IMAGES"
+msgstr "PIDÄ VIDEOT KÄYNNISSÄ KUVIA KATSOESSASI"
+
+msgid "STRETCH VIDEOS TO SCREEN RESOLUTION"
+msgstr "VENYTÄ VIDEOT NÄYTÖN RESOLUUTIOON"
+
+msgid "RENDER SCANLINES FOR VIDEOS"
+msgstr "RENDERÖI VIDEOIDEN SKANNAUSLINJAT"
+
+msgid "RENDER BLUR FOR VIDEOS"
+msgstr "RENDERÖI SUMENNUS VIDEOILLE"
+
+msgid "RENDER SCANLINES FOR SCREENSHOTS AND TITLES"
+msgstr "RENDERÖI SKANNAUKSET KUVAKAAPPAUKSIIN JA NIMIKKEISIIN"
+
+msgid "MAIN MENU"
+msgstr "PÄÄVALIKKO"
+
+msgid "SCRAPER"
+msgstr "METATIETOJEN HAKU"
+
+msgid "UI SETTINGS"
+msgstr "UI ASETUKSET"
+
+msgid "SOUND SETTINGS"
+msgstr "ÄÄNI ASETUKSET"
+
+msgid "INPUT DEVICE SETTINGS"
+msgstr "SYÖTTÖLAITTEEN ASETUKSET"
+
+msgid "GAME COLLECTION SETTINGS"
+msgstr "PELI KOKOELMAN ASETUKSET"
+
+msgid "OTHER SETTINGS"
+msgstr "MUUT ASETUKSET"
+
+msgid "UTILITIES"
+msgstr "APUOHJELMAT"
+
+msgid "QUIT ES-DE"
+msgstr "POISTU ES-DE:stä"
+
+msgid "THEME"
+msgstr "TEEMA"
+
+msgid "THEME DOWNLOADER"
+msgstr "TEEMOJEN LATAUS"
+
+msgid "THEME VARIANT"
+msgstr "TEEMAN VARIANTTI"
+
+msgid "NONE DEFINED"
+msgstr "EI MITÄÄN MÄÄRITELTY"
+
+msgid "THEME COLOR SCHEME"
+msgstr "TEEMAN VÄRIVALIKOIMA"
+
+msgid "THEME FONT SIZE"
+msgstr "TEEMAN FONTTIKOKO"
+
+msgid "THEME ASPECT RATIO"
+msgstr "TEEMAN KUVASUHDE"
+
+msgid "THEME TRANSITIONS"
+msgstr "TEEMAN SIIRTYMÄT"
+
+msgid "AUTOMATIC"
+msgstr "AUTOMAATTINEN"
+
+msgid "THEME PROFILE"
+msgstr "TEEMAN PROFIILI"
+
+msgid "INSTANT (BUILT-IN)"
+msgstr "VÄLITÖN (SISÄÄNRAKENNETTU)"
+
+msgid "SLIDE (BUILT-IN)"
+msgstr "LIUKU (SISÄÄNRAKENNETTU)"
+
+msgid "FADE (BUILT-IN)"
+msgstr "HÄIVYTYS (SISÄÄNRAKENNETTU)"
+
+msgid "THEME LANGUAGE"
+msgstr "TEEMAN KIELI"
+
+msgid "APPLICATION LANGUAGE"
+msgstr "SOVELLUKSEN KIELI"
+
+msgid "QUICK SYSTEM SELECT"
+msgstr "JÄRJESTELMÄN NOPEA VALINTA"
+
+msgid "LEFT/RIGHT OR SHOULDERS"
+msgstr "VASEN/OIKEA TAI OLKANÄPPÄIMET"
+
+msgid "LEFT/RIGHT OR TRIGGERS"
+msgstr "VASEN/OIKEA TAI LIIPAISIMET"
+
+msgid "SHOULDERS"
+msgstr "OLKANÄPPÄIMET"
+
+msgid "TRIGGERS"
+msgstr "LIIPAISIMET"
+
+msgid "LEFT/RIGHT"
+msgstr "VASEN/OIKEA"
+
+msgid "SYSTEM ON STARTUP"
+msgstr "JÄRJESTELMÄ KÄYNNISTYESSÄ"
+
+msgid "STARTUP VIEW"
+msgstr "ALOITUS NÄKYMÄ"
+
+msgid "SYSTEM"
+msgstr "JÄRJESTELMÄ"
+
+msgid "GAMELIST"
+msgstr "PELILISTA"
+
+msgid "SYSTEMS SORTING"
+msgstr "JÄRJESTELMIEN LAJITTELU"
+
+msgid "FULL NAMES OR CUSTOM"
+msgstr "KOKONAISET NIMET TAI MUKAUTETUT"
+
+msgid "RELEASE YEAR"
+msgstr "JULKAISU VUOSI"
+
+msgid "MANUFACTURER, RELEASE YEAR"
+msgstr "VALMISTAJA, JULKAISU VUOSI"
+
+msgid "HW TYPE, RELEASE YEAR"
+msgstr "LAITTEISTO, VERSIO, JULKAISU VUOSI"
+
+msgid "MANUFACTURER, HW TYPE, REL. YEAR"
+msgstr "VALMISTAJA, LAITTEISTOTYYPPI, JULKAISUVUOSI"
+
+msgctxt "short"
+msgid "GAMES DEFAULT SORT ORDER"
+msgstr "PELIEN OLETUSJÄRJESTYS"
+
+msgid "GAMES DEFAULT SORT ORDER"
+msgstr "PELIEN OLETUSJÄRJESTYS"
+
+msgid "MENU COLOR SCHEME"
+msgstr "VALIKON VÄRITEEMA"
+
+msgid "DARK"
+msgstr "TUMMA"
+
+msgid "DARK AND RED"
+msgstr "TUMMA JA PUNAINEN"
+
+msgid "LIGHT"
+msgstr "VAALEA"
+
+msgid "MENU OPENING ANIMATION"
+msgstr "VALIKON AVAUTUMIS ANIMAATIO"
+
+msgid "SCALE-UP"
+msgstr "SKAALAUS"
+
+msgid "NONE"
+msgstr "EI MITÄÄN VALITTUNA"
+
+msgid "LAUNCH SCREEN DURATION"
+msgstr "KÄYNNISTYMIS NÄYTÖN KESTO"
+
+msgid "NORMAL"
+msgstr "NORMAALI"
+
+msgid "BRIEF"
+msgstr "MUISTIO"
+
+msgid "LONG"
+msgstr "PITKÄ"
+
+msgid "POPUP"
+msgstr "PONNAHDUS IKKUNA"
+
+msgid "UI MODE"
+msgstr "UI MOODI"
+
+msgid "FULL"
+msgstr "TÄYSI"
+
+msgid "KIOSK"
+msgstr "KIOSKI"
+
+msgid "KID"
+msgstr "LAPSI"
+
+#, c-format
+msgid ""
+"THIS CHANGES THE UI TO THE RESTRICTED MODE\n"
+"'KIOSK'\n"
+"THIS WILL HIDE MOST MENU OPTIONS\n"
+"TO UNLOCK AND RETURN TO THE FULL UI, ENTER THIS CODE:\n"
+"%s\n"
+"\n"
+"DO YOU WANT TO PROCEED?"
+msgstr ""
+"TÄMÄ VAIHTAA KÄYTTÖLIITTYMÄN RAJOITETTUUN TILAAN\n"
+"\"KIOSKI\"\n"
+"TÄMÄ PIILOTTAA SUURIMMAN OSAN VALIKKOVAIHTOEHDOISTA\n"
+"VAPAUTTAAKSESI LUKITUKSEN JA PALATAKSESI TÄYTEEN KÄYTTÖLIITTYMÄÄN, SYÖTÄ "
+"TÄMÄ KOODI:\n"
+"%s\n"
+"\n"
+"HALUATKO JATKAA?"
+
+#, c-format
+msgid ""
+"THIS CHANGES THE UI TO THE RESTRICTED MODE\n"
+"'KID'\n"
+"THIS ONLY ENABLES GAMES THAT HAVE BEEN FLAGGED\n"
+"AS SUITABLE FOR CHILDREN\n"
+"TO UNLOCK AND RETURN TO THE FULL UI, ENTER THIS CODE:\n"
+"%s\n"
+"\n"
+"DO YOU WANT TO PROCEED?"
+msgstr ""
+"TÄMÄ VAIHTAA KÄYTTÖLIITTYMÄN RAJOITETTUUN TILAAN\n"
+"'LAPSI'\n"
+"TÄMÄ OTTAA KÄYTTÖÖN VAIN PELIT, JOTKA ON MERKITTY\n"
+"LAPSILLE SOPIVIKSI\n"
+"AVATAKSESI KAIKKI TOIMINNOT JA PALAUTTAAKSESI TÄYDEN KÄYTTÖLIITTYMÄN, SYÖTÄ "
+"TÄMÄ KOODI:\n"
+"%s\n"
+"\n"
+"HALUATKO JATKAA?"
+
+msgid "RANDOM ENTRY BUTTON"
+msgstr "SATUNNAISEN KOHTEEN PAINIKE"
+
+msgid "GAMES ONLY"
+msgstr "VAIN PELIT"
+
+msgid "GAMES AND SYSTEMS"
+msgstr "VAIN PELIT JA SYSTEEMIT"
+
+msgid "SYSTEM STATUS SETTINGS"
+msgstr "JÄRJESTELMÄN TILA ASETUKSET"
+
+msgid "MEDIA VIEWER SETTINGS"
+msgstr "MEDIATOISTIMEN ASETUKSET"
+
+msgid "SCREENSAVER SETTINGS"
+msgstr "NÄYTÖNSÄÄSTÄJÄN ASETUKSET"
+
+msgid "ENABLE THEME VARIANT TRIGGERS"
+msgstr "OTA KÄYTTÖÖN TEEMAVARIANTTIEN LAUKAISIMET"
+
+msgid "DISPLAY CLOCK"
+msgstr "NÄYTÄ KELLO"
+
+msgid "BLUR BACKGROUND WHEN MENU IS OPEN"
+msgstr "SUMUTA TAUSTA KUN VALIKKO ON AUKI"
+
+msgid "SORT FOLDERS ON TOP OF GAMELISTS"
+msgstr "LAJITTELE KANSIOT PELILUETTELOIDEN YLÖS"
+
+msgid "SORT FAVORITE GAMES ABOVE NON-FAVORITES"
+msgstr "LAJITTELE SUOSIKKIPELIT MUIDEN PELIEN YLÄPUOLELLE"
+
+msgid "ADD STAR MARKINGS TO FAVORITE GAMES"
+msgstr "LISÄÄ TÄHTIMERKINNÄT SUOSIKKIPELEIHIN"
+
+msgid "ENABLE TEXTLIST QUICK SCROLLING OVERLAY"
+msgstr "OTA KÄYTTÖÖN TEKSTILUETTELON PIKASELAUKSEN PÄÄLLYSNÄKYMÄ"
+
+msgid "ENABLE VIRTUAL KEYBOARD"
+msgstr "OTA VIRTUAALINEN NÄPPÄIMISTÖ KÄYTTÖÖN"
+
+msgid "ENABLE TOGGLE FAVORITES BUTTON"
+msgstr "OTA SUOSIKKIEN VAIHTOPAINIKE KÄYTTÖÖN"
+
+msgid "ENABLE GAMELIST FILTERS"
+msgstr "OTA KÄYTTÖÖN PELILUETTELON SUODATTIMET"
+
+msgid "DISPLAY ON-SCREEN HELP"
+msgstr "NÄYTÄ OHJE NÄYTÖLLÄ"
+
+msgid "AUDIO DRIVER"
+msgstr "ÄÄNI AJURI"
+
+msgid "AUDIO DRIVER (REQUIRES RESTART)"
+msgstr "ÄÄNI AJURI (VAATII UUDELLEENKÄYNNISTYKSEN)"
+
+msgid "SYSTEM VOLUME"
+msgstr "JÄRJESTELMÄN ÄÄNENVOIMAKKUUS"
+
+msgid "NAVIGATION SOUNDS VOLUME"
+msgstr "NAVIGOINTI ÄÄNIEN VOIMAKKUUS"
+
+msgid "VIDEO PLAYER VOLUME"
+msgstr "VIDEO SOITTIMEN ÄÄNENVOIMAKKUUS"
+
+msgid "PLAY AUDIO FOR GAMELIST AND SYSTEM VIEW VIDEOS"
+msgstr "TOISTA ÄÄNI PELILUETTELON JA JÄRJESTELMÄNÄKYMÄN VIDEOILLE"
+
+msgid "PLAY AUDIO FOR MEDIA VIEWER VIDEOS"
+msgstr "TOISTA ÄÄNI MEDIATOISTIMEN VIDEOILLE"
+
+msgid "PLAY AUDIO FOR SCREENSAVER VIDEOS"
+msgstr "TOISTA ÄÄNI NÄYTÖNSÄÄSTÄJÄ VIDEOILLE"
+
+msgid "ENABLE NAVIGATION SOUNDS"
+msgstr "OTA NAVIGOINTI ÄÄNET KÄYTTÖÖN"
+
+msgid "CONTROLLER TYPE"
+msgstr "OHJAIMEN TYYPPI"
+
+msgid "TOUCH OVERLAY SIZE"
+msgstr "KOSKETUSPÄÄLLYSTEEN KOKO"
+
+msgid "MEDIUM"
+msgstr "KESKIKOKOINEN"
+
+msgid "LARGE"
+msgstr "SUURI"
+
+msgid "SMALL"
+msgstr "PIENI"
+
+msgid "EXTRA SMALL"
+msgstr "EKSTRA PIENI"
+
+msgid "TOUCH OVERLAY OPACITY"
+msgstr "KOSKETUSPÄÄLLYSTEEN LÄPINÄKYVYYS"
+
+msgid "LOW"
+msgstr "MATALA"
+
+msgid "VERY LOW"
+msgstr "ERITTÄIN MATALA"
+
+msgid "TOUCH OVERLAY FADE-OUT TIME"
+msgstr "KOSKETUSPÄÄLLYSTEEN HIMMENNYSAIKA"
+
+msgid "ENABLE TOUCH OVERLAY"
+msgstr "OTA KÄYTTÖÖN KOSKETUSPÄÄLLYSTE"
+
+msgid ""
+"DON'T DISABLE THE TOUCH OVERLAY UNLESS YOU ARE USING A CONTROLLER OR YOU "
+"WILL LOCK YOURSELF OUT OF THE APP. IF THIS HAPPENS YOU WILL NEED TO "
+"TEMPORARILY PLUG IN A CONTROLLER OR A KEYBOARD TO ENABLE THIS SETTING AGAIN, "
+"OR YOU COULD CLEAR THE ES-DE STORAGE IN THE ANDROID APP SETTINGS TO FORCE "
+"THE CONFIGURATOR TO RUN ON NEXT STARTUP"
+msgstr ""
+"ÄLÄ POISTA KOSKETUSPÄÄLLYSTETTÄ KÄYTÖSTÄ, ELLET KÄYTÄ OHJAINTA, TAI LUKITSET "
+"ITSESI ULOS SOVELLUKSESTA. JOS NÄIN KÄY, JOUDUT LIITTÄMÄÄN VÄLIAIKAISESTI "
+"OHJAIMEN TAI NÄPPÄIMISTÖN OTTAAKSESI TÄMÄN ASETUKSEN UUDELLEEN KÄYTTÖÖN. "
+"VOIT MYÖS TYHJENTÄÄ ES-DE:N TALLENNUSTILAN ANDROIDIN SOVELLUSASETUKSISTA, "
+"JOLLOIN MÄÄRITYSTYÖKALU KÄYNNISTYY UUDELLEEN SEURAAVALLA KÄYNNISTYKSELLÄ"
+
+msgid "ONLY ACCEPT INPUT FROM FIRST CONTROLLER"
+msgstr "HYVÄKSY VAIN SYÖTTÖÄ ENSIMMÄISESTÄ OHJAIMESTA"
+
+msgid "SWAP THE A/B AND X/Y BUTTONS"
+msgstr "VAIHDA A/B- JA X/Y-PAINIKKEIDEN PAIKAT"
+
+msgid "IGNORE KEYBOARD INPUT"
+msgstr "ÄLÄ HUOMIOI NÄPPÄIMISTÖN SYÖTETTÄ"
+
+msgid "INPUT DEVICE NOTIFICATIONS"
+msgstr "SYÖTELAITTEIDEN ILMOITUKSET"
+
+msgid "CONFIGURE KEYBOARD AND CONTROLLERS"
+msgstr "MÄÄRITÄ NÄPPÄIMISTÖ JA OHJAIMET"
+
+msgid ""
+"THE KEYBOARD AND CONTROLLERS ARE AUTOMATICALLY CONFIGURED, BUT USING THIS "
+"TOOL YOU CAN OVERRIDE THE DEFAULT BUTTON MAPPINGS (THIS WILL NOT AFFECT THE "
+"HELP PROMPTS)"
+msgstr ""
+"NÄPPÄIMISTÖ JA OHJAIMET MÄÄRITETÄÄN AUTOMAATTISESTI, MUTTA TÄMÄN TYÖKALUN "
+"AVULLA VOIT YLITTÄÄ OLETUSPAINIKEMÄÄRITYKSET (TÄMÄ EI VAIKUTA OHJETEKSTEIHIN)"
+
+msgid "PROCEED"
+msgstr "JATKA"
+
+msgid "LAUNCH ON OTHER SCREEN"
+msgstr "KÄYNNISTÄ TOISELLA NÄYTÖLLÄ"
+
+msgid "GAME MEDIA DIRECTORY"
+msgstr "PELIEN MEDIAHAKEMISTO"
+
+msgid "ENTER GAME MEDIA DIRECTORY"
+msgstr "SYÖTÄ PELIEN MEDIAHAKEMISTO"
+
+msgid "Default directory:"
+msgstr "Oletushakemisto:"
+
+msgid "SAVE"
+msgstr "TALLENNA"
+
+msgid "SAVE CHANGES?"
+msgstr "TALLENNA MUUTOKSET?"
+
+msgid "load default directory"
+msgstr "lataa oletushakemisto"
+
+msgid "MAX PLAY TIME TRACKING"
+msgstr "PELAAMISAJAN SEURANNAN ENIMMÄISRAJA"
+
+msgid "VRAM LIMIT"
+msgstr "VRAMIN RAJOITUS"
+
+msgid "ANTI-ALIASING (MSAA)"
+msgstr "REUNOJEN TASOITUS (MSAA)"
+
+msgid "2X"
+msgstr "2X"
+
+msgid "4X"
+msgstr "4X"
+
+msgid "ANTI-ALIASING (MSAA) (REQUIRES RESTART)"
+msgstr "REUNOJEN TASOITUS (MSAA) (VAATII UUDELLEENKÄYNNISTYKSEN)"
+
+msgid "DISPLAY/MONITOR INDEX"
+msgstr "NÄYTÖN/MONITORIN INDEKSI"
+
+msgid "DISPLAY/MONITOR INDEX (REQUIRES RESTART)"
+msgstr "NÄYTTÖ-/MONITORI-INDEKSI (VAATII UUDELLEENKÄYNNISTYKSEN)"
+
+msgid "ROTATE SCREEN"
+msgstr "KÄÄNNÄ NÄYTTÖÄ"
+
+msgid "90 DEGREES"
+msgstr "90 ASTETTA"
+
+msgid "180 DEGREES"
+msgstr "180 ASTETTA"
+
+msgid "270 DEGREES"
+msgstr "270 ASTETTA"
+
+msgid "ROTATE SCREEN (REQUIRES RESTART)"
+msgstr "KÄÄNNÄ NÄYTTÖÄ (VAATII UUDELLEENKÄYNNISTYKSEN)"
+
+msgid "KEYBOARD QUIT SHORTCUT"
+msgstr "NÄPPÄIMISTÖN POISTUMIS PIKANÄPPÄIN"
+
+msgctxt "short"
+msgid "WHEN TO SAVE GAME METADATA"
+msgstr "MILLOIN PELIN METATIETOJA KANNATTAA TALLENTAA"
+
+msgid "ON EXIT"
+msgstr "POISTUESSA"
+
+msgid "WHEN TO SAVE GAME METADATA"
+msgstr "MILLOIN PELIN METATIETOJA KANNATTAA TALLENTAA"
+
+msgid "APPLICATION UPDATES"
+msgstr "SOVELLUSPÄIVITYKSET"
+
+msgid "DAILY"
+msgstr "PÄIVITTÄINEN"
+
+msgid "WEEKLY"
+msgstr "VIIKOTTAINEN"
+
+msgid "MONTHLY"
+msgstr "KUUKAUSITTAINEN"
+
+msgid "CHECK FOR APPLICATION UPDATES"
+msgstr "TARKISTA SOVELLUSPÄIVITYKSET"
+
+msgid "INCLUDE PRERELEASES IN UPDATE CHECKS"
+msgstr "SISÄLLYTÄ ESIJULKAISUT PÄIVITYSTARKISTUKSIIN"
+
+msgid "HIDE TASKBAR (REQUIRES RESTART)"
+msgstr "PIILOTA TEHTÄVÄPALKKI (VAATII UUDELLEENKÄYNNISTYKSEN)"
+
+msgid "RUN IN BACKGROUND (WHILE GAME IS LAUNCHED)"
+msgstr "SUORITA TAUSTALLA (PELIN KÄYNNISTYKSEN AIKANA)"
+
+msgid "VIDEO HARDWARE DECODING (EXPERIMENTAL)"
+msgstr "VIDEON LAITTEISTO DEKOODAUKSIA (KOKEELLINEN)"
+
+msgid "UPSCALE VIDEO FRAME RATE TO 60 FPS"
+msgstr "NOSTA VIDEOKUVAUSNOPEUTTA JOPA 60 FPS:ÄÄN"
+
+msgid "QUERY INSTALLED RETROARCH CORES (EXPERIMENTAL)"
+msgstr "TIEDUSTELE ASENNETTUJA RETROARCH YTIMIÄ (KOKEELLINEN)"
+
+msgid "USE RETROARCH IN SAF MODE (NOT RECOMMENDED)"
+msgstr "KÄYTÄ RETROARCHIA SAF MOODISSA (EI SUOSITELTU)"
+
+msgid "ENABLE ALTERNATIVE EMULATORS PER GAME"
+msgstr "OTA VAIHTOEHTOISET EMULAATTORIT KÄYTTÖÖN PELIÄ KOHDEN"
+
+msgid "SHOW HIDDEN FILES AND FOLDERS"
+msgstr "NÄYTÄ PIILOTETUT TIEDOSTOT JA KANSIOT"
+
+msgid "SHOW HIDDEN GAMES"
+msgstr "NÄYTÄ PIILOTETUT PELIT"
+
+msgid "ENABLE CUSTOM EVENT SCRIPTS"
+msgstr "OTA KÄYTTÖÖN MUKAUTETUT TAPAHTUMASKRIPIT"
+
+msgid "BROWSING CUSTOM EVENTS"
+msgstr "MUKAUTETTUJEN TAPAHTUMIEN SELAILU"
+
+msgid "RUN BROWSING EVENTS AS NON-BLOCKING"
+msgstr "SUORITA SELAUS TAPAHTUMAT EI ESTETTYINÄ"
+
+msgid "ONLY SHOW GAMES FROM GAMELIST.XML FILES"
+msgstr "NÄYTÄ PELEJÄ VAIN GAMELIST.XML-TIEDOSTOISTA"
+
+msgid "STRIP EXTRA MAME NAME INFO (REQUIRES RESTART)"
+msgstr "POISTA MAME-NIMIEN LISÄTIEDOT (VAATII UUDELLEENKÄYNNISTYKSEN)"
+
+msgid "DISABLE DESKTOP COMPOSITION (REQUIRES RESTART)"
+msgstr "POISTA TYÖPÖYDÄN KOKOONPANO (VAATII UUDELLEENKÄYNNISTYKSEN)"
+
+msgid "BACK BUTTON/BACK SWIPE EXITS APP"
+msgstr "TAKAISIN-PAINIKE/TAKAISIN-PYYHKÄISY POISTUU SOVELLUKSESTA"
+
+msgid "DEBUG MODE"
+msgstr "VIANETSINTÄTILA"
+
+msgid "DISPLAY GPU STATISTICS OVERLAY"
+msgstr "NÄYTÄ NÄYTÖNOHJAIMEN TILASTOPÄÄLLYSNÄKYMÄ"
+
+msgid "ENABLE MENU IN KID MODE"
+msgstr "OTA VALIKKO KÄYTTÖÖN LAPSITILASSA"
+
+msgid "SHOW QUIT MENU (REBOOT AND POWER OFF ENTRIES)"
+msgstr ""
+"NÄYTÄ POISTUMISVALIKKO (UUDELLEENKÄYNNISTYS- JA VIRRANKATKAISUVALINNAT)"
+
+msgid "GAME IMPORTER"
+msgstr "PELIEN TUONTI"
+
+msgid "ORPHANED DATA CLEANUP"
+msgstr "HYLÄTTYJEN TIETOJEN SIIVOUS"
+
+msgid "CREATE/UPDATE SYSTEM DIRECTORIES"
+msgstr "LUO/PÄIVITÄ JÄRJESTELMÄHAKEMISTOT"
+
+msgid ""
+"THIS WILL CREATE ALL GAME SYSTEM DIRECTORIES INSIDE YOUR ROM FOLDER AND IT "
+"WILL ALSO UPDATE ALL SYSTEMINFO.TXT FILES. THIS IS A SAFE OPERATION THAT "
+"WILL NOT DELETE OR MODIFY YOUR GAME FILES. TO DECREASE APPLICATION STARTUP "
+"TIMES IT'S RECOMMENDED TO DELETE THE SYSTEM DIRECTORIES YOU DON'T NEED AFTER "
+"RUNNING THIS UTILITY"
+msgstr ""
+"TÄMÄ LUO KAIKKI PELIJÄRJESTELMIEN HAKEMISTOT ROM-KANSIOSI SISÄÄN JA "
+"PÄIVITTÄÄ MYÖS KAIKKI SYSTEMINFO.TXT-TIEDOSTOT. TOIMINTO ON TURVALLINEN, "
+"EIKÄ SE POISTA TAI MUOKKAA PELITIEDOSTOJASI. SOVELLUKSEN KÄYNNISTYSAJAN "
+"LYHENTÄMISEKSI ON SUOSITELTAVAA POISTAA TARPEETTOMAT JÄRJESTELMÄHAKEMISTOT "
+"TÄMÄN TYÖKALUN KÄYTÖN JÄLKEEN"
+
+msgid "THE SYSTEM DIRECTORIES WERE SUCCESSFULLY CREATED"
+msgstr "JÄRJESTELMÄHAKEMISTOT LUOTIIN ONNISTUNEESTI"
+
+msgid ""
+"ERROR CREATING SYSTEM DIRECTORIES, PERMISSION PROBLEMS OR DISK FULL? SEE THE "
+"LOG FILE FOR MORE DETAILS"
+msgstr ""
+"VIRHE JÄRJESTELMÄHAKEMISTOJEN LUONNISSA. OIKEUSONGELMIA VAI LEVY TÄYNNÄ? "
+"KATSO LISÄTIETOJA LOKITIEDOSTOSTA"
+
+msgid "RESCAN ROM DIRECTORY"
+msgstr "SKANNAA ROM-HAKEMISTO UUDELLEEN"
+
+msgid ""
+"THIS WILL RESCAN YOUR ROM DIRECTORY FOR CHANGES SUCH AS ADDED OR REMOVED "
+"GAMES AND SYSTEMS"
+msgstr ""
+"TÄMÄ SKANNAA ROM-HAKEMISTOSI UUDELLEEN MUUTOSTEN VARALTA, KUTEN LISÄTTYJEN "
+"TAI POISTETTUJEN PELIEN JA JÄRJESTELMIEN"
+
+msgid "REALLY QUIT?"
+msgstr "HALUATKO VARMASTI LOPETTAA?"
+
+msgid "REALLY REBOOT?"
+msgstr "HALUATKO VARMASTI UUDELLEENKÄYNNISTÄÄ?"
+
+msgid "REBOOT SYSTEM"
+msgstr "KÄYNNISTÄ JÄRJESTELMÄ UUDELLEEN"
+
+msgid "REALLY POWER OFF?"
+msgstr "HALUATKO VARMASTI SAMMUTTAA?"
+
+msgid "POWER OFF SYSTEM"
+msgstr "SAMMUTA JÄRJESTELMÄ"
+
+msgid "REALLY SUSPEND?"
+msgstr "SIIRRETÄÄNKÖ VARMASTI VIRRANSÄÄSTÖTILAAN?"
+
+msgid "SUSPEND SYSTEM"
+msgstr "SIIRRY VIRRANSÄÄSTÖTILAAN"
+
+msgctxt "short"
+msgid "SYSTEM STATUS SETTINGS"
+msgstr "JÄRJESTELMÄN TILA ASETUKSET"
+
+msgctxt "short"
+msgid "MEDIA VIEWER SETTINGS"
+msgstr "MEDIATOISTIMEN ASETUKSET"
+
+msgctxt "short"
+msgid "SCREENSAVER SETTINGS"
+msgstr "NÄYTÖNSÄÄSTÄJÄN ASETUKSET"
+
+msgid "ENABLE LAUNCH ON OTHER SCREEN"
+msgstr "OTA KÄYTTÖÖN KÄYNNISTYS TOISELLA NÄYTÖLLÄ"
+
+msgid "choose"
+msgstr "valitse"
+
+msgid "close menu"
+msgstr "sulje valikko"
+
+msgid "System default (Other)"
+msgstr "Järjestelmän oletus (Muu)"
+
+msgid "System default (Primary)"
+msgstr "Järjestelmän oletus (Ensisijainen)"
+
+msgid "Always on other"
+msgstr "Aina muu"
+
+msgid "Always on primary"
+msgstr "Aina ensisijaisella"
+
+msgid "EDIT METADATA"
+msgstr "MUOKKAA METATIETOJA"
+
+msgid "CLEAR ENTRY"
+msgstr "TYHJENNÄ KOHDE"
+
+msgid "SELECT EMULATOR"
+msgstr "VALITSE EMULAATTORI"
+
+msgid "SYSTEM-WIDE"
+msgstr "KOKO JÄRJESTELMÄÄ KOSKEVA"
+
+msgid "unknown"
+msgstr "tuntematon"
+
+msgid "SCRAPE"
+msgstr "HAE METATIETOJA"
+
+msgid "scrape"
+msgstr "hae metatietoja"
+
+msgid "save metadata"
+msgstr "tallenna metatiedot"
+
+msgid "cancel changes"
+msgstr "peruuta muutokset"
+
+msgid ""
+"THIS WILL DELETE ANY MEDIA FILES AND THE GAMELIST.XML ENTRY FOR THIS FOLDER, "
+"BUT NEITHER THE DIRECTORY ITSELF OR ANY CONTENT INSIDE IT WILL BE REMOVED\n"
+"ARE YOU SURE?"
+msgstr ""
+"TÄMÄ POISTAA KAIKKI MEDIATIEDOSTOT JA TÄMÄN KANSION GAMELIST.XML-MERKINNÄN, "
+"MUTTA ITSE HAKEMISTOA TAI SEN SISÄLTÖÄ EI POISTETA\n"
+"OLETKO VARMA?"
+
+msgid "CLEAR"
+msgstr "TYHJENNÄ"
+
+msgid "clear folder"
+msgstr "tyhjennä kansio"
+
+msgid ""
+"THIS WILL DELETE ANY MEDIA FILES AND THE GAMELIST.XML ENTRY FOR THIS GAME, "
+"BUT THE GAME FILE ITSELF WILL NOT BE REMOVED\n"
+"ARE YOU SURE?"
+msgstr ""
+"TÄMÄ POISTAA KAIKKI MEDIATIEDOSTOT JA TÄMÄN PELIN GAMELIST.XML-MERKINNÄN, "
+"MUTTA ITSE PELITIEDOSTOA EI POISTETA\n"
+"OLETKO VARMA?"
+
+msgid "clear file"
+msgstr "tyhjennä tiedosto"
+
+msgid ""
+"THIS WILL DELETE THE GAME FILE, ANY MEDIA FILES AND THE GAMELIST.XML ENTRY\n"
+"ARE YOU SURE?"
+msgstr ""
+"TÄMÄ POISTAA PELITIEDOSTON, KAIKKI MEDIATIEDOSTOT JA GAMELIST.XML-MERKINNÄN\n"
+"OLETKO VARMA?"
+
+msgid "DELETE"
+msgstr "POISTA"
+
+msgid "delete game"
+msgstr "poista peli"
+
+msgid "MIXIMAGE OFFLINE GENERATOR"
+msgstr "MIXIMAGE-KUVANLUONTI OFFLINE-TILASSA"
+
+msgid "NOT STARTED"
+msgstr "EI ALOITETTU"
+
+#, c-format
+msgid "%i OF %i GAME PROCESSED"
+msgid_plural "%i OF %i GAMES PROCESSED"
+msgstr[0] "%i / %i PELIÄ KÄSITELTY"
+msgstr[1] "%i / %i PELIÄ KÄSITELTY"
+
+msgid "Generated:"
+msgstr "Luotu:"
+
+msgid "Overwritten:"
+msgstr "Ylikirjoitettu:"
+
+msgid "Skipped:"
+msgstr "Ohitettu:"
+
+msgid "Skipped (existing):"
+msgstr "Ohitettu (olemassa):"
+
+msgid "Failed:"
+msgstr "Epäonnistui:"
+
+msgid "Processing:"
+msgstr "Käsitellään:"
+
+msgid "Last error message:"
+msgstr "Viimeisin virheilmoitus:"
+
+msgid "start processing"
+msgstr "aloita käsittely"
+
+msgid "PAUSE"
+msgstr "TAUKO"
+
+msgid "pause processing"
+msgstr "tauota käsittely"
+
+msgid "close (abort processing)"
+msgstr "sulje (keskeytä käsittely)"
+
+msgid "RUNNING..."
+msgstr "KÄYNNISSÄ..."
+
+msgid "PAUSED"
+msgstr "TAUOLLA"
+
+msgid "RUNNING"
+msgstr "KÄYNNISSÄ"
+
+msgid "DONE"
+msgstr "VALMIS"
+
+msgid "done (close)"
+msgstr "valmis (sulje)"
+
+msgid ""
+"THIS WILL REMOVE ALL MEDIA FILES WHERE NO MATCHING GAME FILES CAN BE FOUND. "
+"THESE FILES WILL BE MOVED TO A CLEANUP FOLDER INSIDE YOUR GAME MEDIA "
+"DIRECTORY. YOU CAN MANUALLY DELETE THIS FOLDER WHEN YOU ARE SURE IT'S NO "
+"LONGER NEEDED."
+msgstr ""
+"TÄMÄ POISTAA KAIKKI MEDIATIEDOSTOT, JOILLE EI LÖYDY VASTAAVIA "
+"PELITIEDOSTOJA. NÄMÄ TIEDOSTOT SIIRRETÄÄN SIIVOUSKANSIOON PELIEN "
+"MEDIAHAKEMISTOSSASI. VOIT POISTAA TÄMÄN KANSION MANUAALISESTI, KUN OLET "
+"VARMA, ETTEI SITÄ TARVITA ENÄÄ."
+
+msgid ""
+"THIS WILL REMOVE ALL ENTRIES FROM YOUR GAMELIST XML FILES WHERE NO MATCHING "
+"GAME FILES CAN BE FOUND. BACKUPS OF THE ORIGINAL FILES WILL BE SAVED TO A "
+"CLEANUP FOLDER INSIDE YOUR GAMELISTS DIRECTORY. YOU CAN MANUALLY DELETE THIS "
+"FOLDER WHEN YOU ARE SURE IT'S NO LONGER NEEDED."
+msgstr ""
+"TÄMÄ POISTAA KAIKKI MERKINNÄT PELILUETTELOIDESI XML-TIEDOSTOISTA, JOILLE EI "
+"LÖYDY VASTAAVIA PELITIEDOSTOJA. ALKUPERÄISTEN TIEDOSTOJEN VARMUUSKOPIOT "
+"TALLENNETAAN SIIVOUSKANSIOON PELILUETTELOIDEN HAKEMISTOSSASI. VOIT POISTAA "
+"TÄMÄN KANSION MANUAALISESTI, KUN OLET VARMA, ETTEI SITÄ TARVITA ENÄÄ."
+
+msgid ""
+"THIS WILL REMOVE ALL ENTRIES FROM YOUR CUSTOM COLLECTIONS CONFIGURATION "
+"FILES WHERE NO MATCHING GAME FILES CAN BE FOUND. BACKUPS OF THE ORIGINAL "
+"FILES WILL BE SAVED TO A CLEANUP FOLDER INSIDE YOUR COLLECTIONS DIRECTORY. "
+"ONLY CURRENTLY ENABLED COLLECTIONS WILL BE PROCESSED."
+msgstr ""
+"TÄMÄ POISTAA KAIKKI MERKINNÄT MUKAUTETTUJEN KOKOELMIEN ASETUSTIEDOSTOISTA, "
+"JOILLE EI LÖYDY VASTAAVIA PELITIEDOSTOJA, VAIN TÄLLÄ HETKELLÄ VALITUT "
+"KOKOELMAT PROSESSOIDAAN."
+
+msgid "DESCRIPTION:"
+msgstr "KUVAUS:"
+
+msgid "TOTAL ENTRIES REMOVED:"
+msgstr "POISTETTUJEN MERKINTÖJEN MÄÄRÄ YHTEENSÄ:"
+
+msgid "LAST PROCESSED SYSTEM:"
+msgstr "VIIMEISIN KÄSITELTY JÄRJESTELMÄ:"
+
+msgid "LAST ERROR MESSAGE:"
+msgstr "VIIMEISIN VIRHEILMOITUS:"
+
+msgid "MEDIA"
+msgstr "MEDIA"
+
+msgid "RUNNING MEDIA CLEANUP"
+msgstr "SUORITETAAN MEDIATIEDOSTOJEN SIIVOUS"
+
+msgid "STOP"
+msgstr "LOPETA"
+
+msgid "stop processing"
+msgstr "lopeta käsittely"
+
+msgid "GAMELISTS"
+msgstr "PELILISTAT"
+
+msgid "RUNNING GAMELISTS CLEANUP"
+msgstr "KÄYNNISSÄ OLEVIEN PELISTOJEN SIIVOUS"
+
+msgid "COLLECTIONS"
+msgstr "KOKOELMAT"
+
+msgid "COLLECTIONS CLEANUP FAILED"
+msgstr "KOKOELMIEN SIIVOAMISEN EPÄONNISTUMINEN"
+
+msgid "There are no enabled custom collections"
+msgstr "Ei käytössä olevia mukautettuja kokoelmia"
+
+msgid "RUNNING COLLECTIONS CLEANUP"
+msgstr "KÄYNNISSÄ OLEVIEN KOKOELMIEN SIIVOUS"
+
+msgid "PROCESSING"
+msgstr "KÄSITELLÄÄN"
+
+#, c-format
+msgid "A flatten.txt file was found, skipping \"%s\""
+msgstr "flatten.txt-tiedosto löytyi, ohitetaan \"%s\""
+
+msgid "Couldn't create target directory, permission problems?"
+msgstr ""
+"Kohdehakemiston luominen epäonnistui. Onko kyseessä käyttöoikeusongelma?"
+
+msgid "Couldn't move media file, permission problems?"
+msgstr ""
+"Mediatiedoston siirtäminen epäonnistui, onko kyseessä käyttöoikeusongelma?"
+
+#, c-format
+msgid "Couldn't parse gamelist.xml file for \"%s\""
+msgstr "Gamelist.xml-tiedostoa ei voitu jäsentää kohteelle \"%s\""
+
+#, c-format
+msgid "Couldn't find a gamelist tag in file for \"%s\""
+msgstr "Pelilistatunnistetta tiedostosta ei löytynyt kohteelle \"%s\"."
+
+msgid "Couldn't delete temporary gamelist file, permission problems?"
+msgstr ""
+"Väliaikaisen pelilistatiedoston poistaminen ei onnistunut, "
+"käyttöoikeusongelmia?"
+
+msgid "Couldn't write to temporary gamelist file, permission problems?"
+msgstr ""
+"Eikö väliaikaiseen pelilistatiedostoon voitu kirjoittaa, "
+"käyttöoikeusongelmia?"
+
+msgid "Couldn't create backup directory, permission problems?"
+msgstr "Varmuuskopiohakemiston luominen epäonnistui, käyttöoikeusongelmia?"
+
+msgid "Couldn't move old gamelist file, permission problems?"
+msgstr "Vanhaa pelilistatiedostoa ei voitu siirtää, käyttöoikeusongelmia?"
+
+msgid "Couldn't move temporary gamelist file, permission problems?"
+msgstr ""
+"Väliaikaisen pelilistatiedoston siirtäminen epäonnistui, "
+"käyttöoikeusongelmia?"
+
+msgid "Couldn't find custom collection configuration file"
+msgstr "Mukautetun kokoelman määritystiedostoa ei löytynyt"
+
+msgid "Couldn't open custom collection configuration file"
+msgstr "Mukautetun kokoelman määritystiedostoa ei voitu avata"
+
+msgid "Couldn't delete temporary collection file, permission problems?"
+msgstr "Väliaikaista kokoelmatiedostoa ei voitu poistaa, käyttöoikeusongelmia?"
+
+msgid "Couldn't write to temporary collection configuration file"
+msgstr "Väliaikaiseen kokoelman asetustiedostoon ei voitu kirjoittaa"
+
+msgid "Couldn't move old collection file, permission problems?"
+msgstr "Vanhaa kokoelmatiedostoa ei voitu siirtää, käyttöoikeusongelmia?"
+
+msgid "Couldn't move temporary collection file, permission problems?"
+msgstr "Väliaikaista kokoelmatiedostoa ei voitu siirtää, käyttöoikeusongelmia?"
+
+msgid "ABORTED MEDIA CLEANUP"
+msgstr "MEDIATIEDOSTOJEN SIIVOUS KESKEYTETTY"
+
+msgid "COMPLETED MEDIA CLEANUP"
+msgstr "MEDIATIEDOSTOJEN SIIVOUS VALMIS"
+
+msgid "ABORTED GAMELIST CLEANUP"
+msgstr "PELIEN LISTAN SIIVOUS KESKEYTETTY"
+
+msgid "COMPLETED GAMELIST CLEANUP"
+msgstr "PELILISTAN SIIVOUS VALMIS"
+
+msgid "ABORTED COLLECTIONS CLEANUP"
+msgstr "KESKEYTETTYJEN KOKOELMIEN SIIVOAMISEN"
+
+msgid "COMPLETED COLLECTIONS CLEANUP"
+msgstr "VALMISTUNEIDEN KOKOELMIEN SIIVOUS"
+
+msgid "MEDIA CLEANUP FAILED"
+msgstr "MEDIAN SIIVOAMINEN EPÄONNISTUI"
+
+msgid "GAMELISTS CLEANUP FAILED"
+msgstr "PELISTOJEN TYHJENNYS EPÄONNISTUI"
+
+msgid "THE APPLICATION WILL RELOAD WHEN CLOSING THIS UTILITY."
+msgstr "SOVELLUS LATATUU UUDELLEEN, KUN TÄMÄ APUOHJELMA SULJETAAN."
+
+msgid "SCRAPE FROM"
+msgstr "HAE METATIEDOT"
+
+msgid "SCRAPE THESE GAMES"
+msgstr "HAE METATIEDOT NÄIHIN PELEIHIN"
+
+msgid "ALL GAMES"
+msgstr "KAIKKI PELIT"
+
+msgid "FAVORITE GAMES"
+msgstr "SUOSIKKI PELIT"
+
+msgid "NO METADATA"
+msgstr "EI METATIETOJA"
+
+msgid "NO GAME IMAGE"
+msgstr "EI PELIKUVAA"
+
+msgid "NO GAME VIDEO"
+msgstr "EI PELIVIDEOTA"
+
+msgid "FOLDERS ONLY"
+msgstr "VAIN KANSIOT"
+
+msgid "SCRAPE THESE SYSTEMS"
+msgstr "HAE METATIEDOT NÄISTÄ JÄRJESTELMISTÄ"
+
+msgid "ACCOUNT SETTINGS"
+msgstr "KÄYTTÄJÄ ASETUKSET"
+
+msgid "CONTENT SETTINGS"
+msgstr "SISÄLTÖASETUKSET"
+
+msgid "MIXIMAGE SETTINGS"
+msgstr "SEKOITETUTKUVA ASETUKSET"
+
+msgid "start scraper"
+msgstr "käynnistä metatietojen hakija"
+
+msgid "SCREENSCRAPER USERNAME"
+msgstr "SCREENSCRAPER KÄYTTÄJÄNIMI"
+
+msgid "SCREENSCRAPER PASSWORD"
+msgstr "SCREENSCRAPER SALASANA"
+
+msgid "USE THIS ACCOUNT FOR SCREENSCRAPER"
+msgstr "KÄYTÄ TÄTÄ KÄYTTÄJÄÄ SCREENSCRAPERIIN"
+
+msgid "GAME NAMES"
+msgstr "PELIEN NIMET"
+
+msgid "RATINGS"
+msgstr "ARVOSTELUT"
+
+msgid "OTHER METADATA"
+msgstr "MUUT METATIEDOT"
+
+msgid "VIDEOS"
+msgstr "VIDEOT"
+
+msgid "SCREENSHOT IMAGES"
+msgstr "NÄYTTÖKUVA KUVAT"
+
+msgid "TITLE SCREEN IMAGES"
+msgstr "ALOITUS RUUDUN KUVAT"
+
+msgid "BOX COVER IMAGES"
+msgstr "LAATIKON KANSIKUVAT"
+
+msgid "BOX BACK COVER IMAGES"
+msgstr "LAATIKON TAKAKANSI KUVAT"
+
+msgid "MARQUEE (WHEEL) IMAGES"
+msgstr "VALINTATYÖKALU (PYÖRÄ) KUVAT"
+
+msgid "3D BOX IMAGES"
+msgstr "3D-LAATIKKOKUVAT"
+
+msgid "PHYSICAL MEDIA IMAGES"
+msgstr "FYYSISEN MEDIAN KUVAT"
+
+msgid "FAN ART IMAGES"
+msgstr "FANITAIDEKUVIA"
+
+msgid "GAME MANUALS"
+msgstr "PELIOHJEET"
+
+msgid "MIXIMAGE RESOLUTION"
+msgstr "SEKOITETUN KUVARESOLUUTIO"
+
+msgid "MIXIMAGE FILE FORMAT"
+msgstr "SEKOITUSKUVATIEDOSTOMUODOT"
+
+msgctxt "short"
+msgid "HORIZONTAL SCREENSHOT FIT"
+msgstr "VAAKASUORAN NÄYTTÖKUVA SOVITUS"
+
+msgid "CONTAIN"
+msgstr "SISÄLTÄÄ"
+
+msgid "CROP"
+msgstr "RAJAA"
+
+msgid "STRETCH"
+msgstr "VENYTÄ"
+
+msgid "HORIZONTAL SCREENSHOT FIT"
+msgstr "VAAKASUUNTAISEN KUVAKAAPPAUKSEN SOVITUS"
+
+msgctxt "short"
+msgid "VERTICAL SCREENSHOT FIT"
+msgstr "PYSTYSUUNTAISEN KUVAKAAPPAUKSEN SOVITUS"
+
+msgid "VERTICAL SCREENSHOT FIT"
+msgstr "PYSTYSUUNTAISEN KUVAKAAPPAUKSEN SOVITUS"
+
+msgctxt "short"
+msgid "SCREENSHOT ASPECT RATIO THRESHOLD"
+msgstr "KUVAKAAPPAUKSEN KUVASUHTEEN RAJA-ARVO"
+
+msgid "HIGH"
+msgstr "KORKEA"
+
+msgid "SCREENSHOT ASPECT RATIO THRESHOLD"
+msgstr "KUVAKAAPPAUKSEN KUVASUHTEEN RAJA-ARVO"
+
+msgid "BLANK AREAS FILL COLOR"
+msgstr "TÄYTÄ TYHJÄT ALUEET VÄRILLÄ"
+
+msgid "BLACK"
+msgstr "MUSTA"
+
+msgid "FRAME"
+msgstr "KEHYS"
+
+msgctxt "short"
+msgid "SCREENSHOT SCALING METHOD"
+msgstr "NÄYTTÖKUVAN SKAALAATUSMENETELMÄ"
+
+msgid "SHARP"
+msgstr "TERÄVÄ"
+
+msgid "SMOOTH"
+msgstr "SILEÄ"
+
+msgid "SCREENSHOT SCALING METHOD"
+msgstr "NÄYTTÖKUVAN SKAALAATUSMENETELMÄ"
+
+msgid "BOX SIZE"
+msgstr "LAATIKON KOKO"
+
+msgid "PHYSICAL MEDIA SIZE"
+msgstr "FYYSINEN MEDIAN KOKO"
+
+msgid "GENERATE MIXIMAGES WHEN SCRAPING"
+msgstr "LUO SEKOITETTUJA METATIETOJEN HAKU KUVIA"
+
+msgid "OVERWRITE MIXIMAGES (SCRAPER/OFFLINE GENERATOR)"
+msgstr "KORVAA MIXIMAGES-KUVIA (HAKU/OFFLINE-GENERAATTORI)"
+
+msgid "REMOVE LETTERBOXES FROM SCREENSHOTS"
+msgstr "POISTA KIRJELAATIKOT NÄYTTÖKUVISTA"
+
+msgid "REMOVE PILLARBOXES FROM SCREENSHOTS"
+msgstr "POISTA PILLARBOXIT NÄYTTÖKUVISTA"
+
+msgid "ROTATE HORIZONTALLY ORIENTED BOXES"
+msgstr "KÄÄNNÄ VAAKASUORASSA SUUNNASSA OLEVIA LAATIKOITA"
+
+msgid "INCLUDE MARQUEE IMAGE"
+msgstr "SISÄLLYTÄ VALINTAKUVA"
+
+msgid "INCLUDE BOX IMAGE"
+msgstr "SISÄLLYTÄ LAATIKON KUVA"
+
+msgid "USE COVER IMAGE IF 3D BOX IS MISSING"
+msgstr "KÄYTÄ KANSIKUVAA, JOS 3D-LAATIKKO PUUTTUU"
+
+msgid "INCLUDE PHYSICAL MEDIA IMAGE"
+msgstr "SISÄLLYTÄ FYYSISEN MEDIAN KUVA"
+
+msgid "OFFLINE GENERATOR"
+msgstr "OFFLINE-GENERAATTORI"
+
+msgid ""
+"THE OFFLINE GENERATOR USES THE SAME SYSTEM SELECTIONS AS THE SCRAPER, SO "
+"PLEASE SELECT AT LEAST ONE SYSTEM TO GENERATE IMAGES FOR"
+msgstr ""
+"OFFLINE-GENERAATTORI KÄYTTÄÄ SAMOJA JÄRJESTELMÄVALINTOJA KUIN METATIETOJEN "
+"HAKIJA VALITSE VÄHINTÄÄN YKSI JÄRJESTELMÄ KUVIEN LUOMISTA VARTEN"
+
+msgid "REGION"
+msgstr "ALUE"
+
+msgid "EUROPE"
+msgstr "EUROOPPA"
+
+msgid "JAPAN"
+msgstr "JAPANI"
+
+msgid "USA"
+msgstr "YHDYSVALLAT"
+
+msgid "NORTH AMERICA"
+msgstr "POHJOIS-AMERIKKA"
+
+msgid "ASIA"
+msgstr "AASIA"
+
+msgid "WORLD"
+msgstr "MAAILMA"
+
+msgid "AUSTRALIA"
+msgstr "AUSTRAALIA"
+
+msgid "BRAZIL"
+msgstr "BRASILIA"
+
+msgid "CANADA"
+msgstr "KANADA"
+
+msgid "CHINA"
+msgstr "KIINA"
+
+msgid "GERMANY"
+msgstr "SAKSA"
+
+msgid "FRANCE"
+msgstr "RANSKA"
+
+msgid "ITALY"
+msgstr "ITALIA"
+
+msgid "KOREA"
+msgstr "KOREA"
+
+msgid "NETHERLANDS"
+msgstr "ALANKOMAAT"
+
+msgid "RUSSIA"
+msgstr "VENÄJÄ"
+
+msgid "SWEDEN"
+msgstr "RUOTSI"
+
+msgid "SPAIN"
+msgstr "ESPANJA"
+
+msgid "TAIWAN"
+msgstr "TAIWAN"
+
+msgid "UNITED KINGDOM"
+msgstr "YHDISTYNYT KUNINGASKUNTA"
+
+msgid "PREFERRED LANGUAGE"
+msgstr "SUOSITELTU KIELI"
+
+msgid "AUTOMATIC RETRIES ON ERROR"
+msgstr "AUTOMAATTINEN UUDELLEENYRITYS VIRHEEN TAPAHTUESSA"
+
+msgid "RETRY ATTEMPT TIMER"
+msgstr "UUDELLEENYRITYS AJASTIN"
+
+msgid "HASH SEARCHES MAX FILE SIZE"
+msgstr "HASH-HAKUJEN TIEDOSTOKOKO"
+
+msgid "OVERWRITE FILES AND DATA"
+msgstr "KORVAA TIEDOSTOJA JA TIETOJA"
+
+msgid "SEARCH USING FILE HASHES (NON-INTERACTIVE MODE)"
+msgstr "HAKU TIEDOSTOHASHEIDEN KÄYTTÖÖN (EI-INTERAKTIIVINEN TILA)"
+
+msgid "SEARCH USING METADATA NAMES"
+msgstr "HAKU METATIETOJEN NIMIEN AVULLA"
+
+msgid "SCRAPE ACTUAL FOLDERS"
+msgstr "HAE METATIETOIJEN TODELLISET KANSIOT"
+
+msgid "INTERACTIVE MODE"
+msgstr "INTERAKTIIVINEN TILA"
+
+msgid "AUTO-ACCEPT SINGLE GAME MATCHES"
+msgstr "HYVÄKSY YKSITTÄISET HAKUTULOKSET AUTOMAATTISESTI"
+
+msgid "RESPECT PER-FILE SCRAPER EXCLUSIONS"
+msgstr "KUNNIOITA TIEDOSTOKOHTAISET HAKU-POISSULKEMUKSET"
+
+msgid "EXCLUDE FOLDERS RECURSIVELY"
+msgstr "POISTA TIEDOSTOJEN TOISTAJAT"
+
+msgid "CONVERT UNDERSCORES TO SPACES WHEN SEARCHING"
+msgstr "MUUNNAA ALAVIIVAT VÄLILYÖNNIKSI HAKIESSA"
+
+msgid "REMOVE DOTS FROM SEARCHES WHEN AUTO-SCRAPING"
+msgstr "POISTA PISTEET HAUISTA AUTOMAATTISEN METATIETOJEN HAUN YHTEYDESSÄ"
+
+msgid "ENABLE FALLBACK TO ADDITIONAL REGIONS"
+msgstr "OTA KÄYTTÖÖN VAPAAEHTOISILLE ALUEILLE"
+
+msgid ""
+"THE SELECTED SYSTEM DOES NOT HAVE A PLATFORM SET, RESULTS MAY BE INACCURATE"
+msgstr ""
+"VALITULLE JÄRJESTELMÄLLE EI OLE ASETETTU ALUSTAA, TULOKSET VOIVAT OLLA "
+"EPÄTARKKOJA"
+
+msgid ""
+"AT LEAST ONE OF YOUR SELECTED SYSTEMS DOES NOT HAVE A PLATFORM SET, RESULTS "
+"MAY BE INACCURATE"
+msgstr ""
+"AINAKIN YHDESSÄ VALITSEMISTASI JÄRJESTELMISTÄ EI OLE ALUSTAA ASETETTU, "
+"TULOKSET VOIVAT OLLA EPÄTARKKOJA"
+
+msgid "PLEASE SELECT AT LEAST ONE SYSTEM TO SCRAPE"
+msgstr "VALITSE VÄHINTÄÄN YKSI JÄRJESTELMÄ HAETTAVAKSI"
+
+msgid "PLEASE SELECT AT LEAST ONE CONTENT TYPE TO SCRAPE"
+msgstr "VALITSE VÄHINTÄÄN YKSI HAETTAVA SISÄLTÖTYYPPI"
+
+msgid "ALL GAMES WERE FILTERED, NOTHING TO SCRAPE"
+msgstr "KAIKKI PELIT SUODATETTIIN, EI MITÄÄN HAETTAVAA"
+
+msgid "SCRAPING IN PROGRESS"
+msgstr "METATIETOJEN HAKU KÄYNNISSÄ"
+
+msgid "REFINE SEARCH"
+msgstr "TARKENNA HAKUA"
+
+msgid "refine search"
+msgstr "tarkenna hakua"
+
+msgid "SKIP"
+msgstr "OHITA"
+
+msgid "skip game"
+msgstr "ohita peli"
+
+msgid "stop"
+msgstr "lopeta"
+
+msgid "GAME"
+msgid_plural "GAMES"
+msgstr[0] "PELI"
+msgstr[1] "PELIT"
+
+#, c-format
+msgid "GAME %i OF %i"
+msgstr "PELI %i/%i"
+
+msgid "NO GAMES WERE SCRAPED"
+msgstr "MINKÄÄN PELIN METATIETOJA EI HAETTU"
+
+#, c-format
+msgid "%i GAME SUCCESSFULLY SCRAPED"
+msgid_plural "%i GAMES SUCCESSFULLY SCRAPED"
+msgstr[0] "%i PELIN METATIEDOT ONNISTUNEESTI HAETTU"
+msgstr[1] "%i PELIN METATIEDOT ONNISTUNEESTI HAETTU"
+
+#, c-format
+msgid "%i GAME SKIPPED"
+msgid_plural "%i GAMES SKIPPED"
+msgstr[0] "%i PELI OHITETTU"
+msgstr[1] "%i PELIÄ OHITETTU"
+
+msgid "RATING:"
+msgstr "ARVOSTELU:"
+
+msgid "RELEASED:"
+msgstr "JULKAISTU:"
+
+msgid "DEVELOPER:"
+msgstr "KEHITTÄJÄ:"
+
+msgid "PUBLISHER:"
+msgstr "JULKAISIJA:"
+
+msgid "GENRE:"
+msgstr "LAJI:"
+
+msgid "PLAYERS:"
+msgstr "PELAAJAT:"
+
+msgid "NO GAMES FOUND"
+msgstr "PELEJÄ EI LÖYDETTY"
+
+msgid "API CALLS:"
+msgstr "API KUTSUT:"
+
+#, c-format
+msgid "%i REMAINING"
+msgid_plural "%i REMAINING"
+msgstr[0] "%i JÄLJELLÄ"
+msgstr[1] "%i JÄLJELLÄ"
+
+msgid "RETRY"
+msgstr "YRITÄ UUSIKSI"
+
+msgid "Error downloading thumbnail:"
+msgstr "Virhe pikkukuvan lataamisessa:"
+
+msgid "SEARCH"
+msgstr "HAE"
+
+msgid "SEARCH USING REFINED NAME?"
+msgstr "HAETAANKO TARKENNETULLA NIMELLÄ?"
+
+msgid "skip"
+msgstr "ohita"
+
+msgid "accept result"
+msgstr "hyväksy tulos"
+
+msgid "back (cancel)"
+msgstr "takaisin (peruuta)"
+
+msgid "START SCREENSAVER AFTER (MINUTES)"
+msgstr "KÄYNNISTÄ NÄYTÖNSÄÄSTÄJÄ (MINUUTTIEN KULUTTUA)"
+
+msgid "SCREENSAVER TYPE"
+msgstr "NÄYTÖNSÄÄSTÄJÄN TYYPPI"
+
+msgid "DIM"
+msgstr "HIMMEÄ"
+
+msgid "SLIDESHOW"
+msgstr "DIAESITYS"
+
+msgid "VIDEO"
+msgstr "VIDEO"
+
+msgid "ENABLE SCREENSAVER CONTROLS"
+msgstr "OTA NÄYTÖNSÄÄSTÄJÄN SÄÄTIMET KÄYTTÖÖN"
+
+msgid "SLIDESHOW SCREENSAVER SETTINGS"
+msgstr "DIAESITYKSEN NÄYTÖNSÄÄSTÄJÄN ASETUKSET"
+
+msgid "VIDEO SCREENSAVER SETTINGS"
+msgstr "VIDEONÄYTÖNSÄÄSTÄJÄN ASETUKSET"
+
+msgid "SLIDESHOW SCREENSAVER"
+msgstr "DIAESITYS NÄYTÖNSÄÄSTÄJÄ"
+
+msgid "SWAP IMAGES AFTER (SECONDS)"
+msgstr "VAIHDA KUVAT (SEKUNTTIEN JÄLKEEN)"
+
+msgid "ONLY INCLUDE FAVORITE GAMES"
+msgstr "SISÄLLYTÄ VAIN SUOSIKKIPELIT"
+
+msgid "STRETCH IMAGES TO SCREEN RESOLUTION"
+msgstr "VENNYTÄ KUVAT NÄYTÖN RESOLUUTIOON"
+
+msgid "DISPLAY GAME INFO OVERLAY"
+msgstr "NÄYTÄ PELIN TIETOJA"
+
+msgid "RENDER SCANLINES"
+msgstr "RENDERÖI SKANNAUSVIIVOJA"
+
+msgid "USE CUSTOM IMAGES"
+msgstr "KÄYTÄ MUKAUTETTUJA KUVIA"
+
+msgid "CUSTOM IMAGE DIRECTORY RECURSIVE SEARCH"
+msgstr "MUKAUTETTU KUVAHAKEMISTO REKURSIIVI HAKU"
+
+msgid "CUSTOM IMAGE DIRECTORY"
+msgstr "MUKAUTETTU KUVAHAKEMISTO"
+
+msgid "VIDEO SCREENSAVER"
+msgstr "VIDEONÄYTÖNSÄÄSTÄJÄ"
+
+msgid "SWAP VIDEOS AFTER (SECONDS)"
+msgstr "VAIHDA VIDEOT (SEKUNNIN JÄLKEEN)"
+
+msgid "RENDER BLUR"
+msgstr "KUVANNUKSEN SUMENNUS"
+
+msgid "DISPLAY BLUETOOTH STATUS INDICATOR"
+msgstr "NÄYTÄ BLUETOOTH-TILAN ILMAISIN"
+
+msgid "DISPLAY WI-FI STATUS INDICATOR"
+msgstr "NÄYTÄ WI-FI-TILAN ILMAISIN"
+
+msgid "DISPLAY CELLULAR STATUS INDICATOR"
+msgstr "NÄYTÄ MATKAPUHELINVERKON TILAN ILMAISIN"
+
+msgid "DISPLAY BATTERY STATUS INDICATOR"
+msgstr "NÄYTÄ AKUN TILAN ILMAISIN"
+
+msgid "DISPLAY BATTERY CHARGE PERCENTAGE"
+msgstr "NÄYTÄ AKUN LATAUSPROTENTTI"
+
+msgid "DOWNLOADING THEMES LIST 100%"
+msgstr "TEEMA LUETTELON LATAAMINEN 100%"
+
+msgid "REPOSITORY HAS DIVERGED FROM ORIGIN"
+msgstr ""
+"TIETOVARASTON HAARAT OVAT ERKAANTUNEET ALKUPERÄISESTÄ LÄHDETIETOVARASTOSTA"
+
+msgid "THEME ALREADY UP TO DATE"
+msgstr "TEEMA ON JO AJAN TASALLA"
+
+msgid "THEME HAS BEEN UPDATED"
+msgstr "TEEMA ON PÄIVITETTY"
+
+#, c-format
+msgid ""
+"COULDN'T RENAME DIRECTORY \"%s\"\n"
+"PERMISSION PROBLEMS?"
+msgstr ""
+"EI VOINUT NIMEÄ UUDESTAAN HAKEMISTOA \"%s\"\n"
+"KÄYTTÖOIKEUSONGELMIA?"
+
+msgid "COULDN'T FIND THE THEMES LIST CONFIGURATION FILE"
+msgstr "TEEMATILASTON MÄÄRITYSTIEDOSTOA EI LÖYTYNYT"
+
+msgid ""
+"COULDN'T PARSE THE THEMES LIST CONFIGURATION FILE, MAYBE THE LOCAL "
+"REPOSITORY IS CORRUPT?"
+msgstr ""
+"TEEMALISTAUKSEN ASETUSTIEDOSTON JÄSENTÄMINEN EPÄONNISTUI, ONKO PAIKALLINEN "
+"TIETOVARASTO MAHDOLLISESTI VAHINGOITTUNUT?"
+
+msgid ""
+"IT SEEMS AS IF YOU'RE NOT RUNNING THE LATEST ES-DE RELEASE, PLEASE UPGRADE "
+"BEFORE PROCEEDING AS THESE THEMES MAY NOT BE COMPATIBLE WITH YOUR VERSION"
+msgstr ""
+"ET VAIKUTA KÄYTTÄVÄN ES-DE:N UUSINTA VERSIOTA. PÄIVITÄ OHJELMA ENNEN "
+"JATKAMISTA, SILLÄ NÄMÄ TEEMAT EIVÄT VÄLTTÄMÄTTÄ OLE YHTEENSOPIVIA KÄYTTÄMÄSI "
+"VERSION KANSSA"
+
+msgid "and"
+msgstr "ja"
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS THEME HAS BEEN MANUALLY DOWNLOADED INSTEAD OF VIA THIS "
+"THEME DOWNLOADER. A FRESH DOWNLOAD IS REQUIRED AND THE OLD THEME DIRECTORY "
+"\"%s\" WILL BE RENAMED TO \"%s_DISABLED\""
+msgstr ""
+"VAIKUTTAA SILTÄ, ETTÄ TÄMÄ TEEMA ON LADATTU MANUAALISESTI EIKÄ TEEMALATAAJAN "
+"KAUTTA. UUSI LATAUS ON TARPEEN, JA VANHA TEEMAKANSIO \"%s\" NIMETÄÄN "
+"UUDELLEEN MUOTOON \"%s_DISABLED\""
+
+msgid "DOWNLOADING THEME"
+msgstr "LADATAAN TEEMAA"
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS THEME REPOSITORY IS CORRUPT, WHICH COULD HAVE BEEN "
+"CAUSED BY AN INTERRUPTION OF A PREVIOUS DOWNLOAD OR UPDATE, FOR EXAMPLE IF "
+"THE ES-DE PROCESS WAS KILLED. A FRESH DOWNLOAD IS REQUIRED AND THE OLD THEME "
+"DIRECTORY \"%s\" WILL BE RENAMED TO \"%s_CORRUPT_DISABLED\""
+msgstr ""
+"VAIKUTTAA SILTÄ, ETTÄ TÄMÄ TEEMATIETOVARASTO ON VAHINGOITTUNUT. TÄMÄ ON "
+"SAATTANUT JOHTUA AIEMMAN LATAUKSEN TAI PÄIVITYKSEN KESKEYTYMISESTÄ, "
+"ESIMERKIKSI JOS ES-DE-PROSESSI ON SULJETTU PAKOTETUSTI. UUSI LATAUS ON "
+"TARPEEN, JA VANHA TEEMAKANSIO \"%s\" NIMETÄÄN UUDELLEEN MUOTOON "
+"\"%s_CORRUPT_DISABLED\""
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS IS A SHALLOW REPOSITORY WHICH MEANS THAT IT HAS BEEN "
+"DOWNLOADED USING SOME OTHER TOOL THAN THIS THEME DOWNLOADER. A FRESH "
+"DOWNLOAD IS REQUIRED AND THE OLD THEME DIRECTORY \"%s\" WILL BE RENAMED TO "
+"\"%s_DISABLED\""
+msgstr ""
+"VAIKUTTAA SILTÄ, ETTÄ TÄMÄ ON KESKENERÄINEN TIETOVARASTO, JOKA ON LADATTU "
+"JOLLAIN MUULLA TYÖKALULLA KUIN TÄLLÄ TEEMALATAAJALLA. UUSI LATAUS ON "
+"TARPEEN, JA VANHA TEEMAKANSIO \"%s\" NIMETÄÄN UUDELLEEN MUOTOON "
+"\"%s_DISABLED\""
+
+#, c-format
+msgid ""
+"IT SEEMS AS IF THIS IS A DIVERGED REPOSITORY WHICH USUALLY MEANS THERE IS AN "
+"UPSTREAM MERGE CONFLICT THAT NEEDS TO BE RESOLVED BY THE THEME DEVELOPER. A "
+"FRESH DOWNLOAD IS REQUIRED AND THE OLD THEME DIRECTORY \"%s\" WILL BE "
+"RENAMED TO \"%s_DIVERGED_DISABLED\""
+msgstr ""
+"VAIKUTTAA SILTÄ, ETTÄ TIETOVARASTON HAARAT OVAT ERKAANTUNEET TOISISTAAN. "
+"TÄMÄ TARKOITTAA YLEENSÄ, ETTÄ YLÄVIRRAN YHDISTÄMISESSÄ ON RISTIRIITA, JOKA "
+"TEEMAN KEHITTÄJÄN ON RATKAISTAVA. UUSI LATAUS ON TARPEEN, JA VANHA "
+"TEEMAKANSIO \"%s\" NIMETÄÄN UUDELLEEN MUOTOON \"%s_DIVERGED_DISABLED\""
+
+#, c-format
+msgid ""
+"THE LOCALLY CLONED REPOSITORY CONTAINS THE WRONG URL WHICH NORMALLY MEANS "
+"THE THEME HAS BEEN MOVED TO A NEW GIT SITE. A FRESH DOWNLOAD IS REQUIRED AND "
+"THE OLD THEME DIRECTORY \"%s\" WILL BE RENAMED TO \"%s_WRONG_URL_DISABLED\""
+msgstr ""
+"PAIKALLISESTI KLOONATTU TIETOVARASTO SISÄLTÄÄ VÄÄRÄN URL-OSOITTEEN, MIKÄ "
+"TARKOITTAA YLEENSÄ SITÄ, ETTÄ TEEMA ON SIIRRETTY UUTEEN GIT-PALVELUUN. UUSI "
+"LATAUS ON TARPEEN, JA VANHA TEEMAKANSIO \"%s\" NIMETÄÄN UUDELLEEN MUOTOON "
+"\"%s_WRONG_URL_DISABLED\""
+
+#, c-format
+msgid ""
+"THEME REPOSITORY \"%s\" CONTAINS LOCAL CHANGES. PROCEED TO OVERWRITE YOUR "
+"CHANGES OR CANCEL TO SKIP ALL UPDATES FOR THIS THEME"
+msgstr ""
+"TEEMATIETOVARASTO \"%s\" SISÄLTÄÄ PAIKALLISIA MUUTOKSIA. JATKA KORVAAMALLA "
+"MUUTOKSESI TAI PERUUTA OHITTAAKSESI KAIKKI TÄMÄN TEEMAN PÄIVITYKSET"
+
+msgid "UPDATING THEME"
+msgstr "TEEMAA PÄIVITETÄÄN"
+
+msgid "VARIANTS:"
+msgstr "VARIANTIT:"
+
+msgid "COLOR SCHEMES:"
+msgstr "VÄRIJÄRJESTELMÄT:"
+
+msgid "ASPECT RATIOS:"
+msgstr "KUVASUHTEET:"
+
+msgid "FONT SIZES:"
+msgstr "FONTTI KOOT:"
+
+msgid "INSTALLED"
+msgstr "LADATTUNA"
+
+msgid "MANUAL DOWNLOAD"
+msgstr "MANUAALINEN LATAUS"
+
+msgid "CORRUPT"
+msgstr "KORRUPTOITUNUT"
+
+msgid "DIVERGED"
+msgstr "ERKAANTUNEET"
+
+msgid "SHALLOW"
+msgstr "PINTAPUOLINEN"
+
+msgid "NOT INSTALLED (NEW)"
+msgstr "EI ASENNETTUNA (UUSI)"
+
+msgid "NOT INSTALLED"
+msgstr "EI ASENNETTUNA"
+
+msgid "WRONG URL"
+msgstr "VÄÄRÄ URL-OSOITE"
+
+msgid "LOCAL CHANGES"
+msgstr "PAIKALLISET MUUTOKSET"
+
+msgid "THIS THEME ENTRY WILL BE REMOVED IN THE NEAR FUTURE"
+msgstr "TÄMÄ TEEMAKIRJOITUS POISTETAAN LÄHITULEVAISUUDESSA"
+
+msgid "CREATED BY"
+msgstr "LUONUT"
+
+msgid "ERROR:"
+msgstr "VIRHE:"
+
+msgid "COULDN'T DOWNLOAD THEMES LIST"
+msgstr "TEEMA LISTAA EI VOITU LADATA"
+
+msgid "DOWNLOADING THEMES LIST"
+msgstr "LADATAAN TEEMA LISTAA"
+
+msgid "THIS WILL COMPLETELY DELETE THE THEME"
+msgstr "TÄMÄ POISTAA TEEMAN KOKONAAN"
+
+msgid ""
+"THIS WILL COMPLETELY DELETE THE THEME INCLUDING ANY LOCAL CUSTOMIZATIONS"
+msgstr ""
+"TÄMÄ POISTAA TEEMAN KOKONAAN, MUKAAN LUKIEN KAIKKI PAIKALLISET "
+"MUKAUTUSMUKAISUUDET"
+
+msgid "COULDN'T DELETE THEME, PERMISSION PROBLEMS?"
+msgstr "TEEMAA EI PYSTYTTYNYT POISTAMAAN, KÄYTTÖOIKEUSONGELMIA?"
+
+msgid "THEME WAS DELETED"
+msgstr "TEEMA POISTETTIIN"
+
+msgid "view screenshots"
+msgstr "tarkastele näyttökuvia"
+
+msgid "fetch updates"
+msgstr "nouda päivitykset"
+
+msgid "delete"
+msgstr "poista"
+
+msgid "download"
+msgstr "lataa"
+
+msgid ""
+"IT SEEMS AS IF THE THEMES LIST REPOSITORY IS CORRUPT, WHICH COULD HAVE BEEN "
+"CAUSED BY AN INTERRUPTION OF A PREVIOUS DOWNLOAD OR UPDATE, FOR EXAMPLE IF "
+"THE ES-DE PROCESS WAS KILLED. A FRESH DOWNLOAD IS REQUIRED AND THE OLD "
+"DIRECTORY \"themes-list\" WILL BE RENAMED TO \"themes-list_CORRUPT_DISABLED\""
+msgstr ""
+"TEEMALISTAUKSEN TIETOVARASTO VAIKUTTAA OLEVAN VAHINGOITTUNUT. TÄMÄ ON "
+"SAATTANUT JOHTUA AIEMMAN LATAUKSEN TAI PÄIVITYKSEN KESKEYTYMISESTÄ, "
+"ESIMERKIKSI JOS ES-DE-PROSESSI ON SULJETTU PAKOTETUSTI. UUSI LATAUS ON "
+"TARPEEN, JA VANHA HAKEMISTO \"themes-list\" NIMETÄÄN UUDELLEEN MUOTOON "
+"\"themes-list_CORRUPT_DISABLED\""
+
+msgid "UPDATING THEMES LIST"
+msgstr "TEEMATIETOJEN PÄIVITTÄMINEN"
+
+msgid ""
+"IT SEEMS AS IF YOU'RE USING THE THEME DOWNLOADER FOR THE FIRST TIME. AS SUCH "
+"THE THEMES LIST REPOSITORY WILL BE DOWNLOADED WHICH WILL TAKE A LITTLE "
+"WHILE. SUBSEQUENT RUNS WILL HOWEVER BE MUCH FASTER AS ONLY NEW OR MODIFIED "
+"FILES WILL BE FETCHED. THE SAME IS TRUE FOR ANY THEMES YOU DOWNLOAD. NOTE "
+"THAT YOU CAN'T ABORT AN ONGOING DOWNLOAD AS THAT COULD LEAD TO DATA "
+"CORRUPTION."
+msgstr ""
+"NÄYTTÄÄ SILTÄ, ETTÄ KÄYTÄT TEEMALATAAJAA ENSIMMÄISTÄ KERTAA. TÄMÄN VUOKSI "
+"TEEMALISTAUKSEN TIETOVARASTO LADATAAN, MIKÄ KESTÄÄ HETKEN. SEURAAVILLA "
+"KERROILLA LATAUS ON KUITENKIN HUOMATTAVASTI NOPEAMPI, KOSKA VAIN UUDET TAI "
+"MUOKATUT TIEDOSTOT HAETAAN. SAMA PÄTEE KAIKKIIN LATAAMIISI TEEMOIHIN. "
+"HUOMAA, ETTÄ KÄYNNISSÄ OLEVAA LATAUSTA EI VOI KESKEYTTÄÄ, SILLÄ SE VOI "
+"JOHTAA TIETOJEN VAURIOITUMISEEN."
+
+msgid "browse"
+msgstr "selaa"
+
+msgid "pdf manual"
+msgstr "pdf käyttöohje"
+
+msgid "first"
+msgstr "ensimmäinen"
+
+msgid "last"
+msgstr "viimeinen"
+
+msgid "SCREENSHOT"
+msgstr "NÄYTTÖKUVA"
+
+msgid "BOX COVER"
+msgstr "LAATIKON KANSI"
+
+msgid "BOX BACK COVER"
+msgstr "LAATIKON TAKAKANSI"
+
+msgid "TITLE SCREEN"
+msgstr "ETUSIVU"
+
+msgid "MIXIMAGE"
+msgstr "SEKOITETTU KUVA"
+
+msgid "CUSTOM"
+msgstr "MUKAUTETTU"
+
+msgctxt "metadata"
+msgid "NAME"
+msgstr "NIMI"
+
+msgctxt "metadata"
+msgid "ENTER NAME"
+msgstr "SYÖTÄ NIMI"
+
+msgctxt "metadata"
+msgid "SORTNAME"
+msgstr "LAJITTELUNIMI"
+
+msgctxt "metadata"
+msgid "ENTER SORTNAME"
+msgstr "SYÖTÄ LAJITTELUNIMI"
+
+msgctxt "metadata"
+msgid "CUSTOM COLLECTIONS SORTNAME"
+msgstr "MUKAUTETTUJEN KOKOELMIEN LAJITTELUNIMI"
+
+msgctxt "metadata"
+msgid "ENTER COLLECTIONS SORTNAME"
+msgstr "SYÖTÄ KOKOELMAN LAJITTELUNIMI"
+
+msgctxt "metadata"
+msgid "DESCRIPTION"
+msgstr "KUVAUS"
+
+msgctxt "metadata"
+msgid "ENTER DESCRIPTION"
+msgstr "SYÖTÄ KUVAUS"
+
+msgctxt "metadata"
+msgid "RATING"
+msgstr "ARVOSTELU"
+
+msgctxt "metadata"
+msgid "RELEASE DATE"
+msgstr "JULKAISU PÄIVÄMÄÄRÄ"
+
+msgctxt "metadata"
+msgid "DEVELOPER"
+msgstr "KEHITTÄJÄ"
+
+msgctxt "metadata"
+msgid "ENTER DEVELOPER"
+msgstr "SYÖTÄ KEHITTÄJÄ"
+
+msgctxt "metadata"
+msgid "PUBLISHER"
+msgstr "JULKAISIA"
+
+msgctxt "metadata"
+msgid "ENTER PUBLISHER"
+msgstr "SYÖTÄ JULKAISIJA"
+
+msgctxt "metadata"
+msgid "GENRE"
+msgstr "laji"
+
+msgctxt "metadata"
+msgid "ENTER GENRE"
+msgstr "SYÖTÄ LAJI"
+
+msgctxt "metadata"
+msgid "PLAYERS"
+msgstr "PELAAJAT"
+
+msgctxt "metadata"
+msgid "ENTER NUMBER OF PLAYERS"
+msgstr "SYÖTÄ PELAAJIEN MÄÄRÄ"
+
+msgctxt "metadata"
+msgid "FAVORITE"
+msgstr "SUOSIKKI"
+
+msgctxt "metadata"
+msgid "COMPLETED"
+msgstr "SUORITETTU"
+
+msgctxt "metadata"
+msgid "KIDGAME"
+msgstr "LASTENPELI"
+
+msgctxt "metadata"
+msgid "KIDGAME (ONLY AFFECTS BADGES)"
+msgstr "LASTENPELI (VAIKUTTAA VAIN MERKKEIHIN)"
+
+msgctxt "metadata"
+msgid "HIDDEN"
+msgstr "PIILOTETTU"
+
+msgctxt "metadata"
+msgid "BROKEN/NOT WORKING"
+msgstr "RIKKI/EI TOIMI"
+
+msgctxt "metadata"
+msgid "EXCLUDE FROM GAME COUNTER"
+msgstr "JÄTÄ POIS PELILASKURISTA"
+
+msgctxt "metadata"
+msgid "EXCLUDE FROM MULTI-SCRAPER"
+msgstr "JÄTÄ POIS MONIHAUSTA"
+
+msgctxt "metadata"
+msgid "HIDE METADATA FIELDS"
+msgstr "PIILOTA METATIEDOT"
+
+msgctxt "metadata"
+msgid "TIMES PLAYED"
+msgstr "KERTOJA PELATTU"
+
+msgctxt "metadata"
+msgid "ENTER NUMBER OF TIMES PLAYED"
+msgstr "SYÖTÄ PELIKERTOJEN MÄÄRÄ"
+
+msgctxt "metadata"
+msgid "PLAY TIME"
+msgstr "PELIAIKA"
+
+msgctxt "metadata"
+msgid "ENTER PLAY TIME"
+msgstr "VALITSE PELAUS AIKA"
+
+msgctxt "metadata"
+msgid "CONTROLLER"
+msgstr "OHJAIN"
+
+msgctxt "metadata"
+msgid "SELECT CONTROLLER"
+msgstr "VALITSE OHJAIN"
+
+msgctxt "metadata"
+msgid "ALTERNATIVE EMULATOR"
+msgstr "VAIHTOEHTOINEN EMULAATTORI"
+
+msgctxt "metadata"
+msgid "SELECT ALTERNATIVE EMULATOR"
+msgstr "VALITSE VAIHTOEHTOINEN EMULAATTORI"
+
+msgctxt "metadata"
+msgid "LAUNCH ON SCREEN"
+msgstr "KÄYNNISTÄ NÄYTÖLLÄ"
+
+msgctxt "metadata"
+msgid "LAUNCH ON WHICH SCREEN"
+msgstr "KÄYNNISTÄ MILLÄ NÄYTÖLLÄ"
+
+msgctxt "metadata"
+msgid "FOLDER LINK"
+msgstr "KANSIOLINKKI"
+
+msgctxt "metadata"
+msgid "SELECT FOLDER LINK"
+msgstr "VALITSE KANSION LINKKI"
+
+msgctxt "metadata"
+msgid "LAST PLAYED"
+msgstr "VIIMEKSI PELATTU"
+
+msgctxt "metadata"
+msgid "ENTER LAST PLAYED DATE"
+msgstr "SYÖTÄ VIIMEISIN PELAUS PÄIVÄMÄÄRÄ"
+
+msgid "No screenshot found, couldn't generate miximage"
+msgstr "Kuvakaappausta ei löytynyt, sekoituskuvan luominen epäonnistui"
+
+msgid "Screenshot in unknown format, couldn't generate miximage"
+msgstr ""
+"Kuvakaappaus tuntemattomassa muodossa, sekoituskuvan luominen epäonnistui"
+
+msgid "Screenshot in unsupported format, couldn't generate miximage"
+msgstr "Kuvakaappaus ei-tuetussa muodossa, sekoituskuvan luominen epäonnistui"
+
+msgid "Error loading screenshot, couldn't generate miximage"
+msgstr ""
+"Kuvakaappauksen lataamisessa tapahtui virhe, sekoituskuvan luominen "
+"epäonnistui"
+
+msgid "Error loading marquee image, corrupt file?"
+msgstr "Virhe ladattaessa valintakuvaa, vioittunut tiedosto?"
+
+msgid "Error loading 3d box image, corrupt file?"
+msgstr "Virhe ladattaessa 3D-laatikkokuvaa, vioittunut tiedosto?"
+
+msgid "Error loading box cover image, corrupt file?"
+msgstr "Virhe ladattaessa laatikon kansikuvaa, vioittunut tiedosto?"
+
+msgid "Error loading physical media image, corrupt file?"
+msgstr "Virhe ladattaessa fyysistä mediakuvaa, vioittunut tiedosto?"
+
+#, c-format
+msgid "PAGE %s OF %s"
+msgstr "SIVU %s/%s"
+
+msgid "pan"
+msgstr "panorointi"
+
+msgid "reset"
+msgstr "nollaa"
+
+msgid "game media"
+msgstr "pelin media"
+
+msgid "zoom"
+msgstr "suurenna"
+
+msgid "You have exceeded your daily scrape quota"
+msgstr "Olet saavuttanut päivittäisen metatietojen haku rajan"
+
+msgid "Network error:"
+msgstr "Verkkoyhteys virhe:"
+
+msgid "Media directory does not exist and can't be created."
+msgstr "Mediahakemistoa ei ole olemassa eikä sitä voida luoda."
+
+msgid "Permission problems?"
+msgstr "Käyttöoikeus ongelmia?"
+
+msgid "Failed to open path for writing media file."
+msgstr "Mediatiedoston kirjoituspolun avaaminen epäonnistui."
+
+msgid "Couldn't save media file, permission problems or is the disk full?"
+msgstr ""
+"Mediatiedoston tallentaminen epäonnistui, käyttöoikeusongelmia vai onko levy "
+"täynnä?"
+
+msgid "Couldn't save resized image, permission problems or is the disk full?"
+msgstr ""
+"Muutetun kuvan tallentaminen epäonnistui, käyttöoikeusongelmia vai onko levy "
+"täynnä?"
+
+msgid "ScreenScraper error:"
+msgstr "ScreenScraper virhe:"
+
+msgid "ScreenScraper: Wrong username or password"
+msgstr "ScreenScraper: Väärä käyttäjätunnus tai salasana"
+
+msgid "No Entries Found"
+msgstr "Ei merkintöjä löytynyt"
+
+msgctxt "theme"
+msgid "all"
+msgstr "kaikki"
+
+msgctxt "theme"
+msgid "all games"
+msgstr "kaikki pelit"
+
+msgctxt "theme"
+msgid "recent"
+msgstr "viimeaikainen"
+
+msgctxt "theme"
+msgid "last played"
+msgstr "viimeksi pelattu"
+
+msgctxt "theme"
+msgid "favorites"
+msgstr "suosikit"
+
+msgctxt "theme"
+msgid "collections"
+msgstr "kokoelmat"
+
+msgid "CAN'T ADD CUSTOM COLLECTIONS TO CUSTOM COLLECTIONS"
+msgstr "MUKAUTETTUJA KOKOELMIA EI VOI LISÄTÄ MUKAUTETTUIHIN KOKOELMIIN"
+
+msgid "CAN'T ADD PLACEHOLDERS TO CUSTOM COLLECTIONS"
+msgstr "EI VOI LISÄTÄ PAIKKAMERKKEJÄ MUKAUTETTUIHIN KOKOELMIIN"
+
+msgid "CAN'T ADD FOLDERS TO CUSTOM COLLECTIONS"
+msgstr "KANSIOITA EI VOI LISÄTÄ MUKAUTETTUIHIN KOKOELMIIN"
+
+#, c-format
+msgid "MARKED FOLDER '%s' AS FAVORITE"
+msgstr "MERKITTY KANSIO '%s' SUOSIKKEIHIN"
+
+#, c-format
+msgid "REMOVED FAVORITE MARKING FOR FOLDER '%s'"
+msgstr "SUOSIKKIMERKINTÄ POISTETTU KANSIOSTA '%s'"
+
+msgid "CAN'T ADD ENTRIES THAT ARE NOT COUNTED AS GAMES TO CUSTOM COLLECTIONS"
+msgstr ""
+"MUITA KUIN PELEIKSI LUOKITELTUJA MERKINTÖJÄ EI VOIDA LISÄTÄ MUKAUTETTUIHIN "
+"KOKOELMIIN"
+
+msgid "system"
+msgstr "järjestelmä"
+
+msgid "view media"
+msgstr "katso mediaa"
+
+msgid "options"
+msgstr "asetukset"
+
+msgid "random"
+msgstr "satunnainen"
+
+msgid "jump to game"
+msgstr "hyppää peliin"
+
+msgctxt "theme"
+msgid "yes"
+msgstr "kyllä"
+
+msgctxt "theme"
+msgid "no"
+msgstr "ei"
+
+msgid "screensaver"
+msgstr "näytönsäästäjä"
+
+#, c-format
+msgctxt "theme"
+msgid "%i game"
+msgid_plural "%i games"
+msgstr[0] "%i peli"
+msgstr[1] "%i peliä"
+
+#, c-format
+msgctxt "theme"
+msgid "(%i favorite)"
+msgid_plural "(%i favorites)"
+msgstr[0] "(%i suosikki)"
+msgstr[1] "(%i suosikit)"
+
+#, c-format
+msgctxt "theme"
+msgid "%i favorite"
+msgid_plural "%i favorites"
+msgstr[0] "%i suosikki"
+msgstr[1] "%i suosikit"
+
+msgid ""
+"IT SEEMS AS IF AN UNSAFE UPGRADE HAS BEEN MADE, POSSIBLY BY UNPACKING THE "
+"NEW RELEASE ON TOP OF THE OLD ONE? THIS MAY CAUSE VARIOUS PROBLEMS, SOME OF "
+"WHICH MAY NOT BE APPARENT IMMEDIATELY. MAKE SURE TO ALWAYS FOLLOW THE "
+"UPGRADE INSTRUCTIONS IN THE README.TXT FILE THAT CAN BE FOUND IN THE ES-DE "
+"DIRECTORY."
+msgstr ""
+"VAIKUTTAA SILTÄ, ETTÄ PÄIVITYS ON SUORITETTU VIRHEELLISELLÄ TAVALLA, "
+"MAHDOLLISESTI PURKAMALLA UUSI VERSIO VANHAN PÄÄLLE. TÄMÄ VOI AIHEUTTAA "
+"ERILAISIA ONGELMIA, JOISTA OSA EI VÄLTTÄMÄTTÄ ILMENNY HETI. NOUDATA AINA ES-"
+"DE-KANSIOSTA LÖYTYVÄN README.TXT-TIEDOSTON PÄIVITYSOHJEITA."
+
+msgid ""
+"COULDN'T PARSE THE SYSTEMS CONFIGURATION FILE. IF YOU HAVE A CUSTOMIZED "
+"es_systems.xml FILE, THEN SOMETHING IS LIKELY WRONG WITH YOUR XML SYNTAX. IF "
+"YOU DON'T HAVE A CUSTOM SYSTEMS FILE, THEN THE ES-DE INSTALLATION IS BROKEN. "
+"SEE THE APPLICATION LOG FILE es_log.txt FOR ADDITIONAL INFO"
+msgstr ""
+"JÄRJESTELMÄN MÄÄRITYSTIEDOSTOA EI PYSTYTTYNYT JÄSENTÄMÄÄN. JOS SINULLA ON "
+"MUKAUTETTU es_systems.xml-TIEDOSTO, XML-SYNTAKSISSASI ON TODENNÄKÖISESTI "
+"JOTAKIN VIRHEETÄ. JOS SINULLA EI OLE MUKAUTETTUA JÄRJESTELMÄTIEDOSTOA, ES-DE-"
+"ASENNUS ON RIKKI. LISÄTIETOJA LÖYTYY SOVELLUSLOKITIEDOSTOSTA es_log.txt"
+
+msgid ""
+"NO GAME FILES WERE FOUND. EITHER IMPORT SOME GAMES OR PLACE THEM MANUALLY IN "
+"THE CONFIGURED ROM DIRECTORY. OPTIONALLY YOU CAN GENERATE THE ROM DIRECTORY "
+"STRUCTURE WHICH WILL CREATE A TEXT FILE FOR EACH SYSTEM PROVIDING SOME "
+"INFORMATION SUCH AS THE SUPPORTED FILE EXTENSIONS. THIS IS THE CONFIGURED "
+"ROM DIRECTORY:\n"
+msgstr ""
+"PELIEN TIEDOSTOJA EI LÖYTYNYT. TUO PELEJÄ TAI SIJOITA NE MANUAALISESTI "
+"MÄÄRITETTYYN ROM KANSIOON. HALUTESSASI VOIT LUODA ROM KANSIORAKENTEEN, JOKA "
+"LUO JOKAISELLE JÄRJESTELMÄLLE TEKSTITIEDOSTON, JOSSA KERROTAAN ESIMERKIKSI "
+"TUETUT TIEDOSTOPÄÄTTEET. TÄMÄ ON MÄÄRITETTY ROM KANSIO:\n"
+
+msgid ""
+"NO GAME FILES WERE FOUND. EITHER IMPORT SOME GAMES OR PLACE THEM MANUALLY IN "
+"THE CURRENTLY CONFIGURED ROM DIRECTORY. YOU CAN ALSO CHANGE THE ROM PATH AND "
+"OPTIONALLY GENERATE THE ROM DIRECTORY STRUCTURE WHICH WILL CREATE A TEXT "
+"FILE FOR EACH SYSTEM PROVIDING SOME INFORMATION SUCH AS THE SUPPORTED FILE "
+"EXTENSIONS. THIS IS THE CONFIGURED ROM DIRECTORY:\n"
+msgstr ""
+"PELIEN TIEDOSTOJA EI LÖYTYNYT. TUO PELEJÄ TAI SIJOITA NE MANUAALISESTI TÄLLÄ "
+"HETKELLÄ MÄÄRITETTYYN ROM KANSIOON. VOIT MYÖS VAIHTAA PELIKANSION POLUN JA "
+"HALUTESSASI LUODA PELIKANSIORAKENTEEN, JOKA LUO JOKAISELLE JÄRJESTELMÄLLE "
+"TEKSTITIEDOSTON, JOSSA KERROTAAN ESIMERKIKSI TUETUT TIEDOSTOPÄÄTTEET. TÄMÄ "
+"ON MÄÄRITETTY PELIKANSIO:\n"
+
+msgid "CHANGE"
+msgstr "VAIHDA"
+
+msgid "ENTER ROM DIRECTORY PATH"
+msgstr "ANNA ROMIEN KANSIOPOLKU"
+
+msgid ""
+"ROM DIRECTORY SETTING SAVED, RESTART THE APPLICATION TO RESCAN THE SYSTEMS"
+msgstr ""
+"ROMIEN KANSIOPOLUN ASETUS TALLENNETTU, KÄYNNISTÄ SOVELLUS UUDELLEEN "
+"JÄRJESTELMIEN UUDELLEEN SKANNAAMISEKSI"
+
+msgid "Currently configured path:"
+msgstr "Tällä hetkellä määritetty polku:"
+
+msgid "LOAD CURRENTLY CONFIGURED PATH"
+msgstr "LATAA TÄLLÄ HETKELLÄ MÄÄRITETTY POLKU"
+
+msgid "CLEAR (LEAVE BLANK TO RESET TO DEFAULT PATH)"
+msgstr "TYHJENNÄ (JÄTÄ TYHJÄKSI PALAUTTAAKSESI OLETUSPOLUN)"
+
+msgid ""
+"THIS WILL CREATE DIRECTORIES FOR ALL THE GAME SYSTEMS DEFINED IN "
+"es_systems.xml\n"
+"\n"
+"THIS MAY CREATE A LOT OF FOLDERS SO IT'S ADVISED TO REMOVE THE ONES YOU "
+"DON'T NEED"
+msgstr ""
+"TÄMÄ LUO KANSIOT KAIKILLE es_systems.xml-TIEDOSTOSSA MÄÄRITELLYILLE "
+"PELIJÄRJESTELMILLE\n"
+"\n"
+"TÄMÄ VOI LUODA PALJON KANSIOITA, JOTEN ON SUOSITELTAVAA POISTAA NE, JOITA ET "
+"TARVITSE"
+
+msgid ""
+"THE SYSTEM DIRECTORIES WERE SUCCESSFULLY GENERATED, EXIT THE APPLICATION AND "
+"PLACE YOUR GAMES IN THE NEW FOLDERS"
+msgstr ""
+"JÄRJESTELMÄKANSIOT LUOTIIN ONNISTUNEESTI, SULJE SOVELLUS JA SIJOITA PELISI "
+"UUSIIN KANSIOIHIN"
+
+msgid ""
+"ERROR CREATING THE SYSTEM DIRECTORIES, PERMISSION PROBLEMS OR DISK FULL?\n"
+"\n"
+"SEE THE LOG FILE FOR MORE DETAILS"
+msgstr ""
+"VIRHE JÄRJESTELMÄKANSIOIDEN LUOMISESSA, ONKO KYSEESSÄ KÄYTTÖOIKEUSONGELMA "
+"TAI TÄYNNÄ OLEVA LEVY?\n"
+"\n"
+"KATSO LISÄTIETOJA LOKITIEDOSTOSTA"
+
+msgid ""
+"AT LEAST ONE OF YOUR SYSTEMS HAS AN INVALID ALTERNATIVE EMULATOR CONFIGURED "
+"WITH NO MATCHING ENTRY IN THE SYSTEMS CONFIGURATION FILE, PLEASE REVIEW YOUR "
+"SETUP USING THE 'ALTERNATIVE EMULATORS' INTERFACE IN THE 'OTHER SETTINGS' "
+"MENU"
+msgstr ""
+"VÄHINTÄÄN YHDELLÄ JÄRJESTELMISTÄSI ON VIRHEELLINEN VAIHTOEHTOINEN "
+"EMULAATTORI, JOLLE EI LÖYDY VASTAAVAA MERKINTÄÄ JÄRJESTELMIEN "
+"ASETUSTIEDOSTOSTA. TARKISTA ASETUKSESI VALIKON MUUT ASETUKSET KOHDASTA "
+"VAIHTOEHTOISET EMULAATTORIT"
+
+msgid "UPDATE"
+msgstr "PÄIVITTÄÄ"
+
+msgid ""
+"THE APPLICATION UPDATER WILL DOWNLOAD THE LATEST PORTABLE WINDOWS RELEASE "
+"FOR YOU, BUT YOU WILL NEED TO MANUALLY PERFORM THE UPGRADE. SEE THE "
+"README.TXT FILE INSIDE THE DOWNLOADED ZIP FILE FOR INSTRUCTIONS ON HOW THIS "
+"IS ACCOMPLISHED. AS IS ALSO DESCRIBED IN THAT DOCUMENT, NEVER UNPACK A NEW "
+"RELEASE ON TOP OF AN OLD INSTALLATION AS THAT MAY BREAK THE APPLICATION."
+msgstr ""
+"SOVELLUKSEN PÄIVITYSOHJELMA LATAA SINULLE UUSIMMAN KANNETTAVAN WINDOWS-"
+"VERSION, MUTTA SINUN ON SUORITETTAVA PÄIVITYS MANUAALISESTI. OHJEET "
+"PÄIVITYKSEN SUORITTAMISEEN LÖYTYVÄT LADATUN ZIP-TIEDOSTON SISÄLLÄ OLEVASTA "
+"README.TXT-TIEDOSTOSTA. KUTEN MYÖS KYSEISESSÄ TIEDOSTOSSA KERROTAAN, ÄLÄ "
+"KOSKAAN PURA UUTTA VERSIOTA VANHAN ASENNUKSEN PÄÄLLE, SILLÄ SE VOI RIKKOA "
+"SOVELLUKSEN."
+
+msgid ""
+"THE APPLICATION UPDATER WILL DOWNLOAD THE LATEST WINDOWS INSTALLER RELEASE "
+"FOR YOU, BUT YOU WILL NEED TO MANUALLY RUN IT TO PERFORM THE UPGRADE. WHEN "
+"DOING THIS, MAKE SURE THAT YOU ANSWER YES TO THE QUESTION OF WHETHER TO "
+"UNINSTALL THE OLD VERSION, OR YOU MAY END UP WITH A BROKEN SETUP."
+msgstr ""
+"SOVELLUKSEN PÄIVITYSOHJELMA LATAA SINULLE UUSIMMAN WINDOWS-ASENNUSOHJELMAN, "
+"MUTTA SINUN ON SUORITETTAVA SE MANUAALISESTI PÄIVITYKSEN TEKEMISEKSI. "
+"VARMISTA TÄLLÖIN, ETTÄ VASTAAT KYLLÄ, KUN SINULTA KYSYTÄÄN, HALUATKO POISTAA "
+"VANHAN VERSION, MUUTEN ASENNUS VOI RIKKOUTUA."
+
+msgid ""
+"THE APPLICATION UPDATER WILL DOWNLOAD THE LATEST RELEASE FOR YOU, BUT YOU "
+"WILL NEED TO MANUALLY INSTALL THE DMG FILE TO PERFORM THE UPGRADE."
+msgstr ""
+"SOVELLUKSEN PÄIVITYSOHJELMA LATAA SINULLE UUSIMMAN VERSION, MUTTA SINUN ON "
+"ASENNETTAVA DMG-TIEDOSTO MANUAALISESTI PÄIVITYKSEN SUORITTAMISEKSI."
+
+#, c-format
+msgid "LAUNCHING GAME '%s'"
+msgstr "KÄYNNISTETÄÄN PELI '%s'"
+
+msgid "menu"
+msgstr "valikko"
+
+msgctxt "theme"
+msgid "never"
+msgstr "ei ikinä"
+
+#, c-format
+msgctxt "theme"
+msgid "%i day ago"
+msgid_plural "%i days ago"
+msgstr[0] "%i päivä sitten"
+msgstr[1] "%i päivää sitten"
+
+#, c-format
+msgctxt "theme"
+msgid "%i hour ago"
+msgid_plural "%i hours ago"
+msgstr[0] "%i tunti sitten"
+msgstr[1] "%i tuntia sitten"
+
+#, c-format
+msgctxt "theme"
+msgid "%i minute ago"
+msgid_plural "%i minutes ago"
+msgstr[0] "%i minuutti sitten"
+msgstr[1] "%i minuuttia sitten"
+
+#, c-format
+msgctxt "theme"
+msgid "%i second ago"
+msgid_plural "%i seconds ago"
+msgstr[0] "%i sekunti sitten"
+msgstr[1] "%i sekuntia sitten"
+
+msgid "edit date"
+msgstr "muokkaa päivämäärää"
+
+msgid "Y-M-D"
+msgstr "Y-M-D"
+
+msgid "modify"
+msgstr "muokkaa"
+
+#, c-format
+msgid "%i (OF %i)"
+msgstr "%i (YHTEENSÄ %i)"
+
+#, c-format
+msgid "%s SELECTED"
+msgid_plural "%s SELECTED"
+msgstr[0] "%s VALITTU"
+msgstr[1] "%s VALITTUNA"
+
+#, c-format
+msgid "%i SELECTED"
+msgid_plural "%i SELECTED"
+msgstr[0] "%i VALITTU"
+msgstr[1] "%i VALITTUNA"
+
+msgid "change value"
+msgstr "muuta arvoa"
+
+msgid "add half star"
+msgstr "anna puolikas tähti"
+
+msgid "toggle"
+msgstr "vaihda tilaa"
+
+msgid "move cursor"
+msgstr "sirrä kohdistinta"
+
+msgid "edit"
+msgstr "muokkaa"
+
+msgid "WELCOME"
+msgstr "TERVETULOA"
+
+msgid "CONFIGURE INPUT DEVICE"
+msgstr "MÄÄRITÄ SYÖTTÖLAITE"
+
+#, c-format
+msgid "%i GAMEPAD DETECTED"
+msgid_plural "%i GAMEPADS DETECTED"
+msgstr[0] "%i PELIOHJAIN HAVAITTU"
+msgstr[1] "%i PELIOHJAINTA HAVAITTU"
+
+msgid "NO GAMEPADS DETECTED"
+msgstr "PELIOHJAIMIA EI HAVAITTU"
+
+msgid "(ONLY ACCEPTING INPUT FROM FIRST CONTROLLER)"
+msgstr "(VAIN ENSIMMÄISEN PELIOHJAIMEN SYÖTTEET HYVÄKSYTÄÄN)"
+
+msgid "HOLD A BUTTON ON YOUR DEVICE TO CONFIGURE IT"
+msgstr "PIDÄ LAITTEESI PAINIKETTA POHJASSA MÄÄRITTÄÄKSESI SEN"
+
+msgid "HOLD A BUTTON ON YOUR KEYBOARD TO CONFIGURE IT"
+msgstr "PIDÄ NÄPPÄIMISTÖN PAINIKETTA POHJASSA MÄÄRITTÄÄKSESI SEN"
+
+msgid "PRESS ESC TO SKIP (OR THE QUIT SHORTCUT TO QUIT AT ANY TIME)"
+msgstr ""
+"OHITA PAINAMALLA ESC (TAI POISTU MILLOIN TAHANSA LOPETUSPIKANÄPPÄIMELLÄ)"
+
+msgid "PRESS ESC TO CANCEL"
+msgstr "PERUUTA PAINAMALLA ESC PAINIKETTA"
+
+msgid "CONFIGURING"
+msgstr "MÄÄRITETÄÄN ASETUKSIA"
+
+msgid "KEYBOARD"
+msgstr "NÄPPÄIMISTÖ"
+
+msgid "GAMEPAD"
+msgstr "PELIOHJAIN"
+
+msgid "HOLD ANY BUTTON 1 SECOND TO SKIP"
+msgstr "OHITA PITÄMÄLLÄ MITÄ TAHANSA PAINIKETTA POHJASSA 1 SEKUNNIN AJAN"
+
+msgid "NOT DEFINED"
+msgstr "EI MÄÄRITELTY"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "D-PAD UP"
+msgstr "NUOLI YLÖS (RISTIOHJAIN)"
+
+msgid "D-PAD DOWN"
+msgstr "NUOLI ALAS (RISTIOHJAIN)"
+
+msgid "D-PAD LEFT"
+msgstr "NUOLI VASEMMALLE (RISTIOHJAIN)"
+
+msgid "D-PAD RIGHT"
+msgstr "NUOLI OIKEALLE (RISTIOHJAIN)"
+
+msgid "MINUS"
+msgstr "MIINUSMERKKI"
+
+msgid "PLUS"
+msgstr "PLUSMERKKI"
+
+msgid "CROSS"
+msgstr "RISTI"
+
+msgid "CIRCLE"
+msgstr "YMPYRÄ"
+
+msgid "SQUARE"
+msgstr "NELIÖ"
+
+msgid "TRIANGLE"
+msgstr "KOLMIO"
+
+msgid "OPTIONS"
+msgstr "ASETUKSET"
+
+msgid "VIEW"
+msgstr "TARKASTELE"
+
+msgid "MENU"
+msgstr "VALIKKO"
+
+msgid "LEFT SHOULDER"
+msgstr "VASEN OLKANÄPPÄIN"
+
+msgid "RIGHT SHOULDER"
+msgstr "OIKEA OLKANÄPPÄIN"
+
+msgid "LEFT TRIGGER"
+msgstr "VASEN PAINALLIN"
+
+msgid "RIGHT TRIGGER"
+msgstr "OIKEA PAINALLIN"
+
+msgid "LEFT THUMBSTICK UP"
+msgstr "VASEN TATTI YLÖS"
+
+msgid "LEFT THUMBSTICK DOWN"
+msgstr "VASEN TATTI ALAS"
+
+msgid "LEFT THUMBSTICK LEFT"
+msgstr "VASEN TATTI VASEMMALLE"
+
+msgid "LEFT THUMBSTICK RIGHT"
+msgstr "VASEN TATTI OIKEALLE"
+
+msgid "LEFT THUMBSTICK CLICK"
+msgstr "VASEMMAN TATIN KLIKKAUS"
+
+msgid "RIGHT THUMBSTICK UP"
+msgstr "OIKEA TATTI YLÖS"
+
+msgid "RIGHT THUMBSTICK DOWN"
+msgstr "OIKEA TATTI ALAS"
+
+msgid "RIGHT THUMBSTICK LEFT"
+msgstr "OIKEA TATTI VASEMMALLE"
+
+msgid "RIGHT THUMBSTICK RIGHT"
+msgstr "OIKEA TATTI OIKEALLE"
+
+msgid "RIGHT THUMBSTICK CLICK"
+msgstr "OIKEAN TATIN KLIKKAUS"
+
+msgid "ALREADY TAKEN"
+msgstr "VARATTU"
+
+msgid "PRESS ANYTHING"
+msgstr "PAINA MITÄ TAHANSA"
+
+msgid "SPACE"
+msgstr "VÄLILYÖNTI"
+
+msgid "LOAD"
+msgstr "LATAA"
+
+msgid "shift"
+msgstr "shift"
+
+msgid "alt"
+msgstr "alt"
+
+msgid "newline"
+msgstr "rivinvaihto"
+
+msgid "backspace"
+msgstr "askelpalautin"
+
+msgid "space"
+msgstr "välilyönti"
+
+msgid "LOAD DEFAULT"
+msgstr "LATAA OLETUKSET"
+
+msgid "DISCARD CHANGES"
+msgstr "HYLKÄÄ MUUTOKSET"
+
+msgid "discard changes"
+msgstr "hylkää muutokset"
+
+#, c-format
+msgid "Server returned HTTP error code %s"
+msgstr "Palvelin palautti HTTP-virhekoodin %s"
+
+#, c-format
+msgid "ADDED INPUT DEVICE '%s'"
+msgstr "LISÄTTY SYÖTTÖLAITE '%s'"
+
+#, c-format
+msgid "REMOVED INPUT DEVICE '%s'"
+msgstr "POISTETTU SYÖTTÖLAITE '%s'"
+
+msgid "medium"
+msgstr "keskisuuri"
+
+msgid "large"
+msgstr "suuri"
+
+msgid "small"
+msgstr "pieni"
+
+msgid "extra small"
+msgstr "ekstra pieni"
+
+msgid "extra large"
+msgstr "ekstra suuri"
+
+msgid "automatic"
+msgstr "automaattinen"
+
+msgid "16:9 vertical"
+msgstr "16:9 pystysuuna"
+
+msgid "16:10 vertical"
+msgstr "16:10 pystysuuna"
+
+msgid "3:2 vertical"
+msgstr "3:2 pystysuuna"
+
+msgid "4:3 vertical"
+msgstr "4:3 pystysuuna"
+
+msgid "5:3 vertical"
+msgstr "5:3 pystysuuna"
+
+msgid "5:4 vertical"
+msgstr "5:4 pystysuuna"
+
+msgid "8:7 vertical"
+msgstr "8:7 pystysuuna"
+
+msgid "19.5:9 vertical"
+msgstr "19.5:9 pystysuuna"
+
+msgid "20:9 vertical"
+msgstr "20:9 pystysuuna"
+
+msgid "21:9 vertical"
+msgstr "21:9 pystysuuna"
+
+msgid "32:9 vertical"
+msgstr "32:9 pystysuunta"
+
+msgid "Searching for games..."
+msgstr "Haetaan pelejä..."
+
+msgid "Loading systems..."
+msgstr "Ladataan järjestelmiä..."
+
+msgid "Reloading..."
+msgstr "Ladataan uudelleen..."
+
+msgid "Copying resources..."
+msgstr "Kopioidaan resursseja..."
+
+msgid "Creating system directories..."
+msgstr "Luodaan järjestelmäkansioita..."
+
+msgid "ERROR: COULDN'T RENDER PDF FILE"
+msgstr "VIRHE: PDF TIEDOSTOA EI VOITU RENDERÖIDÄ"

@@ -136,6 +136,7 @@ std::vector<std::pair<std::string, std::string>> ThemeData::sSupportedLanguages 
     {"ro_RO", "ROMÂNĂ"},
     {"ru_RU", "РУССКИЙ"},
     {"sr_RS", "SRPSKI"},
+    {"fi_FI", "SUOMI"},
     {"sv_SE", "SVENSKA"},
     {"vi_VN", "TIẾNG VIỆT"},
     {"ar_SA", "العربية"},

@@ -49,6 +49,7 @@ namespace Utils
                                                                                   {{"ro"}, {"RO"}},
                                                                                   {{"ru"}, {"RU"}},
                                                                                   {{"sr"}, {"RS"}},
+                                                                                  {{"fi"}, {"FI"}},
                                                                                   {{"sv"}, {"SE"}},
                                                                                   {{"vi"}, {"VN"}},
                                                                                   {{"ar"}, {"SA"}},
@@ -236,6 +237,8 @@ namespace Utils
                 sMenuTitleScaleFactor = 0.94f;
             else if (localePair.first == "sr")
                 sMenuTitleScaleFactor = 0.92f;
+            else if (localePair.first == "fi")
+                sMenuTitleScaleFactor = 0.87f;
             else if (localePair.first == "sv")
                 sMenuTitleScaleFactor = 0.87f;
             else if (localePair.first == "vi")
