@@ -226,6 +226,18 @@
             <langUnknown>Nepoznato</langUnknown>
         </variables>
     </language>
+    <language name="fi_FI">
+        <variables>
+            <langLabelRating>Arvosana</langLabelRating>
+            <langLabelReleasedate>Julkaistu</langLabelReleasedate>
+            <langLabelPlayers>Pelaajat</langLabelPlayers>
+            <langLabelGenre>Luokka</langLabelGenre>
+            <langLabelPlayTime>Pelattu Aika</langLabelPlayTime>
+            <langLabelDeveloper>Kehittäjä</langLabelDeveloper>
+            <langLabelPublisher>Julkaisija</langLabelPublisher>
+            <langUnknown>Tuntematon</langUnknown>
+        </variables>
+    </language>
     <language name="sv_SE">
         <variables>
             <langLabelRating>Betyg</langLabelRating>

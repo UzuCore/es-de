@@ -25,6 +25,7 @@
     <language>ro_RO</language>
     <language>ru_RU</language>
     <language>sr_RS</language>
+    <language>fi_FI</language>
     <language>sv_SE</language>
     <language>vi_VN</language>
     <language>ar_SA</language>
@@ -62,6 +63,7 @@
         <label language="ro_RO">Întunecată</label>
         <label language="ru_RU">Тёмная</label>
         <label language="sr_RS">Tamna</label>
+        <label language="fi_FI">Tumma</label>
         <label language="sv_SE">Mörkt</label>
         <label language="vi_VN">Tối</label>
         <label language="ar_SA">داكن</label>
@@ -92,6 +94,7 @@
         <label language="ro_RO">Luminoasă</label>
         <label language="ru_RU">Светлая</label>
         <label language="sr_RS">Svetla</label>
+        <label language="fi_FI">Vaalea</label>
         <label language="sv_SE">Ljust</label>
         <label language="vi_VN">Sáng</label>
         <label language="ar_SA">فاتح</label>
@@ -122,6 +125,7 @@
         <label language="ro_RO">Instant</label>
         <label language="ru_RU">Мгновенно</label>
         <label language="sr_RS">Instantno</label>
+        <label language="fi_FI">Välitön</label>
         <label language="sv_SE">Direkt</label>
         <label language="vi_VN">Ngay lập tức</label>
         <label language="ar_SA">فوري</label>
@@ -159,6 +163,7 @@
         <label language="ro_RO">Instant și glisează</label>
         <label language="ru_RU">Мгновенное скольжение</label>
         <label language="sr_RS">Instantno i klizivo</label>
+        <label language="fi_FI">Välitön ja liukuva</label>
         <label language="sv_SE">Direkt och glidande</label>
         <label language="vi_VN">Ngay lập tức và trượt</label>
         <label language="ar_SA">فوري وانزلاق</label>
@@ -196,6 +201,7 @@
         <label language="ro_RO">Instant și estompează</label>
         <label language="ru_RU">Мгновенно и затухание</label>
         <label language="sr_RS">Instantno i bledo</label>
+        <label language="fi_FI">Välitön ja haalistuva</label>
         <label language="sv_SE">Direkt och uttoning</label>
         <label language="vi_VN">Ngay lập tức và mờ dần</label>
         <label language="ar_SA">فوري وتلاشى</label>
@@ -239,6 +245,7 @@
         <label language="ro_RO">Listă text cu videouri</label>
         <label language="ru_RU">Текст с видео</label>
         <label language="sr_RS">Tekstlista s videima</label>
+        <label language="fi_FI">Tekstilista videoineen</label>
         <label language="sv_SE">Textlista med video</label>
         <label language="vi_VN">Văn bản có video</label>
         <label language="ar_SA">قائمة نصية مع فيديو</label>
@@ -275,6 +282,7 @@
         <label language="ro_RO">Listă text fără videouri</label>
         <label language="ru_RU">Текст без видео</label>
         <label language="sr_RS">Tekstlista bez videa</label>
+        <label language="fi_FI">Tekstilista ilman videoita</label>
         <label language="sv_SE">Textlista utan video</label>
         <label language="vi_VN">Văn bản không có video</label>
         <label language="ar_SA">قائمة نصية بدون فيديو</label>
@@ -311,6 +319,7 @@
         <label language="ro_RO">Listă text cu videouri (învechit)</label>
         <label language="ru_RU">Текст с видео (устар.)</label>
         <label language="sr_RS">Tekstlista s videima (staro)</label>
+        <label language="fi_FI">Tekstilista videoineen (vanha)</label>
         <label language="sv_SE">Textlista med video (legacy)</label>
         <label language="vi_VN">Văn bản có video (cũ)</label>
         <label language="ar_SA">قائمة نصية مع فيديو (قديم)</label>
@@ -347,6 +356,7 @@
         <label language="ro_RO">Listă text fără videouri (învechit)</label>
         <label language="ru_RU">Текст без видео (устар.)</label>
         <label language="sr_RS">Tekstlista bez videa (staro)</label>
+        <label language="fi_FI">Tekstilista ilman videoita (vanha)</label>
         <label language="sv_SE">Textlista utan video (legacy)</label>
         <label language="vi_VN">Văn bản không có video (cũ)</label>
         <label language="ar_SA">قائمة نصية بدون فيديو (قديم)</label>
