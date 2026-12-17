@@ -207,6 +207,17 @@
             <langLabelPlayTime>Vreme Igre</langLabelPlayTime>
         </variables>
     </language>
+    <language name="fi_FI">
+        <variables>
+            <langLabelReleasedate>Julkaistu</langLabelReleasedate>
+            <langLabelDeveloper>Kehittäjä</langLabelDeveloper>
+            <langLabelPublisher>Julkaisija</langLabelPublisher>
+            <langLabelGenre>Luokka</langLabelGenre>
+            <langLabelPlayers>Pelaajat</langLabelPlayers>
+            <langLabelLastPlayed>Viimeksi Pelattu</langLabelLastPlayed>
+            <langLabelPlayTime>Pelattu Aika</langLabelPlayTime>
+        </variables>
+    </language>
     <language name="sv_SE">
         <variables>
             <langLabelReleasedate>Utgivet</langLabelReleasedate>

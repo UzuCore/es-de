@@ -24,7 +24,7 @@ The following options are included:
 - 4:3
 - 4:3 vertical
 
-27 languages:
+28 languages:
 
 - English (United States)
 - English (United Kingdom)
@@ -46,6 +46,7 @@ The following options are included:
 - Română
 - Русский
 - Srpski
+- Suomi
 - Svenska
 - Tiếng việt
 - العربية
