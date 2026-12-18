@@ -1150,9 +1150,10 @@ void GuiThemeDownloader::setupFullscreenViewer()
         imagePos.y = (mRenderer->getScreenHeight() - image->getSize().y) / 2.0f;
         image->setPosition(imagePos);
         mViewerScreenshots.emplace_back(image);
-        auto caption = std::make_shared<TextComponent>(screenshot.caption,
-                                                       Font::get(FONT_SIZE_MINI, FONT_PATH_REGULAR),
-                                                       0xCCCCCCFF, ALIGN_LEFT);
+        auto caption = std::make_shared<TextComponent>(
+            screenshot.caption, Font::get(FONT_SIZE_MINI, FONT_PATH_REGULAR), 0xCCCCCCFF,
+            ALIGN_LEFT, ALIGN_CENTER, glm::ivec2 {0, 0}, glm::vec3 {0.0f, 0.0f, 0.0f},
+            glm::vec2 {mRenderer->getScreenWidth() * 0.86f, 0.0f});
         glm::vec3 textPos {image->getPosition()};
         textPos.y += image->getSize().y;
         caption->setPosition(textPos);
