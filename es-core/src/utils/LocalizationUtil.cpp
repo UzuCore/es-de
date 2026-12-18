@@ -136,6 +136,15 @@ namespace Utils
                 country = preferredLocales->country;
 
             SDL_free(preferredLocales);
+
+#if defined(__ANDROID__)
+            if (language == "in") {
+                LOG(LogInfo) << "Working around an Android bug where Indonesian is incorrectly "
+                                "detected as in_ID instead of id_ID";
+                language = "id";
+            }
+#endif
+
             return std::make_pair(language, country);
 #endif
         }
